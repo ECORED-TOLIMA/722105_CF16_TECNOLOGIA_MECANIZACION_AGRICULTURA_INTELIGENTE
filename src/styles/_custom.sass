@@ -1,17 +1,19 @@
 @use 'variables' as *
+
+// 01. PORTADA: decoraciones y animaciones del banner
 .banner-principal-decorativo
   &-1
     animation: float1 2.8s ease-in-out infinite alternate
     position: absolute
-    top: 68%
-    left: -10%
-    width: 20%
+    top: 20%
+    left: -1%
+    width: 25%
   &-2
-    animation: float1 2.5s ease-in-out infinite alternate
+    animation: float1 2.3s ease-in-out infinite alternate
     position: absolute
-    top: 30%
+    top: 70%
     right: 10%
-    width: 20%
+    width: 25%
 
 
 @keyframes float1
@@ -21,16 +23,31 @@
   100%
     transform: translateY(0px)
 
-.col-lg-7.col-xxl-5.ps-4.ps-sm-5.py-4.py-sm-5.banner-principal__info
-  flex: 0 0 auto !important
-  width: 58.33333333% !important
-.banner-principal__img 
-  padding-bottom: 0 !important;
-//.banner-principal__row .banner-principal__img 
-//    width: 33%;
+// 02. VISIBILIDAD: utilidades globales para escritorio y móvil
+// Modulo versión escritorio/movil
+@media (min-width:1400px)
+  .movil2
+    display: inline
+@media (min-width: 992px)
+  .desktop 
+    display: inline
+  .movil 
+    display: none
+@media (max-width: 991px)
+  .movil 
+    display: inline
+  .desktop 
+    display: none
+
+// 03. BANNER: colores y fondos compartidos
+.banner-principal .tarjeta
+  background-position: left 50% !important
+
+.banner-principal__row .banner-principal__img
+  width: 485.5px !important 
     
 .banner-principal p, .banner-principal h1, .banner-principal h2, .banner-principal h3, .banner-principal h4, .banner-principal h5, .banner-principal h6
-  color: $white !important  
+  color: $black !important  
 
 .boton *, .boton--sm *,
 .barra-avance__boton--regresar span
@@ -40,13 +57,40 @@
 .banner-interno__titulo h5, .banner-interno__titulo h6
   color: $color-sistema-texto !important  
 .titulo-principal.color-acento-contenido .titulo-principal__numero span
-  color: $white !important
+  color: $black !important
 figcaption 
     font-weight: normal !important
 
 .banner-interno__titulo__icono i
-    color: $color-acento-botones !important;
+  color: $color-primario !important
 
+.banner-interno__titulo__icono
+  background-color: $color-acento-botones
+
+.banner-principal
+  .banner-principal__row
+    transform: translateY(35px)
+
+.banner-principal
+  .container.tarjeta
+    background-image: url("../assets/curso/portada/fondo-banner-principal.png")
+    background-size: 100% 100% !important
+    background-position: center
+    min-height: 520px
+    @media (max-width: $bp-max-md)
+      background-image: url("../assets/curso/portada/fondo-banner-principal-md.png") !important
+      overflow: visible !important
+      background-size: 100% 100% !important
+    @media (max-width: $bp-max-xs)
+      background-image: url("../assets/curso/portada/fondo-banner-principal-sm.png") !important
+      overflow: visible !important
+      background-size: 100% 100% !important
+
+.banner-interno__fondo
+  background-image: url("../assets/curso/portada/banner.png") !important
+  background-size: cover
+  background-position: center
+  background-repeat: no-repeat
 
 /**************************************************************/
 /***CUSTOM STYLES***/
@@ -64,6 +108,2530 @@ figcaption
 .bg-color
   &-1
     background-color: $color-primario
+
+// 04. CAJONES: paleta común (no modificar sin revisar otros temas)
+.cajon.C01
+  background-color: #F8EDD3
+
+.cajon.C02
+  background-color: #EEFFDB
+
+.cajon.C03
+  background-color: #1A5307
+
+.cajon.C04
+  background-color: #FFC96D
+  border-radius: 40px
+
+.cajon-metodologias
+  width: 100%
+  max-width: 760px
+  margin-left: auto
+  margin-right: auto
+  border-radius: 40px
+
+// 22. AVISOS CON ÍCONO: imagen y párrafo verde
+.recurso-valores-icono
+  margin: 0
+  width: 100%
+  display: flex
+  align-items: center
+  justify-content: center
+
+  img
+    display: block
+    width: 80px
+    max-width: 100%
+    height: auto
+
+.recurso-valores-texto
+  background-color: #C2F6A0
+  min-height: 80px
+  height: 100%
+  padding: 1rem 1.25rem
+  display: flex
+  align-items: center
+
+  p
+    margin: 0
+    color: #12263F
+
+@media (max-width: 991.98px)
+  .recurso-valores-texto
+    min-height: 75px
+    padding: 1rem
+
+
+@media (max-width: 575.98px)
+  .recurso-valores-texto
+    min-height: auto
+    padding: 1rem
+
+.recurso-valores-texto2
+  background-color: #EEFFDB
+  min-height: 80px
+  height: 100%
+  padding: 1rem 1.25rem
+  display: flex
+  align-items: center
+
+  p
+    margin: 0
+    color: #12263F
+
+
+@media (max-width: 991.98px)
+  .recurso-valores-texto2
+    min-height: 75px
+    padding: 1rem
+
+
+@media (max-width: 575.98px)
+  .recurso-valores-texto2
+    min-height: auto
+    padding: 1rem
+
+.tema1-rv .tema1-bloque-intro
+  background-color: #1A5307 !important
+
+.tema2-rv .tema2-bloque-intro
+  background-color: #1A5307 !important
+
+.tema4-rv .tema4-bloque-intro
+  background-color: #1A5307 !important
+
+.tema5-rv .tema5-bloque-intro
+  background-color: #1A5307 !important
+
+.tema6-rv .tema6-bloque-intro
+  background-color: #1A5307 !important
+
+.img-bg-01
+  background-image: url("../assets/curso/temas/t1/img-01.png") !important
+  background-size: cover
+  background-position: center
+  background-repeat: no-repeat
+
+.img-bg-02
+  background-image: url("../assets/curso/temas/t2/img-01.png") !important
+  background-size: cover
+  background-position: center
+  background-repeat: no-repeat
+
+.img-bg-03
+  background-image: url("../assets/curso/temas/t2/img-80.png") !important
+  background-size: cover
+  background-position: center
+  background-repeat: no-repeat
+
+.img-bg-04
+  background-image: url("../assets/curso/temas/t4/img-01.png") !important
+  background-size: cover
+  background-position: center
+  background-repeat: no-repeat
+
+.img-bg-05
+  background-image: url("../assets/curso/temas/t5/img-01.png") !important
+  background-size: cover
+  background-position: center
+  background-repeat: no-repeat
+
+.img-bg-06
+  background-image: url("../assets/curso/temas/t6/img-01.png") !important
+  background-size: cover
+  background-position: center
+  background-repeat: no-repeat
+
+.tarjeta--C02
+  background-image: url('../assets/curso/temas/t1/fondo-tarjeta.png') !important
+  background-repeat: no-repeat     
+  background-position: center      
+  background-size: cover
+
+.slyder-f__btn i
+  color: #982C03 !important
+
+@media (max-width: 575.98px)
+  .tema1-rv .slyder-etapas-bg .tarjeta--C02
+    padding: 1rem !important
+
+.crd_hover_txt
+  position: relative  
+  padding: 0 !important
+  overflow: hidden !important  
+  &:hover    
+    .crd_hover_txt--body   
+      transition: all 0.5s cubic-bezier(0.42, 0, 0.58, 1) 
+      transform: translateY(0)
+
+  .crd_hover_txt--body
+    position: absolute
+    padding: 1.25rem
+    bottom: 0
+    //- `left`/`right` para que la barra mida lo que la tarjeta: sin ellos el absolute se
+    //- encoge al contenido y el pie no llega al borde de la foto.
+    left: 0
+    right: 0
+    transition: all 0.5s cubic-bezier(0.42, 0, 0.58, 1)
+    //- cerrada se ve la barra del XD: 66px = 1,25rem de padding + el icono de 32 + el resto
+    transform: translateY(calc( 100% - 4.125rem ))
+    background-color: #E8D5D5 !important
+
+  //- el botón circular del XD: 32x32 #982C03 con la punta de flecha blanca
+  .crd_hover_txt--icono
+    width: 32px
+    height: 32px
+    border-radius: 50%
+    background-color: $color-acento-botones
+    display: flex
+    align-items: center
+    justify-content: center
+    i
+      color: $white
+      font-size: 0.8em
+  
+  @media (min-width:1200px) and (max-width:1400px)  
+    .crd_hover_txt--body
+      p
+        font-size: 0.85em    
+
+.cursor-pointer
+  .crd_hover_txt, .tarjeta-foto-hover, .nav-holder, .content-card4
+    cursor: pointer
+
+//- Listas
+.lista-ul li, ol.lista-ol li, .lista-ul--color li, .ol.lista-ol--cuadro li, .lista-ol--cuadro li, .lista-ul--separador li
+  display: flex
+
+
+// ==================================================
+// TEMA 1 - CARACTERISTICAS DE SUELOS ARENOSOS
+// Imagen PNG izquierda + listado blanco derecha
+// Responsive: ocultar imagen y conservar listado
+// ==================================================
+
+.recurso-suelos-arenosos
+  width: 100%
+  background-color: #EEFFDB
+  padding: 1rem 1.25rem 1.25rem
+  box-sizing: border-box
+
+  // 1. CONTENEDOR DE LA IMAGEN PNG
+  .recurso-suelos-arenosos__imagen
+    width: 100%
+    height: 100%
+    min-height: 238px
+    background-color: #BFF5A5
+    display: flex
+    align-items: center
+    justify-content: center
+
+    figure
+      width: 100%
+      margin: 0
+      display: flex
+      align-items: center
+      justify-content: center
+
+    img
+      display: block
+      width: 100%
+      max-width: 180px
+      height: auto
+      object-fit: contain
+
+  // 2. RECUADRO BLANCO
+  .recurso-suelos-arenosos__contenido
+    width: 100%
+    height: 100%
+    background-color: #FFFFFF
+    border-radius: 12px
+    padding: 1.25rem 1.5rem
+    box-shadow: 0 3px 6px rgba(0, 0, 0, .15)
+    box-sizing: border-box
+    display: flex
+    align-items: center
+
+  // 3. LISTA DE CARACTERISTICAS
+  .recurso-suelos-arenosos__lista
+    width: 100%
+    padding: 0
+    margin: 0
+
+    li
+      display: flex
+      align-items: flex-start
+      gap: .65rem
+      margin-bottom: .55rem
+
+      &:last-child
+        margin-bottom: 0
+
+      i
+        color: #FFB241 !important
+        flex: 0 0 auto
+        margin-top: .3rem
+
+      p
+        margin: 0
+        line-height: 1.6
+        color: #12263F
+
+// ==================================================
+// RESPONSIVE - TABLETAS Y PANTALLAS MEDIANAS
+// PNG oculto desde Pug mediante d-none.d-xl-flex
+// ==================================================
+
+@media (max-width: 1199.98px)
+  .recurso-suelos-arenosos
+    padding: 1rem
+
+    .recurso-suelos-arenosos__contenido
+      height: auto
+      padding: 1.25rem
+
+// ==================================================
+// RESPONSIVE - MOVILES
+// ==================================================
+
+@media (max-width: 575.98px)
+  .recurso-suelos-arenosos
+    padding: .75rem
+
+    .recurso-suelos-arenosos__contenido
+      padding: 1rem
+      border-radius: 10px
+
+    .recurso-suelos-arenosos__lista
+      li
+        gap: .5rem
+        margin-bottom: .75rem
+
+        p
+          line-height: 1.5
+
+.recurso-suelos-arenosos2
+  width: 100%
+  background-color: #C2F6A0
+  padding: 1rem 1.25rem 1.25rem
+  box-sizing: border-box
+
+  // 1. CONTENEDOR DE LA IMAGEN PNG
+  .recurso-suelos-arenosos__imagen
+    width: 100%
+    height: 100%
+    min-height: 238px
+    background-color: #BFF5A5
+    display: flex
+    align-items: center
+    justify-content: center
+
+    figure
+      width: 100%
+      margin: 0
+      display: flex
+      align-items: center
+      justify-content: center
+
+    img
+      display: block
+      width: 100%
+      max-width: 180px
+      height: auto
+      object-fit: contain
+
+  // 2. RECUADRO BLANCO
+  .recurso-suelos-arenosos__contenido
+    width: 100%
+    height: 100%
+    background-color: #FFFFFF
+    border-radius: 12px
+    padding: 1.25rem 1.5rem
+    box-shadow: 0 3px 6px rgba(0, 0, 0, .15)
+    box-sizing: border-box
+    display: flex
+    align-items: center
+
+  // 3. LISTA DE CARACTERISTICAS
+  .recurso-suelos-arenosos__lista
+    width: 100%
+    padding: 0
+    margin: 0
+
+    li
+      display: flex
+      align-items: flex-start
+      gap: .65rem
+      margin-bottom: .55rem
+
+      &:last-child
+        margin-bottom: 0
+
+      i
+        color: #FFB241 !important
+        flex: 0 0 auto
+        margin-top: .3rem
+
+      p
+        margin: 0
+        line-height: 1.6
+        color: #12263F
+
+// ==================================================
+// RESPONSIVE - TABLETAS Y PANTALLAS MEDIANAS
+// PNG oculto desde Pug mediante d-none.d-xl-flex
+// ==================================================
+
+@media (max-width: 1199.98px)
+  .recurso-suelos-arenosos2
+    padding: 1rem
+
+    .recurso-suelos-arenosos__contenido
+      height: auto
+      padding: 1.25rem
+
+// ==================================================
+// RESPONSIVE - MOVILES
+// ==================================================
+
+@media (max-width: 575.98px)
+  .recurso-suelos-arenosos2
+    padding: .75rem
+
+    .recurso-suelos-arenosos__contenido
+      padding: 1rem
+      border-radius: 10px
+
+    .recurso-suelos-arenosos__lista
+      li
+        gap: .5rem
+        margin-bottom: .75rem
+
+        p
+          line-height: 1.5
+
+// ==================================================
+// TEMA 1 - FASES FENOLOGICAS
+// SVG completo con su fondo original
+// Imagen 3 columnas | Contenido 9 columnas
+// Ajuste exclusivo de este recurso
+// ==================================================
+
+.recurso-suelos-arenosos--fenologia-t1
+
+  // 1. CONTENEDOR DEL SVG
+  .recurso-suelos-arenosos__imagen
+    width: 100%
+    height: 100%
+    min-height: 0
+    background-color: transparent
+    display: flex
+    align-items: flex-start
+    justify-content: center
+
+    figure
+      width: 100%
+      height: auto
+      margin: 0
+      display: block
+
+    img
+      display: block
+      width: 100%
+      max-width: none
+      height: auto
+      object-fit: contain
+
+  // 2. COLUMNA DEL CONTENIDO
+  .col-xl-9
+    min-width: 0
+
+    > p
+      margin-bottom: .75rem
+
+  // 3. CAJON BLANCO DEBAJO DEL PARRAFO
+  .recurso-suelos-arenosos__contenido
+    width: 100%
+    height: auto
+    flex: 1 1 auto
+    min-height: 0
+
+
+.recurso-funciones-mantenimiento
+  width: 100%
+  overflow: hidden
+  border-radius: 0
+
+  &__imagen
+    width: 100%
+    margin: 0 !important
+    padding: 0
+
+    img
+      display: block
+      width: 100%
+      height: 240px
+      object-fit: cover
+      object-position: center center
+
+  &__texto
+    width: 100%
+    background-color: #BFF5A5
+    padding: 1rem 1.3rem
+
+    p
+      margin: 0
+      line-height: 1.5
+      color: #12263F
+
+// Responsive: tabletas y pantallas medianas
+@media (max-width: 991.98px)
+  .recurso-funciones-mantenimiento
+    &__imagen
+      img
+        height: 210px
+
+    &__texto
+      padding: 1rem 1.2rem
+
+// Responsive: móviles
+@media (max-width: 575.98px)
+  .recurso-funciones-mantenimiento
+    &__imagen
+      img
+        height: 160px
+        object-position: center center
+
+    &__texto
+      padding: 1rem
+
+//- Modulo crd x4 (1)
+.crd
+  &.brd--rad
+    border-radius: 20px 
+  &.crd--grayGrad
+    padding: 2.4rem
+    height: 100%
+    background-image: url("../assets/curso/temas/t1/fondo-tarjeta-1.png")
+    background-size: cover
+    background-repeat: no-repeat
+    background-position: center
+    border-radius: 15px    
+    box-shadow: 0 10px 20px rgba(0,0,0,0.19), 0 6px 6px rgba(0,0,0,0.23)
+    &:hover      
+      background-image: url("../assets/curso/temas/t1/fondo-tarjeta-2.png")
+      background-size: cover
+      background-repeat: no-repeat
+      background-position: center
+      h5
+        color: $black !important
+      .bottomCircle
+        &::before
+          background-color: #FEB241
+  &.crd--blue
+    background-color: #69D7E5
+  &.crd--border
+    border: 4px solid $color-acento-botones
+    border-radius: 20px
+.bottomCircle
+  position: relative
+  & > *
+    position: relative
+  &::before
+    content: ""
+    position: absolute
+    top: 50%
+    left: 50%
+    transform: translate(-50%,-50%)
+    width: 100px
+    height: 100px
+    background-color:#982C03
+    border-radius: 999px
+
+//- Modulo medidas imagenes 
+.img80
+  width: 80px 
+
+.BG06
+  background-image: url("../assets/curso/temas/t1/fondo-slyder.png")
+  background-size: cover
+  background-repeat: no-repeat
+  background-position: center bottom
+  margin-inline: -3rem !important
+  overflow: hidden
+  padding-top: 0 !important
+  padding-bottom: 0 !important
+
+  .BG06-row
+    max-width: 1140px
+    margin-left: auto !important
+    margin-right: auto !important
+    min-height: 330px
+    padding-top: 0 !important
+    padding-bottom: 0 !important
+
+  .desktop
+    align-self: stretch
+    display: flex !important
+    align-items: flex-end !important
+    margin-bottom: 0 !important
+    padding-bottom: 0 !important
+
+    figure
+      width: 100%
+      height: 100%
+      margin: 0 !important
+      display: flex
+      align-items: flex-end
+      justify-content: center
+
+      img
+        width: 100%
+        max-height: 330px
+        object-fit: contain
+        object-position: bottom center
+        display: block
+        margin-bottom: 0 !important
+
+  .col-lg-8
+    display: flex
+    align-items: center
+    padding-top: 1rem !important
+    padding-bottom: 2rem !important
+
+    .slyder-f
+      width: 100%
+    
+  @media (max-width: $bp-max-sm)
+    margin-inline: -1.5rem !important
+
+.tarjeta.bgslyder2
+  background-color: #EEFFDB
+  padding: 1rem
+  margin: 1.5%
+  min-height: 250px
+  display: flex
+  flex-direction: column
+  justify-content: center
+
+@media (min-width: 992px) and (max-width: 1400px)
+  .BG06
+    .BG06-row
+      padding-right: 2rem !important
+
+    .col-lg-8
+      padding-right: 2.5rem !important
+      padding-left: 1rem !important
+      overflow: hidden
+
+      .slyder-f
+        max-width: calc(100% - 1.5rem)
+        margin-left: auto
+        margin-right: auto
+
+@media (min-width: 992px) and (max-width: 1199.98px)
+  .BG06
+    .BG06-row
+      max-width: 960px
+      padding-left: 1.5rem !important
+      padding-right: 1.5rem !important
+
+    .desktop
+      display: none !important
+
+    .col-lg-8
+      flex: 0 0 100% !important
+      max-width: 100% !important
+      width: 100% !important
+      padding-left: 2rem !important
+      padding-right: 2rem !important
+      display: flex
+      justify-content: center
+
+      .slyder-f
+        width: 100%
+        max-width: 850px
+        margin-left: auto
+        margin-right: auto
+
+    .tarjeta.bgslyder2
+      min-height: 280px
+      height: 100%
+      padding: 1.5rem 1.25rem !important
+      display: flex
+      flex-direction: column
+      justify-content: center
+      align-items: center
+      overflow-wrap: break-word
+      word-break: normal
+
+      p
+        font-size: 1rem
+        line-height: 1.35
+        margin-bottom: 0
+        max-width: 100%
+        text-align: center
+
+      img
+        width: 95px
+        max-width: 95px
+        height: auto
+        margin-left: auto
+        margin-right: auto
+
+@media (max-width: 991.98px)
+  .BG06
+    .desktop
+      display: none !important
+
+    .col-lg-8
+      flex: 0 0 100% !important
+      max-width: 100% !important
+      width: 100% !important
+
+    .tarjeta.bgslyder2
+      img
+        width: 70px !important
+        max-width: 70px !important
+        height: auto !important
+        display: block
+        margin-left: auto !important
+        margin-right: auto !important
+
+      .col-7
+        display: flex
+        justify-content: center
+        align-items: center
+        margin-left: auto
+        margin-right: auto
+
+@media (min-width: 1200px)
+  .BG06-cols6
+    .desktop
+      display: flex !important
+      align-items: flex-end !important
+      justify-content: center
+      overflow: visible
+
+      figure
+        width: 100%
+        height: 100%
+        margin: 0 !important
+        display: flex
+        align-items: flex-end
+        justify-content: center
+        overflow: visible
+
+        img
+          width: 118% !important
+          max-width: none !important
+          max-height: 390px !important
+          height: auto !important
+          object-fit: contain
+          object-position: bottom center
+          margin-bottom: 0 !important
+
+@media (min-width: 1200px) and (max-width: 1500px)
+  .BG06-cols6
+    .desktop
+      figure
+        justify-content: center !important
+        overflow: visible
+
+        img
+          width: 118% !important
+          max-height: 390px !important
+          transform: translateX(18px)
+          object-fit: contain
+          object-position: bottom center
+
+.BG06-cols6
+  .tarjeta.bgslyder2
+    min-height: 265px
+    height: 100%
+    padding: 1.8rem 1.5rem !important
+    display: flex !important
+    flex-direction: column
+    justify-content: flex-start !important
+    align-items: center !important
+
+    > .row.justify-content-center.mb-3
+      width: 100%
+      min-height: 105px
+      margin-left: 0 !important
+      margin-right: 0 !important
+      margin-bottom: 1rem !important
+      display: flex !important
+      justify-content: center !important
+      align-items: center !important
+
+      .col-5
+        width: auto !important
+        max-width: none !important
+        flex: 0 0 auto !important
+        display: flex !important
+        justify-content: center !important
+        align-items: center !important
+        margin-left: auto !important
+        margin-right: auto !important
+
+        img
+          display: block
+          width: 95px !important
+          max-width: 95px !important
+          height: auto !important
+          margin-left: auto !important
+          margin-right: auto !important
+
+    p
+      width: 100%
+      margin-bottom: 0 !important
+      text-align: center
+      line-height: 1.35
+
+@media (min-width: 1200px) 
+  .BG06-cols6 
+    .col-lg-8 
+      transform: none !important
+      padding-top: 2rem !important
+      padding-bottom: 2rem !important
+
+.recurso-presupuesto
+  width: 100%
+  background-color: #BDF4A2
+  overflow: hidden
+
+  &__contenido
+    padding: 1.8rem 1.6rem
+    display: flex
+    flex-direction: column
+    justify-content: center
+    position: relative
+    z-index: 1
+
+  &__icono
+    display: block
+    width: 76px
+    height: auto
+
+  &__imagen
+    position: relative
+    min-height: 290px
+
+    img
+      position: absolute
+      inset: 0
+      width: 100%
+      height: 100%
+      object-fit: cover
+      object-position: center
+      display: block
+
+@media (max-width: 991.98px)
+  .recurso-presupuesto
+    &__contenido
+      padding: 1.5rem
+
+    &__imagen
+      min-height: 240px
+
+@media (max-width: 575.98px)
+  .recurso-presupuesto
+    &__contenido
+      padding: 1.2rem
+
+    &__imagen
+      min-height: 190px
+
+    &__icono
+      width: 65px
+
+.recurso-presupuesto--codificacion
+  .recurso-presupuesto__contenido
+    padding: 1.3rem 1.5rem
+    justify-content: flex-start
+    gap: 1.2rem
+
+  .recurso-presupuesto__imagen
+    min-height: 260px
+
+    img
+      object-fit: cover
+      object-position: center
+
+@media (max-width: 991.98px)
+  .recurso-presupuesto--codificacion
+    .recurso-presupuesto__contenido
+      padding: 1.5rem
+      gap: 1rem
+
+    .recurso-presupuesto__imagen
+      min-height: 240px
+
+@media (max-width: 575.98px)
+  .recurso-presupuesto--codificacion
+    .recurso-presupuesto__contenido
+      padding: 1.2rem
+      gap: 1rem
+
+    .recurso-presupuesto__imagen
+      min-height: 190px
+
+@media (min-width: 992px)
+  .recurso-presupuesto--codificacion
+    .recurso-presupuesto__imagen
+      min-height: 0
+
+@media (min-width: 768px) and (max-width: 1199.98px)
+  .recurso-presupuesto--suelo-t1
+
+    // Ocultar completamente la columna de la imagen PNG
+    .recurso-presupuesto__imagen
+      display: none !important
+
+    // El contenido ocupa las 12 columnas
+    .recurso-presupuesto__contenido
+      flex: 0 0 100%
+      width: 100%
+      max-width: 100%
+
+// ==================================================
+// TEMA 2 - TARJETAS DE CONDICIONES DEL SUELO
+// Diseño compacto y efecto hover
+// Exclusivo de .tema2-tarjetas-suelo
+// ==================================================
+
+.tema2-tarjetas-suelo
+
+  // 1. DIMENSIONES Y FONDO DE LAS TARJETAS
+  .crd.crd--grayGrad
+    width: 100%
+    height: 100%
+    min-height: 280px
+    padding: 1.25rem 1.1rem !important
+    background-image: url("../assets/curso/temas/t1/fondo-3-1.png") !important
+    background-size: cover
+    background-position: center
+    background-repeat: no-repeat
+    border-radius: 16px
+    box-shadow: none !important
+    display: flex
+    flex-direction: column
+    align-items: center
+    justify-content: flex-start
+    box-sizing: border-box
+
+    // 2. CONTENEDOR CIRCULAR DEL SVG
+    .bottomCircle
+      width: 100%
+      height: 108px
+      flex: 0 0 108px
+      margin-bottom: .875rem !important
+      display: flex
+      justify-content: center
+      align-items: center
+      position: relative
+
+      &::before
+        width: 105px
+        height: 105px
+        background-color: #982C03
+
+      figure
+        position: relative
+        z-index: 1
+        display: flex
+        align-items: center
+        justify-content: center
+        width: 100%
+        margin: 0
+
+      img
+        display: block
+        width: 70px !important
+        max-width: 70px !important
+        height: 70px
+        object-fit: contain
+        filter: none
+        margin: 0 auto !important
+
+    // 3. TITULOS
+    h4
+      width: 100%
+      min-height: 2.6em
+      margin: 0 0 .6rem
+      display: flex
+      align-items: center
+      justify-content: center
+      color: #12263F !important
+      font-weight: 800
+      line-height: 1.3
+      text-align: center
+
+    // 4. PARRAFOS
+    > p
+      width: 100%
+      margin: 0
+      color: #12263F !important
+      font-size: 1rem
+      font-weight: 400
+      line-height: 1.45
+      text-align: left
+      overflow-wrap: break-word
+
+    // 5. EFECTO HOVER
+    &:hover
+      background-image: url("../assets/curso/temas/t1/fondo-3-2.png") !important
+      background-size: cover
+      background-position: center
+      box-shadow: none !important
+
+      h4,
+      p
+        color: #12263F !important
+
+      .bottomCircle
+        &::before
+          background-color: #E8CB91
+
+        img
+          // Convierte el icono blanco a verde oscuro
+          filter: brightness(0) saturate(100%) invert(21%) sepia(63%) saturate(1142%) hue-rotate(75deg) brightness(92%) contrast(93%)
+
+
+// ==================================================
+// RESPONSIVE - TABLETAS
+// Dos tarjetas por fila
+// ==================================================
+
+@media (min-width: 768px) and (max-width: 1199.98px)
+  .tema2-tarjetas-suelo
+    .crd.crd--grayGrad
+      min-height: 260px
+      padding: 1.25rem !important
+
+
+// ==================================================
+// RESPONSIVE - MOVILES
+// Una tarjeta por fila
+// ==================================================
+
+@media (max-width: 767.98px)
+  .tema2-tarjetas-suelo
+    .crd.crd--grayGrad
+      min-height: 0
+      height: 100%
+      padding: 1.25rem !important
+
+      .bottomCircle
+        height: 100px
+        flex-basis: 100px
+
+        &::before
+          width: 100px
+          height: 100px
+
+      h4
+        min-height: 0
+        margin-bottom: .75rem
+
+      > p
+        margin-bottom: 0
+
+.figura-flujo-ajuste
+  figure
+    margin-left: 0 !important
+    margin-right: 0 !important
+
+    img
+      display: block
+      width: 100%
+      margin-left: 0 !important
+      margin-right: 0 !important
+
+// TABLAS: estilos generales de metodología
+.tabla-metodologias
+  table
+    width: 100%
+
+  thead
+    tr
+      background-color: #FFE8CE !important
+
+  tbody
+    tr
+      background-color: #FFFFFF
+
+      &:nth-child(odd)
+        background-color: #F6F6F6 !important
+
+  th
+    color: #12263F
+    font-weight: 700
+    text-align: center
+    vertical-align: middle
+
+  td
+    color: #12263F
+    vertical-align: middle
+
+    b
+      font-weight: 700
+
+@media (max-width: 575.98px)
+  .tabla-metodologias
+    th,
+    td
+      font-size: .9rem
+      line-height: 1.35
+      padding: .7rem .6rem
+
+// Los cuatro encabezados de tablas tienen tres columnas del mismo ancho.
+.tema1-rv .tabla-metodologias thead th
+  width: 33%
+
+// En pantallas angostas, una tabla de tres columnas necesita ancho mínimo legible.
+// Se permite desplazar SOLO la tabla, sin mover el contenido de la página.
+@media (max-width: 767.98px)
+  .tema1-rv .tabla-metodologias
+    overflow-x: auto
+    -webkit-overflow-scrolling: touch
+
+    table
+      min-width: 720px
+
+.recurso-manual-equipo
+
+  // 1. COLUMNA DE LA IMAGEN SVG
+  .recurso-manual-equipo__col-imagen
+    min-width: 0
+    align-items: stretch
+
+  .recurso-manual-equipo__imagen
+    width: 100%
+    height: 100%
+    margin: 0
+    display: flex
+    align-items: center
+    justify-content: center
+
+    img
+      display: block
+      width: 100%
+      height: 100%
+      max-width: 100%
+      object-fit: contain
+
+  // 2. COLUMNA DEL CAJON
+  .recurso-manual-equipo__col-contenido
+    min-width: 0
+    padding-left: 1.25rem
+
+  // 3. CAJON VERDE
+  .recurso-manual-equipo__cajon
+    width: 100%
+    height: 100%
+    min-height: 230px
+    padding: 1.5rem 1.4rem
+    background-color: #EEFFDB
+    border-radius: 16px
+    box-sizing: border-box
+    display: flex
+    align-items: center
+
+  // 4. LISTA DE CARACTERISTICAS
+  .recurso-manual-equipo__lista
+    width: 100%
+    margin: 0
+    padding: 0
+
+    li
+      display: flex
+      align-items: flex-start
+      gap: .65rem
+      margin-bottom: .55rem
+
+      &:last-child
+        margin-bottom: 0
+
+      i
+        color: #FFB241 !important
+        flex: 0 0 auto
+        margin-top: .25rem
+
+      p
+        min-width: 0
+        margin: 0
+        line-height: 1.5
+        color: #12263F
+        overflow-wrap: break-word
+
+
+// ==================================================
+// RESPONSIVE - MENOS DE 1200 PX
+// El SVG se oculta desde Pug con d-none.d-xl-flex
+// ==================================================
+
+@media (max-width: 1199.98px)
+  .recurso-manual-equipo
+
+    .recurso-manual-equipo__col-contenido
+      width: 100%
+      padding-left: 0
+
+    .recurso-manual-equipo__cajon
+      height: auto
+      min-height: 0
+      padding: 1.5rem
+
+
+// ==================================================
+// RESPONSIVE - MOVILES PEQUENOS
+// ==================================================
+
+@media (max-width: 575.98px)
+  .recurso-manual-equipo
+
+    .recurso-manual-equipo__cajon
+      padding: 1.15rem
+
+    .recurso-manual-equipo__lista
+      li
+        gap: .5rem
+        margin-bottom: .65rem
+
+// ==================================================
+// TEMA 1 - EJEMPLO COSECHA CEREALES Y FRUTALES
+// SVG completo sin recortes ni deformaciones
+// Ajuste exclusivo de este recurso
+// ==================================================
+
+@media (min-width: 1200px)
+  .recurso-manual-equipo--ejemplo-t1
+
+    .recurso-manual-equipo__col-imagen
+      position: relative
+      align-items: stretch
+
+    .recurso-manual-equipo__imagen
+      position: static
+      width: 100%
+      height: auto
+      display: block
+      margin: 0
+
+      img
+        display: block
+        width: 100%
+        max-width: 100%
+        height: auto
+        object-fit: contain
+        object-position: center
+
+    .recurso-manual-equipo__cajon
+      min-height: 0
+      padding: 1.25rem 1.4rem
+
+      > p
+        margin-bottom: 0
+
+.tema2-rv .tema2-titulo-icono-col
+  z-index: 2
+
+.tema2-rv .tema2-titulo-repuestos
+  z-index: 1
+
+.tema2-rv .tema2-titulo-icono
+  width: 45px
+  max-width: 100%
+  height: auto
+
+.titulo01
+  position: relative
+  left: -2%
+  background-color: #FFC96D
+  border-radius: 20px
+  h3
+    color: black
+  @media screen and ( max-width: $bp-max-lg )
+    left: -3%
+  @media screen and ( max-width: $bp-max-sm )
+    left: -4%
+
+// - Linea de Tiempo D
+.linea-tiempo-d.color-acento-botones.especial
+  .linea-tiempo-d__item--selected
+    .linea-tiempo-d__item__content
+      background-color: #F8EDD3 !important 
+    .tarjeta.tarjeta--gris
+      background-color: #982C03
+      span
+        color: $black
+  .linea-tiempo-d__item--selected .linea-tiempo-d__item__content__title
+    span
+      color: #000 !important
+  .linea-tiempo-d__item__content.tarjeta.tarjeta--gris
+    background-color: #E8D5D5
+.tarjeta.tarjeta--gris
+  background-color: #E8D5D5
+.tarjeta.tarjeta--gris2
+  background-image: url('../assets/curso/temas/t2/fondo-linea-tiempo.png')
+  background-size: 100% 100%
+  background-position: center center
+  background-repeat: no-repeat
+
+.linea-tiempo-d__item__number
+  span
+    color: #000 !important
+    font-weight: bold
+
+.linea-tiempo-d.color-acento-botones.especial
+  .linea-tiempo-d__item--selected
+    .linea-tiempo-d__item__number
+      span
+        color: #FFFFFF !important
+
+@media (max-width: 575.98px)
+  .linea-tiempo-d.color-acento-botones.especial
+    .linea-tiempo-d__item--selected
+      .linea-tiempo-d__item__content__title
+        display: flex !important
+        align-items: center !important
+        min-height: 50px !important
+        padding-top: .85rem !important
+        padding-bottom: .55rem !important
+        margin-bottom: .65rem !important
+
+        span
+          display: block !important
+          line-height: 1.25 !important
+          white-space: normal !important
+          margin: 0 !important
+          padding: 0 !important
+
+
+// ==================================================
+// TEMA 2 - CAJON VERDE CON IMAGEN A LA DERECHA
+// Separacion horizontal exclusiva de este recurso
+// ==================================================
+
+@media (min-width: 1200px)
+  .recurso-manual-equipo--cosechadora-t2
+    .recurso-manual-equipo__col-contenido
+      padding-left: 0
+      padding-right: 1.25rem
+
+
+// ==================================================
+// TEMA 2 - COLOR ALTERNATIVO DEL CAJON
+// Ajuste exclusivo de este recurso
+// ==================================================
+
+.recurso-manual-equipo--alternativo-t2
+  .recurso-manual-equipo__cajon
+    background-color: #F8EDD3
+
+.tema2-slyder
+  padding: 2rem
+  background-color: #FFE8CE
+
+  .slyder-b__img
+    height: 22rem
+
+    img
+      width: 100%
+      height: 100%
+      object-fit: cover
+
+  h3
+    font-size: $h5-font-size
+
+@media (max-width: $bp-max-sm)
+  .tema2-slyder
+    padding: 1.5rem
+
+    .slyder-b__img
+      height: auto
+
+.slyder__btn
+  background-color: #982C03 !important
+  color: #fff !important
+
+.linea-tiempo-e--cf16
+  &:before
+    left: 14.6%
+    background: $color-sistema-c
+  .linea-tiempo-e__item
+    padding: 14px 0
+    &__header
+      width: 14.6%
+      &:before
+        border-color: #CBCBCB
+    &__body
+      width: 85.4%
+  @media (max-width: $bp-max-xs)
+    .linea-tiempo-e__item
+      &__header, &__body
+        width: 100%
+
+// ==================================================
+// TEMA 2 - LINEA DE TIEMPO E
+// Separacion entre SVG y titulo en responsive
+// Ajuste exclusivo de .linea-tiempo-e--cf12
+// ==================================================
+
+@media (max-width: 991.98px)
+  .linea-tiempo-e--cf16
+    .row.align-items-start
+      > .col-auto
+        margin-bottom: 1rem !important
+
+.recurso-tiempo__nota
+  background-color: #C2F6A0
+  padding: 1.5rem
+  width: 100%
+
+  p
+    line-height: 1.6
+
+@media (max-width: 991.98px)
+  .recurso-tiempo__nota
+    padding: 1.25rem
+
+@media (max-width: 575.98px)
+  .recurso-tiempo__nota
+    padding: 1rem
+
+.recurso-suelos-arenosos--conservacion
+
+  // Contenedor de la imagen
+  .recurso-suelos-arenosos__imagen
+    width: 100%
+    height: 100%
+    min-height: 0
+    background-color: transparent
+    display: flex
+    align-items: stretch
+    justify-content: stretch
+    overflow: hidden
+
+    figure
+      display: flex
+      width: 100%
+      height: 100%
+      margin: 0
+      align-items: stretch
+
+    // Mostrar el SVG completo con su fondo original
+    img
+      display: block
+      width: 100%
+      max-width: none
+      height: 100%
+      object-fit: fill
+      margin: 0
+
+.tarjeta.c01
+  background-color:#F8EDD3 !important
+
+
+// ==================================================
+// TEMA 2 - TARJETAS DE TIPOS DE LABRANZA
+// Ajustar exclusivamente la proporcion de las imagenes
+// Sin modificar otros recursos tarjeta-slide
+// ==================================================
+
+.tema2-tarjetas-labranza
+
+  .tarjeta-slide
+    width: 100%
+    height: auto !important
+    min-height: 0 !important
+    aspect-ratio: 270 / 345
+
+  .tarjeta-slide__contenedor
+    width: 100%
+    height: 100%
+
+  .tarjeta-slide__img
+    width: 100%
+    height: 100%
+    background-size: cover
+    background-position: center center
+    background-repeat: no-repeat
+
+
+// ==================================================
+// TEMA 2 - TARJETAS DE LABRANZA
+// Evitar que se recorte el texto desplegado
+// Sin modificar font-size ni altura de tarjetas
+// ==================================================
+
+.tema2-tarjetas-labranza
+  .tarjeta-slide__contenido
+    width: 100%
+    height: 100%
+    max-height: 100%
+    padding: 1.25rem !important
+    box-sizing: border-box
+    overflow-x: hidden
+    overflow-y: auto
+    overscroll-behavior-y: contain
+    scrollbar-width: thin
+
+.recurso-texturas-suelo
+
+  // 1. COLUMNA DE LA IMAGEN
+  .recurso-texturas-suelo__col-imagen
+    position: relative
+
+  .recurso-texturas-suelo__imagen
+    position: absolute
+    inset: 0
+    width: 100%
+    height: 100%
+    margin: 0
+    overflow: hidden
+
+    img
+      display: block
+      width: 100%
+      height: 100%
+      object-fit: cover
+      object-position: center
+
+  // 2. CAJON VERDE
+  .recurso-texturas-suelo__contenido
+    background-color: #EEFFDB
+    width: 100%
+    height: 100%
+    padding: 1.5rem 2.5rem
+    box-sizing: border-box
+    display: flex
+    align-items: center
+
+  // 3. LISTA NUMERADA
+  .recurso-texturas-suelo__lista
+    width: 100%
+    list-style: none
+    margin: 0
+    padding: 0
+
+    li
+      display: flex
+      align-items: center
+      gap: .65rem
+      margin-bottom: .5rem
+      color: #12263F
+
+      &:last-child
+        margin-bottom: 0
+
+    // Vineta naranja
+    .lista-ol--cuadro__vineta
+      display: flex
+      align-items: center
+      justify-content: center
+      flex: 0 0 24px
+      width: 24px
+      height: 24px
+      background-color: #FFB241
+      border-radius: 0
+      margin: 0
+
+      span
+        color: #12263F
+        font-weight: 700
+
+
+// ==================================================
+// RESPONSIVE - TABLETAS Y PANTALLAS MEDIANAS
+// Imagen oculta desde Pug con d-none.d-xl-block
+// ==================================================
+
+@media (max-width: 1199.98px)
+  .recurso-texturas-suelo
+    .recurso-texturas-suelo__contenido
+      height: auto
+      padding: 1.5rem 2rem
+
+
+// ==================================================
+// RESPONSIVE - MOVILES
+// ==================================================
+
+@media (max-width: 575.98px)
+  .recurso-texturas-suelo
+    .recurso-texturas-suelo__contenido
+      padding: 1.25rem
+
+    .recurso-texturas-suelo__lista
+      li
+        gap: .5rem
+        margin-bottom: .65rem
+
+// ==================================================
+// TEMA 4 - SLYDER DE LABORES AGRICOLAS
+// Tarjetas compactas y contenido alineado
+// Exclusivo de BG06--labores-t4
+// No modifica el font-size
+// ==================================================
+
+.BG06-cols6.BG06--labores-t4
+
+  // 1. DIMENSIONES DE LAS TARJETAS
+  .tarjeta.bgslyder2
+    min-height: 270px !important
+    height: auto !important
+    padding: 1.15rem .9rem !important
+    box-sizing: border-box
+    display: flex !important
+    flex-direction: column
+    justify-content: flex-start !important
+    align-items: center !important
+
+  // 2. ALINEACION UNIFORME DE LOS SVG
+  .tarjeta.bgslyder2 > .row.justify-content-center.mb-3
+    width: 100%
+    height: 90px
+    min-height: 90px
+    flex: 0 0 90px
+    margin: 0 0 .75rem !important
+    display: flex !important
+    align-items: center !important
+    justify-content: center !important
+
+    .col-5
+      width: auto !important
+      max-width: 100% !important
+      flex: 0 0 auto !important
+      padding: 0
+      display: flex
+      align-items: center
+      justify-content: center
+
+      img
+        display: block
+        width: 95px !important
+        max-width: 95px !important
+        height: auto !important
+        margin: 0 auto !important
+
+  // 3. TEXTO CENTRADO SIN MODIFICAR FONT-SIZE
+  .tarjeta.bgslyder2 > p
+    width: 100%
+    margin: 0 !important
+    text-align: center !important
+    overflow-wrap: break-word
+
+
+// ==================================================
+// RESPONSIVE - 992px A 1199.98px
+// Imagen del instructor permanece oculta
+// ==================================================
+
+@media (min-width: 992px) and (max-width: 1199.98px)
+  .BG06-cols6.BG06--labores-t4
+    .tarjeta.bgslyder2
+      min-height: 285px !important
+      height: auto !important
+      padding: 1.25rem 1rem !important
+
+
+// ==================================================
+// RESPONSIVE - TABLETAS Y MOVILES
+// ==================================================
+
+@media (max-width: 991.98px)
+  .BG06-cols6.BG06--labores-t4
+    .tarjeta.bgslyder2
+      min-height: 0 !important
+      height: auto !important
+      padding: 1.25rem !important
+
+    .tarjeta.bgslyder2 > .row.justify-content-center.mb-3
+      height: 80px
+      min-height: 80px
+      flex-basis: 80px
+
+      .col-5 img
+        width: 70px !important
+        max-width: 70px !important
+
+
+// ==================================================
+// MOVILES PEQUENOS
+// ==================================================
+
+@media (max-width: 575.98px)
+  .BG06-cols6.BG06--labores-t4
+    .tarjeta.bgslyder2
+      padding: 1rem !important
+
+
+// ==================================================
+// TEMA 4 - SLYDER DE LABORES AGRICOLAS
+// Ajuste de posicion y separacion entre SVG y texto
+// Exclusivo de BG06--labores-t4
+// ==================================================
+
+// 1. Subir ligeramente el slyder en escritorio
+@media (min-width: 1200px)
+  .BG06-cols6.BG06--labores-t4
+    .col-lg-8
+      .slyder-f
+        transform: translateY(-15px)
+
+// 2. Separar los SVG de los textos en todas las pantallas
+.BG06-cols6.BG06--labores-t4
+  .tarjeta.bgslyder2
+    > .row.justify-content-center.mb-3
+      margin-bottom: 1.5rem !important
+
+
+// ==================================================
+// TEMA 4 - SLYDER DE LABORES AGRICOLAS
+// Igualar altura de las seis tarjetas
+// Sin modificar otros SlyderF
+// ==================================================
+
+.BG06-cols6.BG06--labores-t4
+  .tarjeta.bgslyder2
+    box-sizing: border-box
+
+// RESPONSIVE - TABLETAS Y MOVILES
+@media (max-width: 991.98px)
+  .BG06-cols6.BG06--labores-t4
+    .tarjeta.bgslyder2
+      height: 340px !important
+      min-height: 340px !important
+
+
+// ==================================================
+// TEMA 4 - IGUALAR ALTURA DE TODAS LAS TARJETAS
+// La altura se adapta al contenido mas largo
+// Exclusivo de BG06--labores-t4
+// ==================================================
+
+.BG06-cols6.BG06--labores-t4
+
+  .slyder-f
+    .horizontal-scroll
+      align-items: stretch !important
+
+      > .slyder-f__slyde
+        display: flex !important
+        flex-direction: column
+
+        > .tarjeta.bgslyder2
+          flex: 1 1 auto
+          height: auto !important
+          min-height: 270px !important
+
+.recurso-herramientas-muestreo
+  width: 100%
+
+  // Distribucion general
+  &__layout
+    display: flex
+    align-items: stretch
+    width: 100%
+    gap: 0
+    margin: 0
+    padding: 0
+
+    > .col-xl-7
+      flex: 0 0 58.333333%
+      width: 58.333333%
+      max-width: 58.333333%
+      padding: 0
+      margin: 0
+
+    > .recurso-herramientas-muestreo__col-imagen
+      flex: 0 0 41.666667%
+      width: 41.666667%
+      max-width: 41.666667%
+      padding: 0
+      margin: 0
+
+  // Cajon beige
+  &__contenido
+    background-color: #F8EDD3
+    width: 100%
+    height: 100%
+    padding: 1.5rem 2.5rem
+    box-sizing: border-box
+    display: flex
+    align-items: center
+
+  // Lista
+  &__lista
+    width: 100%
+    margin: 0
+    padding: 0
+
+    li
+      display: flex
+      align-items: flex-start
+      gap: .65rem
+      margin-bottom: .5rem
+
+      &:last-child
+        margin-bottom: 0
+
+      i
+        color: #FFB241 !important
+        flex: 0 0 auto
+        margin-top: .25rem
+
+      p
+        margin: 0
+        min-width: 0
+        line-height: 1.5
+        color: #12263F
+
+  // Contenedor del SVG
+  &__col-imagen
+    position: relative
+    min-width: 0
+    overflow: hidden
+    background-color: #F8EDD3
+
+  &__imagen
+    position: absolute
+    inset: 0
+    width: 100%
+    height: 100%
+    margin: 0
+    overflow: hidden
+
+    img
+      display: block
+      width: 100%
+      height: 100%
+      max-width: none
+      object-fit: fill
+      transform: scaleX(1.035)
+      transform-origin: left center
+
+// ==================================================
+// RESPONSIVE - TABLETAS Y MOVILES
+// ==================================================
+
+@media (max-width: 1199.98px)
+  .recurso-herramientas-muestreo
+    &__layout
+      display: block
+
+      > .col-xl-7
+        width: 100%
+        max-width: 100%
+        flex: none
+
+    &__contenido
+      height: auto
+      padding: 1.5rem 2rem
+
+@media (max-width: 575.98px)
+  .recurso-herramientas-muestreo
+    &__contenido
+      padding: 1.25rem
+
+    &__lista
+      li
+        gap: .5rem
+        margin-bottom: .65rem
+
+@media (min-width: 1200px) and (max-width: 1499.98px)
+  .recurso-herramientas-muestreo
+    .recurso-herramientas-muestreo__imagen
+      img
+        transform: scale(1.035, 1.10)
+        transform-origin: left center
+
+// ==================================================
+// TEMA 2 - CINCO TARJETAS DE REFERENTES
+// Diseno compacto segun imagen de referencia
+// No afecta tarjetas de otros temas
+// ==================================================
+
+.tema2-cinco-referentes
+
+  // Dimensiones internas de cada tarjeta
+  > .tarjeta
+    padding: 2rem .75rem 2.75rem !important
+    text-align: center
+    min-width: 0
+
+  // Separacion entre SVG y parrafo
+  > .tarjeta > .row
+    margin-bottom: 1rem !important
+
+  // Tamano y posicion de los SVG
+  > .tarjeta figure
+    margin-bottom: 0
+
+    img
+      display: block
+      width: 85px
+      max-width: 100%
+      height: auto
+      margin-left: auto
+      margin-right: auto
+
+  // Texto igual al estilo de referencia
+  > .tarjeta > p
+    width: 100%
+    max-width: 185px
+    margin: 0 auto
+    font-size: 1rem
+    font-weight: 400
+    line-height: 1.5
+    text-align: center
+    color: #12263F !important
+
+
+// TABLETAS: dos tarjetas por fila
+@media (min-width: 768px) and (max-width: 991.98px)
+  .tema2-cinco-referentes
+    > .tarjeta
+      flex: 0 0 50%
+      max-width: 50%
+
+
+// MOVILES: una tarjeta por fila
+@media (max-width: 767.98px)
+  .tema2-cinco-referentes
+    > .tarjeta
+      flex: 0 0 100%
+      max-width: 100%
+      padding: 1.5rem 1rem !important
+
+    > .tarjeta > p
+      max-width: 260px
+
+.tarjeta.color-primario.verde-oscuro
+  background-color: #A0E57E
+
+.tarjeta.color-primario.verde
+  background-color: #C2F6A0
+
+.tarjeta.color-acento-botones.cafe
+  background-color: #E9D2A7
+
+.tarjeta.color-primario-claro
+  background-color: #E8D5D5
+
+// REVISAR ANTES DE CAMBIAR: este selector también afecta TODOS los h3, h4 y p del sitio.
+.tarjeta.color-acento-botones.cafe, h4, h3, p, b
+  color: #000 !important
+
+.tarjeta.color-acento-contenido.naranja
+  background: #FFC96D !important
+
+.tarjeta.color-acento-contenido.rosa
+  background-color: #FFA698 !important
+
+.tarjeta.color-acento-contenido
+  background-color: #E8CB91 !important
+
+.recurso-lista-muestreo
+
+  // Cajon beige con bordes redondeados
+  .recurso-lista-muestreo__cajon
+    background-color: #F8EDD3
+    border-radius: 12px
+    padding: 1.5rem 2rem
+    width: 100%
+    height: 100%
+    box-sizing: border-box
+    margin-bottom: 0
+
+// TABLETAS Y MOVILES
+@media (max-width: 991.98px)
+  .recurso-lista-muestreo
+    .recurso-lista-muestreo__cajon
+      height: auto
+      padding: 1.5rem
+
+// MOVILES PEQUENOS
+@media (max-width: 575.98px)
+  .recurso-lista-muestreo
+    .recurso-lista-muestreo__cajon
+      padding: 1rem
+
+// ==================================================
+// TEMA 2 - LINEA DE TIEMPO C
+// Estados de progreso: a, b y c
+// Ajuste exclusivo de recurso-linea-pasos
+// ==================================================
+
+.recurso-linea-pasos
+  .linea-tiempo-c
+
+    // 1. ESTADO INICIAL: LINEA GRIS Y CIRCULOS BLANCOS
+    .linea-tiempo-c__header__item
+      .linea-tiempo-c__header__item__line-container
+        &::before,
+        &::after
+          background-color: #CBCBCB !important
+
+      .linea-tiempo-c__header__item__dot
+        background-color: #FFFFFF !important
+        border: 2px solid #CBCBCB !important
+
+        &::after
+          content: none !important
+
+    // 2. ETAPAS COMPLETADAS: LINEA Y BORDE MARRON
+    .linea-tiempo-c__header__item--before
+      .linea-tiempo-c__header__item__line-container
+        &::before,
+        &::after
+          background-color: #982C03 !important
+
+      .linea-tiempo-c__header__item__dot
+        background-color: #FFFFFF !important
+        border-color: #982C03 !important
+
+    // 3. ETAPA ACTIVA: BORDE Y CENTRO MARRON
+    .linea-tiempo-c__header__item--active
+      .linea-tiempo-c__header__item__line-container
+        &::before
+          background-color: #982C03 !important
+
+      .linea-tiempo-c__header__item__dot
+        position: relative
+        background-color: #FFFFFF !important
+        border-color: #982C03 !important
+
+        &::after
+          content: "" !important
+          display: block
+          position: absolute
+          width: 8px
+          height: 8px
+          background-color: #982C03 !important
+          border-radius: 50%
+          left: 50%
+          top: 50%
+          transform: translate(-50%, -50%)
+
+    // 4. PRIMER CIRCULO: SIN PUNTO INTERIOR
+    .linea-tiempo-c__header__item:first-child
+      .linea-tiempo-c__header__item__line-container
+        &::before
+          background-color: transparent !important
+
+      &.linea-tiempo-c__header__item--active
+        .linea-tiempo-c__header__item__dot
+          &::after
+            content: none !important
+
+    // 5. ULTIMO CIRCULO: SIN LINEA A LA DERECHA
+    .linea-tiempo-c__header__item:last-child
+      .linea-tiempo-c__header__item__line-container
+        &::after
+          background-color: transparent !important
+
+.tarjeta--C03
+  background-color: #E8D5D5
+
+.acordion
+  .acordion__activo
+    background-color: #F8EDD3
+  .acordion__accion__btn--b
+    background-color: #982C03  
+    border: none
+    color: #ffffff
+  .acordion__accion__btn--a
+    background-color: #982C03
+    border: none
+    color: #ffffff
+
+// ==================================================
+// TEMA 2 - IMAGEN PLANIFICACION DE COSECHA
+// Alinear imagen con el contenido de la derecha
+// Exclusivo de este recurso
+// ==================================================
+
+@media (min-width: 992px)
+  .recurso-imagen-cosecha
+    align-items: stretch
+
+    > .col-lg-5
+      position: relative
+      min-width: 0
+
+      figure
+        position: absolute
+        inset: 0
+        width: 100%
+        height: 100%
+        margin: 0
+
+        img
+          display: block
+          width: 100%
+          height: 100%
+          max-width: 100%
+          object-fit: fill
+
+
+// ==================================================
+// TEMA 2 - ELIMINAR FRANJA DERECHA DE IMG-46
+// Ajuste exclusivo de esta imagen
+// ==================================================
+
+@media (min-width: 1200px)
+  .recurso-herramientas-muestreo
+    .recurso-herramientas-muestreo__imagen
+      img[src*="img-46"]
+        transform: scale(1.12, 1.10)
+        transform-origin: left center
+
+.lista-ol--cuadro__vineta
+  color: #000 !important
+  font-weight: bold !important
+
+// ==================================================
+// TEMA 2 - IMAGEN COSECHA DE PAPA
+// Imagen completa, sin deformar ni recortar
+// Ajuste exclusivo de este recurso
+// ==================================================
+
+@media (min-width: 992px)
+  .recurso-cosecha-papa
+    align-items: flex-start
+
+    > .col-lg-5
+      position: static
+      align-self: flex-start
+
+      figure
+        position: static
+        width: 100%
+        height: auto
+        margin: 0
+
+        img
+          display: block
+          width: 100%
+          max-width: 100%
+          height: auto
+          max-height: none
+          object-fit: contain
+          object-position: center top
+
+.linea-tiempo-c__header__btn, .pasos-b__header__btn--left, .pasos-b__header__btn--right, .linea-tiempo-c__header__btn--left, .linea-tiempo-c__header__btn--right
+  background-color: #982C03
+  color: #ffff !important
+  border: none !important
+
+
+// ==================================================
+// TEMA 2 - COSECHA DE PAPA
+// Igualar la altura visual del texto y la imagen
+// Sin modificar la fotografia ni otros recursos
+// ==================================================
+
+@media (min-width: 992px)
+  .recurso-cosecha-papa
+
+    > .col-lg-7
+      > .row
+
+        // Cajon verde: reducir espacio vertical
+        > .recurso-tiempo__nota
+          padding-top: .75rem
+          padding-bottom: .75rem
+          margin-bottom: .5rem !important
+
+        // Parrafo intermedio
+        > p
+          margin-bottom: .5rem !important
+
+        // Cajon beige: ajustar altura final
+        > .cajon.C01
+          padding-top: 1rem !important
+          padding-bottom: 1rem !important
+          margin-bottom: 0 !important
+
+.recurso-mantenimiento-img
+  background-image: url('../assets/curso/temas/t3/img-01.png')
+  background-position: center
+  background-size: cover
+  background-repeat: no-repeat
+
+// ======================================================
+// TEMA 3 - CALIBRACIÓN Y AJUSTES DE MAQUINARIA
+// ======================================================
+
+// Imagen rectangular y listado de beneficios
+
+.tema3-rv .recurso-calibracion-t3
+  width: 100%
+  padding: 2rem 2.5rem
+  background-color: #EEFFDB
+
+  .recurso-calibracion-t3__imagen
+    width: 100%
+    height: 100%
+    display: flex
+    align-items: center
+    justify-content: center
+    overflow: hidden
+
+    figure
+      width: 100%
+      height: 100%
+      margin: 0
+
+    img
+      display: block
+      width: 100%
+      max-width: 100%
+      height: 100%
+      object-fit: cover
+      object-position: center
+
+  .recurso-suelos-arenosos__contenido
+    height: 100%
+    padding: 1.5rem
+    display: flex
+    align-items: center
+
+  .recurso-suelos-arenosos__lista
+    margin-bottom: 0
+
+    li
+      margin-bottom: .65rem
+
+      &:last-child
+        margin-bottom: 0
+
+
+// ======================================================
+// TEMA 3 - FRANJA DE CONCLUSIÓN
+// ======================================================
+
+.recurso-conclusion-t3
+  width: 100%
+  background-color: #194F06
+  overflow: hidden
+
+  .recurso-conclusion-t3__icono
+    background-color: #A2E580
+    width: 85px
+    height: 100%
+    display: flex
+    align-items: center
+    justify-content: center
+    padding: .5rem
+
+    figure
+      width: 100%
+      margin: 0
+      display: flex
+      align-items: center
+      justify-content: center
+
+    img
+      width: 100%
+      max-width: 70px
+      height: auto
+      object-fit: contain
+
+  .recurso-conclusion-t3__contenido
+    background-color: #194F06
+    height: 100%
+    min-height: 95px
+    padding: 1.25rem
+    display: flex
+    align-items: center
+
+    p
+      color: #FFFFFF
+      margin-bottom: 0
+      line-height: 1.5
+
+
+// ======================================================
+// RESPONSIVE - TABLET Y CELULAR
+// ======================================================
+
+@media (max-width: 1199.98px)
+  .tema3-rv .recurso-calibracion-t3
+    padding: 1.5rem
+
+    .recurso-suelos-arenosos__contenido
+      padding: 1.25rem
+
+@media (max-width: 991.98px)
+  .tema3-rv .recurso-calibracion-t3
+    padding: 1.25rem
+
+    .recurso-suelos-arenosos__contenido
+      padding: 1.25rem
+
+  .recurso-conclusion-t3
+    .recurso-conclusion-t3__icono
+      width: 75px
+
+    .recurso-conclusion-t3__contenido
+      padding: 1rem
+
+@media (max-width: 767.98px)
+  .tema3-rv .recurso-calibracion-t3
+    padding: 1rem
+
+    .recurso-suelos-arenosos__contenido
+      padding: 1rem
+
+  .recurso-conclusion-t3
+    .recurso-conclusion-t3__contenido
+      min-height: auto
+      padding: 1.25rem
+
+@media (max-width: 575.98px)
+  .tema3-rv .slyder-etapas-bg .tarjeta--C02
+    padding: 1rem !important
+
+  .tema3-rv .recurso-calibracion-t3
+    padding: .75rem
+
+    .recurso-suelos-arenosos__contenido
+      padding: 1rem
+
+.tema5-practicas-suelo
+
+  // Igualar la altura de las tarjetas por fila
+  > .col-lg-6
+    display: flex
+
+  // Estructura de cada tarjeta
+  .tema5-practicas-suelo__tarjeta
+    position: relative
+    width: 100%
+    flex: 1 1 auto
+    min-height: 122px
+    padding: 1rem 1rem .75rem 138px
+    display: flex
+    align-items: flex-start
+    box-sizing: border-box
+
+    // Fondo verde detras del SVG
+    &::before
+      content: ""
+      position: absolute
+      top: 0
+      right: 0
+      bottom: 0
+      left: 60px
+      background-color: #A0E57E
+      border-radius: 18px
+      z-index: 0
+
+  // SVG circular
+  .tema5-practicas-suelo__icono
+    position: absolute
+    top: 0
+    left: 0
+    width: 122px
+    height: 122px
+    max-width: none
+    object-fit: contain
+    display: block
+    z-index: 1
+
+  // Contenido de texto
+  .tema5-practicas-suelo__contenido
+    position: relative
+    z-index: 1
+    width: 100%
+    min-width: 0
+
+    h4
+      font-size: 1rem
+      font-weight: 700
+      line-height: 1.3
+      margin: 0 0 .5rem
+      color: #12263F !important
+
+    p
+      font-size: 1rem
+      font-weight: 400
+      line-height: 1.35
+      margin: 0
+      color: #12263F !important
+      overflow-wrap: break-word
+
+// ==================================================
+// RESPONSIVE - TABLETAS
+// Una tarjeta por fila
+// ==================================================
+
+@media (max-width: 991.98px)
+  .tema5-practicas-suelo
+
+    .tema5-practicas-suelo__tarjeta
+      min-height: 122px
+      padding-right: 1.25rem
+
+// ==================================================
+// RESPONSIVE - MOVILES
+// Mantener tipografia de 1rem
+// ==================================================
+
+@media (max-width: 575.98px)
+  .tema5-practicas-suelo
+
+    .tema5-practicas-suelo__tarjeta
+      min-height: 110px
+      padding: .85rem .85rem .85rem 112px
+
+      &::before
+        left: 48px
+        border-radius: 15px
+
+    .tema5-practicas-suelo__icono
+      width: 104px
+      height: 104px
+
+    .tema5-practicas-suelo__contenido
+      h4
+        margin-bottom: .4rem
+
+// ==================================================
+// MOVILES MUY PEQUENOS - MENOS DE 360 PX
+// ==================================================
+
+@media (max-width: 359.98px)
+  .tema5-practicas-suelo
+
+    .tema5-practicas-suelo__tarjeta
+      padding-left: 92px
+
+      &::before
+        left: 38px
+
+    .tema5-practicas-suelo__icono
+      width: 85px
+      height: 85px
+
+// ======================================================
+// TEMA 3 - ALINEACIÓN DE COSECHADORA Y LISTADO
+// ======================================================
+
+@media (min-width: 1200px)
+  .tema3-rv .recurso-cosechadora-t3
+    padding: 1.5rem 1.25rem
+
+    .row
+      align-items: stretch
+
+    // Columna de la imagen
+    .col-xl-5
+      display: flex
+      align-items: flex-start
+
+    .recurso-suelos-arenosos__imagen
+      width: 100%
+      height: auto
+      min-height: 0
+      display: flex
+      align-items: flex-start
+      justify-content: center
+      background-color: transparent
+
+      figure
+        width: 100%
+        height: auto
+        margin: 0
+        padding: 0
+
+      img
+        display: block
+        width: 100%
+        max-width: 100%
+        height: auto
+        object-fit: contain
+
+    // Columna del contenido
+    .col-xl-7
+      display: flex
+      flex-direction: column
+      min-width: 0
+
+      > p
+        margin-bottom: .75rem
+        line-height: 1.4
+
+    // Cajón blanco
+    .recurso-suelos-arenosos__contenido
+      width: 100%
+      height: auto
+      min-height: 0
+      flex: 1 1 auto
+      padding: 1.15rem 1.25rem
+      display: flex
+      align-items: stretch
+      box-sizing: border-box
+
+    // Distribución de los elementos
+    .recurso-suelos-arenosos__lista
+      width: 100%
+      margin: 0
+      padding: 0
+      display: flex
+      flex-direction: column
+      justify-content: space-between
+      gap: .55rem
+
+      li
+        display: flex
+        align-items: flex-start
+        gap: .55rem
+        margin: 0 !important
+        padding: 0
+        width: 100%
+
+        i
+          flex: 0 0 auto
+          margin: .2rem 0 0 0
+          font-size: 1rem
+          color: #FFB241 !important
+
+        p
+          flex: 1
+          min-width: 0
+          margin: 0
+          padding: 0
+          font-size: .95rem
+          line-height: 1.35
+          letter-spacing: 0
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -1,0 +1,551 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371" height="241.143" viewBox="0 0 371 241.143">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectángulo_467871" data-name="Rectángulo 467871" width="371" height="241.143" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <rect id="Rectángulo_467870" data-name="Rectángulo 467870" width="385.365" height="250.803" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-3">
+      <rect id="Rectángulo_467859" data-name="Rectángulo 467859" width="8.717" height="22.707" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-5">
+      <rect id="Rectángulo_467860" data-name="Rectángulo 467860" width="28.835" height="38.247" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-6">
+      <rect id="Rectángulo_467861" data-name="Rectángulo 467861" width="33.471" height="37.321" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-7">
+      <rect id="Rectángulo_467862" data-name="Rectángulo 467862" width="54.26" height="62.388" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-8">
+      <rect id="Rectángulo_467863" data-name="Rectángulo 467863" width="58.631" height="53.401" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-9">
+      <rect id="Rectángulo_467864" data-name="Rectángulo 467864" width="65.785" height="27.815" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-10">
+      <rect id="Rectángulo_467865" data-name="Rectángulo 467865" width="69.376" height="27.649" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-11">
+      <rect id="Rectángulo_467866" data-name="Rectángulo 467866" width="78.549" height="22.978" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-12">
+      <rect id="Rectángulo_467867" data-name="Rectángulo 467867" width="73.95" height="15.95" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-13">
+      <rect id="Rectángulo_467868" data-name="Rectángulo 467868" width="69.713" height="58.648" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-14">
+      <rect id="Rectángulo_470168" data-name="Rectángulo 470168" width="337.091" height="236" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-16">
+      <rect id="Rectángulo_470135" data-name="Rectángulo 470135" width="57.867" height="38.432" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-17">
+      <rect id="Rectángulo_470136" data-name="Rectángulo 470136" width="18.074" height="42.889" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-18">
+      <rect id="Rectángulo_470137" data-name="Rectángulo 470137" width="31.078" height="71.158" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-19">
+      <rect id="Rectángulo_470138" data-name="Rectángulo 470138" width="22.945" height="37.095" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-20">
+      <rect id="Rectángulo_470139" data-name="Rectángulo 470139" width="29.377" height="11.016" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-21">
+      <rect id="Rectángulo_470141" data-name="Rectángulo 470141" width="36.237" height="38.401" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-22">
+      <rect id="Rectángulo_470140" data-name="Rectángulo 470140" width="22.754" height="38.401" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-23">
+      <rect id="Rectángulo_470144" data-name="Rectángulo 470144" width="21.869" height="17.385" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-24">
+      <rect id="Rectángulo_470142" data-name="Rectángulo 470142" width="9.536" height="4.258" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-25">
+      <rect id="Rectángulo_470143" data-name="Rectángulo 470143" width="21.869" height="10.292" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-26">
+      <rect id="Rectángulo_470145" data-name="Rectángulo 470145" width="15.341" height="13.818" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-28">
+      <rect id="Rectángulo_470147" data-name="Rectángulo 470147" width="14.712" height="14.716" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-29">
+      <rect id="Rectángulo_470148" data-name="Rectángulo 470148" width="16.031" height="11.275" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-31">
+      <rect id="Rectángulo_470152" data-name="Rectángulo 470152" width="21.103" height="39.895" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-32">
+      <rect id="Rectángulo_470153" data-name="Rectángulo 470153" width="29.542" height="67.442" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-33">
+      <rect id="Rectángulo_470154" data-name="Rectángulo 470154" width="13.748" height="8.408" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-34">
+      <rect id="Rectángulo_470155" data-name="Rectángulo 470155" width="10.424" height="13.909" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-35">
+      <rect id="Rectángulo_470156" data-name="Rectángulo 470156" width="9.86" height="14.014" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-37">
+      <rect id="Rectángulo_470158" data-name="Rectángulo 470158" width="13.747" height="8.408" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-39">
+      <rect id="Rectángulo_470160" data-name="Rectángulo 470160" width="9.859" height="14.014" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-40">
+      <rect id="Rectángulo_470161" data-name="Rectángulo 470161" width="8.171" height="2.366" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-41">
+      <rect id="Rectángulo_470162" data-name="Rectángulo 470162" width="12.739" height="11.696" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-42">
+      <rect id="Rectángulo_470163" data-name="Rectángulo 470163" width="43.454" height="15.361" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-43">
+      <rect id="Rectángulo_470164" data-name="Rectángulo 470164" width="35.792" height="46.097" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-44">
+      <rect id="Rectángulo_470165" data-name="Rectángulo 470165" width="76.582" height="21.855" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-45">
+      <rect id="Rectángulo_470166" data-name="Rectángulo 470166" width="16.037" height="9.808" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="Enmascarar_grupo_1188423" data-name="Enmascarar grupo 1188423" clip-path="url(#clip-path)">
+    <g id="Grupo_1204090" data-name="Grupo 1204090" transform="translate(-6.815 -6.486)">
+      <rect id="Rectángulo_467824" data-name="Rectángulo 467824" width="370.269" height="247.626" transform="translate(7.36)" fill="#c2f6a0"/>
+      <rect id="Rectángulo_467825" data-name="Rectángulo 467825" width="370.269" height="80.68" transform="translate(6.815 166.945)" fill="#e8cb91"/>
+      <g id="Grupo_1204089" data-name="Grupo 1204089" transform="translate(0 2.337)">
+        <g id="Grupo_1204088" data-name="Grupo 1204088" clip-path="url(#clip-path-2)">
+          <rect id="Rectángulo_467826" data-name="Rectángulo 467826" width="385.364" height="222.169" fill="#ccecfc"/>
+          <g id="Grupo_1204058" data-name="Grupo 1204058" transform="translate(274.09 166.363)">
+            <g id="Grupo_1204057" data-name="Grupo 1204057" clip-path="url(#clip-path-3)">
+              <image id="Rectángulo_467858" data-name="Rectángulo 467858" width="7.64" height="17.735" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAABBCAYAAADCHcS9AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAKJSURBVFhH7Zi9btRAFIXv2Ov9A5GXQOIJEO/Ae0SioIGCElFBQRN+UqDwbnSIIhsgiM2y7MbMdWwrnrkzc8aemCZfY+8qZ869587Y2qi3jx+W5EApRfcODmi+XFSf//7Z0tlqVd33xWt4E2T1dTRaw6FtovrWUNXXvqD6qEhTpBBlmCKF0TeNOn7xrE2qLEvar77Wn67YfvtS34XhhUIpKHqjXSL5dPm6uu5+nlZXZn++onK7qe59RaqTdx8gQ+6enzzM4fppdY3l+PtzUp+P3pdlvVAflC4E1XOh2RAzJkZ/svxo71KOzoS7QAnpLcNmTteRupAWZkL63udQWhhh9IMvGvpmpoBx+vSi4fXMzVmVQJI+fWsYswkkUH1r2HcTNKD6qE1jdhFzPhnWOw2lxcwufE8Zl95p6FsMwaXvGLoGj4LoO4ZjbBx406TqPkN3mqv6WP2o70PGilSKLua8hfSWoRSd1IVrpiE9vGlMkB0p0duwL6Khb2a370MTU58/enD/1cX5D/37fUPbizVd7ne03+0om+T6j/ERo4Wpl08O3YFr5ss7lOc5TWYLyoqCJsWUpgt9n+mCdFcxB59T8Bjy1+7Fct19oY1zXUBVhC6sKYRxFRPsMJamkNnyLuVTXchsTsX86t8uTMdQ16R7wiMy8el5NGzc2RVDzBiffrP+Tb/OTvEnDVc/hEYPG6bqHj9oibAM5ejwOEN6y1COzv6udDzFQ/rekSrkKS7w/2d40wQNXbNCMfWtoetgo7NC9a1hqoMdImqGZhexcbPeY2gvZnbhj1vWewyHRezSdwxdg0dB9B3DMTYOvGlSdQ8bpuoeNkyFZShHh8cZ0luGcnT2d7fvQxmif25dBfQVyxHTAAAAAElFTkSuQmCC"/>
+            </g>
+          </g>
+          <g id="Grupo_1204087" data-name="Grupo 1204087">
+            <g id="Grupo_1204086" data-name="Grupo 1204086" clip-path="url(#clip-path-2)">
+              <path id="Trazado_1074464" data-name="Trazado 1074464" d="M406.365,159.2a44.606,44.606,0,0,0-5.076-16.444c-1.3-2.582-2.774-5.868-5.6-7.4-2.41-.479-4.37.523-6.291,2.589-1.407,1.512-2.87,2.971-4.213,4.555-1.485,2.314-3.51,4.05-4.534,6.6-.367.926-.067,3.192-.189,3.845-.445,2.347-1.14,4.634-1.516,6.991-.446,2.747-1.132,8.689,1.333,10.95,3.254,2.98,9.025,2.806,13.392,2.776,3.918-.03,9.045.312,11.94-2.362,3.17-2.917,1.085-8.686.758-12.1" transform="translate(-35.077 2.451)" fill="#c87b6b"/>
+              <g id="Grupo_1204061" data-name="Grupo 1204061" transform="translate(343.427 137.884)" opacity="0.4" style="mix-blend-mode: multiply;isolation: isolate">
+                <g id="Grupo_1204060" data-name="Grupo 1204060">
+                  <g id="Grupo_1204059" data-name="Grupo 1204059" clip-path="url(#clip-path-5)">
+                    <path id="Trazado_1074465" data-name="Trazado 1074465" d="M407.107,163.807a8.318,8.318,0,0,1-1.679,3.458,1.366,1.366,0,0,1-2.108,0c-5.18-5.858-2.771-13.887-3.823-20.668a13.183,13.183,0,0,0-1.479-4.881c.173,1.13.415,2.244.639,3.374.628,3.165,1.25,6.373-.181,9.432a1.326,1.326,0,0,1-2.045.472c-4.532-4.086-4.587-13.556-2.85-18.647a.176.176,0,0,1,.027-.054c-.172-.288-.34-.574-.5-.863a8.2,8.2,0,0,0-3.717,2.516c-1.407,1.512-2.871,2.971-4.213,4.554-1.486,2.315-3.51,4.051-4.534,6.6-.367.926-.067,3.191-.189,3.844-.445,2.348-1.14,4.636-1.516,6.991-.446,2.747-1.132,8.689,1.333,10.95,3.254,2.981,9.025,2.807,13.392,2.777,3.918-.031,9.044.311,11.94-2.363,1.97-1.811,1.91-4.731,1.5-7.5" transform="translate(-378.504 -135.43)" fill="#8b4a35"/>
+                  </g>
+                </g>
+              </g>
+              <path id="Trazado_1074466" data-name="Trazado 1074466" d="M379.4,161.295q.065-.66.1-1.32c.269-5.756-.549-11.557-1.288-17.273-.169-1.326-.322-3.026-.68-4.661a12.081,12.081,0,0,0-1.413-2.884c-2.368-3.438-5.625-2.112-8.758-1.2-6.243,3.189-10.762,9.7-13.26,15.135-1.787,3.86-3.379,7.916-4.813,12.052-6.719,2.112-7.334,13.921-8.654,18.632-2.662,9.455,4.954,10.048,13.877,10.241,7.869.164,19.077,1.6,25.711-3.058,4.943-3.471,4.229-9.366,2.132-14.8a69.318,69.318,0,0,0-2.957-10.867" transform="translate(-31.517 2.409)" fill="#c87b6b"/>
+              <path id="Trazado_1074467" data-name="Trazado 1074467" d="M327.109,150.067c-.3-3.14.5-6.333.449-9.479-.066-4.482-4.07-10.6-10.272-8.2a14.591,14.591,0,0,0-4.476,2.811,9.132,9.132,0,0,0-1.32,1.247c-.694.708-1.373,1.427-2.047,2.147-2.5,2.7-5.993,4.4-8.856,6.789A11.835,11.835,0,0,0,296.5,153c-.535,4.048-.789,8.114-1.152,12.177-1.912,3.6-1.617,6.737,3.923,7.347,3.843.426,8.575-.669,12.368-1.161,4.325-.558,10.5-.517,14.32-2.659a1.783,1.783,0,0,0,1.48-1.507,84.248,84.248,0,0,0-.326-17.134" transform="translate(-27.271 2.389)" fill="#c87b6b"/>
+              <g id="Grupo_1204064" data-name="Grupo 1204064" transform="translate(267.006 137.694)" opacity="0.4" style="mix-blend-mode: multiply;isolation: isolate">
+                <g id="Grupo_1204063" data-name="Grupo 1204063">
+                  <g id="Grupo_1204062" data-name="Grupo 1204062" clip-path="url(#clip-path-6)">
+                    <path id="Trazado_1074468" data-name="Trazado 1074468" d="M327.109,150.006c-.3-3.14.5-6.333.449-9.479a10.207,10.207,0,0,0-1.7-5.284,55.027,55.027,0,0,1,.063,5.761c-.139,3.6-.117,8.7-3.009,11.61-1.981,1.991-6.122,3.028-8.408.753a13.188,13.188,0,0,1-2.92-5.032c.188,2.616.3,5.26-1.6,7.146a8.325,8.325,0,0,1-8.222,2.395c-4.67-1.24-3.192-7.784-1.4-12.343a11.9,11.9,0,0,0-3.86,7.41c-.535,4.048-.789,8.114-1.152,12.177-1.912,3.6-1.617,6.737,3.923,7.347,3.843.426,8.575-.669,12.368-1.161,4.325-.558,10.5-.517,14.32-2.659a1.783,1.783,0,0,0,1.48-1.507,84.248,84.248,0,0,0-.326-17.134" transform="translate(-294.277 -135.243)" fill="#8b4a35"/>
+                  </g>
+                </g>
+              </g>
+              <path id="Trazado_1074469" data-name="Trazado 1074469" d="M334.174,161.788c-5.39-3.453-11.231-4.708-17.683-2.878-3.569,1.011-8.077,2.518-10.725,5.136a35.928,35.928,0,0,0-3.647.607c-6.451,1.413-10.32,6.146-13.593,10.837a1.8,1.8,0,0,0-.492.393c-4.78,5.532,2.233,8.445,7.7,8.893,4.746.376,9.165.322,13.882,1.211,5.587,1.05,11.041,2.015,16.428-.074a1.067,1.067,0,0,0,.487-.367c5.227-1.782,9.551-5.989,10.162-10.752,1.427-.8,2.964-1.478,3.854-2.787,2.848-4.206-3.055-8.09-6.375-10.219" transform="translate(-26.546 2.865)" fill="#c87b6b"/>
+              <g id="Grupo_1204067" data-name="Grupo 1204067" transform="translate(307.905 135.747)" opacity="0.4" style="mix-blend-mode: multiply;isolation: isolate">
+                <g id="Grupo_1204066" data-name="Grupo 1204066">
+                  <g id="Grupo_1204065" data-name="Grupo 1204065" clip-path="url(#clip-path-7)">
+                    <path id="Trazado_1074470" data-name="Trazado 1074470" d="M386.2,177.575c-2.355-1.667-3.095-5.158-3.67-7.575-.411-1.72-.693-3.463-.994-5.194-.41-6.069-1.861-12.166-1.663-18.226.023-.659.054-1.316.083-1.975-.152.219-.307.434-.453.659a.244.244,0,0,1-.458-.068c-.647-3.352-1.069-7.249-2.993-10.046a6.138,6.138,0,0,0-.894-1.04c-.036-.008-.072-.013-.107-.021a2.458,2.458,0,0,0-.92-.36,2.115,2.115,0,0,1-.428-.347c-.135-.143-.392.06-.24.2.042.048.105.086.147.133-1.473.139-2.72,1.822-3.365,3.361-2.44,5.759-5.381,11.536-7.054,17.517-.125.468.25.814.764.86a1.909,1.909,0,0,1,.925,1.521c-3.89-1.048-7.246,6.522-9.358,9.831a6.58,6.58,0,0,0-1.481-2.481.869.869,0,0,0-1.234.142c-1.45,2.218-1.949,4.778-2.93,7.165-1.36,3.272-3.07,6.41-4.082,9.779-2.724-.158-4.413,1.381-6.2,3.195a.674.674,0,0,0,.166,1.135c4.152,1.821,8.71,2.731,13.162,3.822,2.437.6,4.783,1.444,7.247,1.956.2.038.4.052.608.093a.636.636,0,0,0,.016.33,4.346,4.346,0,0,0,.58,1.131,5.408,5.408,0,0,1,.522,1.836.916.916,0,0,0,1.181.767c6.692-2.031,13.539-3.317,19.787-6.324,2.187-1.058,4.3-2.128,6.531-3.127,1.238-.544,3.495-1.363,4.031-2.608,1.389-3.272-5.135-4.587-7.225-6.042" transform="translate(-339.354 -133.331)" fill="#8b4a35"/>
+                  </g>
+                </g>
+              </g>
+              <g id="Grupo_1204070" data-name="Grupo 1204070" transform="translate(306.538 143.809)" opacity="0.4" style="mix-blend-mode: multiply;isolation: isolate">
+                <g id="Grupo_1204069" data-name="Grupo 1204069">
+                  <g id="Grupo_1204068" data-name="Grupo 1204068" clip-path="url(#clip-path-8)">
+                    <path id="Trazado_1074471" data-name="Trazado 1074471" d="M387.673,179.015c-5.961-2.868-5.516-8.319-5.418-13.579.1-5.6-1.666-10.946-3.012-16.378-.075-.888-.146-1.785-.24-2.67-.245-2.418-1.341-6.743-5.082-4.528-3.811,2.266-4.528,7.041-4.96,10.686a66.794,66.794,0,0,0-.122,8.76,7.563,7.563,0,0,0-.958-1.391.863.863,0,0,0-1.218-.131c-5.257,4.661-5.783,11.923-7,18.107a12.92,12.92,0,0,0-1.7-1.062.794.794,0,0,0-1.105.388,20.72,20.72,0,0,1-3.924,8.277c-2.5-.288-7.084-.69-8.9-2.535a4.966,4.966,0,0,1-.522-2.266c-.007-2.356,1.012-4.639.625-6.923.045-.116.084-.242.14-.36,1.477-3.283,2.769-5.778,1.3-9.275-.081-.172-.409-.1-.328.076,1.437,3.374-.054,5.464-1.565,8.129a1.11,1.11,0,0,0-.084-.178c-.1-.2-.446-.035-.343.172a3.657,3.657,0,0,1,.194.43c-.194.346-.388.7-.56,1.066a46.573,46.573,0,0,0-2.729,8.795c-1.757,2.605-4.019,7.086-.363,9.079,1.473.809,3.723.485,5.345.738,3.285.5,6.483,1.4,9.776,1.906a21.522,21.522,0,0,0,7.434-.043c.76-.154,1.043-.991,1.842-1.244a10.927,10.927,0,0,1,3.975-.095c2.081.175,4.121.6,6.212.627,3.173.058,6.534-1.143,9.437-2.109,2.965-.982,5.97-1.969,8.852-3.131,1.561-.636,3.367-1.6,3.744-3.171.769-3.178-6.521-5.1-8.748-6.168" transform="translate(-337.847 -141.249)" fill="#8b4a35"/>
+                  </g>
+                </g>
+              </g>
+              <g id="Grupo_1204073" data-name="Grupo 1204073" transform="translate(249.774 164.9)" opacity="0.4" style="mix-blend-mode: multiply;isolation: isolate">
+                <g id="Grupo_1204072" data-name="Grupo 1204072">
+                  <g id="Grupo_1204071" data-name="Grupo 1204071" clip-path="url(#clip-path-9)">
+                    <path id="Trazado_1074472" data-name="Trazado 1074472" d="M340.986,168.437a5.86,5.86,0,0,0-1.4-1.374,10.321,10.321,0,0,0-3.128-3.289,7.217,7.217,0,0,0-.827-.69.353.353,0,0,0-.265-.076c-.479-.331-.945-.656-1.375-.953s-1.049.2-.625.547a36.363,36.363,0,0,1,3.056,2.679,5.009,5.009,0,0,1,.044,4.331c-1.291.315-2.628.559-3.815.873-2.209.574-4.426,1.122-6.676,1.57-5.17,1.012-11.218,1.418-15.27-2.094-.309-.271-.736.123-.472.405a11.042,11.042,0,0,0,1.116,1.015.2.2,0,0,0,.113.21,6.329,6.329,0,0,1,1.992,1.86c-4.568.974-9.049,2.237-13.82,2.284-.886.016-9.208-.633-8.849-2.024.583-2.222,2.863-4.31,4.306-6.151a.126.126,0,0,0-.032-.2c.15-.353-.382-.73-.765-.427-3.3,2.693-7.749,5.988-8.935,9.946-.872,2.863-6.228,3.1-8.674,4.879a3.55,3.55,0,0,0-.408,5.293c1.555,1.71,4.237,2.282,6.624,2.525,6.681.66,13.489-.446,20.082-1.3,3.986-.518,7.99-.126,11.994-.021a34.8,34.8,0,0,0,15.13-2.6.524.524,0,0,0,.337-.721c4.069-1.9,5.633-7.129,7.732-10.41a10.342,10.342,0,0,0,1.919-5.017c.233-.118.458-.243.677-.38a.478.478,0,0,0,.215-.7" transform="translate(-275.285 -161.964)" fill="#8b4a35"/>
+                  </g>
+                </g>
+              </g>
+              <g id="Grupo_1204076" data-name="Grupo 1204076" transform="translate(246.213 165.843)" opacity="0.4" style="mix-blend-mode: multiply;isolation: isolate">
+                <g id="Grupo_1204075" data-name="Grupo 1204075">
+                  <g id="Grupo_1204074" data-name="Grupo 1204074" clip-path="url(#clip-path-10)">
+                    <path id="Trazado_1074473" data-name="Trazado 1074473" d="M340.368,174.031a7.325,7.325,0,0,0,.075-4.347,2.165,2.165,0,0,0,.105-1.427,3.284,3.284,0,0,0-1.237-1.753,11.64,11.64,0,0,0-1.226-.736c-.347-.376-.72-.745-1.111-1.108a1.576,1.576,0,0,1-.092-.39c-.01-.194-.37-.19-.348,0v.007c-.526-.463-1.1-.909-1.668-1.343-.187-.138-.462.1-.272.226a11.4,11.4,0,0,1,2.141,1.97,2.82,2.82,0,0,0,.818,1.132,9.478,9.478,0,0,1,.946,2.033.523.523,0,0,0-.159.233c-1.524,4.505-5.491,5.461-10.123,6.906-2.012.628-3.752,1.962-5.869,1.247a57.235,57.235,0,0,1-8.973-3.469c-.107-.075-.208-.156-.316-.235a.178.178,0,0,0-.154-.033c-.146-.086-.3-.163-.441-.25-.194-.119-.379.159-.186.277.451.3.895.557,1.34.823A15,15,0,0,1,317.151,178c-2.274.072-4.592.08-6.842.347a13.966,13.966,0,0,0-6.8,2.793c-1.953,1.381-3.139,2.19-5.81,2.11a33.818,33.818,0,0,1-5.1-.585.6.6,0,0,0-.425-.354,13.782,13.782,0,0,1-3.981-1.035,3.169,3.169,0,0,1-1.732-3.837c.147-.5.545-1.328.337-1.823.418-.673.87-1.343,1.356-1.983.105-.133-.148-.26-.25-.126-.468.61-.894,1.232-1.317,1.86a.965.965,0,0,0-.544-.167.084.084,0,0,0-.021.167c.221.03.3.181.3.389-.749,1.141-1.483,2.286-2.306,3.386a6.053,6.053,0,0,0-1.526,4.245c-4.057.025-9,.331-11.026,3.768a.679.679,0,0,0,.3.987c7.8,3.842,18.148,1.955,26.661,1.815,6.435-.1,12.912.052,19.354.008,4.12-.034,9.187.778,12.434-1.95a.614.614,0,0,0,.228-.475c2.078.272,4.222.272,5.589-.911,1.552-1.332.174-2.69-1.269-3.568,2.978-2.171,4.639-5.937,5.607-9.027" transform="translate(-271.361 -162.891)" fill="#8b4a35"/>
+                  </g>
+                </g>
+              </g>
+              <path id="Trazado_1074474" data-name="Trazado 1074474" d="M359.651,191.457c-3.51-2.266-8.041-3.475-12.445-4.119-5.521-2.791-13.183-3.607-19.619-2.629a14.721,14.721,0,0,0-10.248-3.043,26,26,0,0,0-16.771,8.466.587.587,0,0,0-.149.276,3.409,3.409,0,0,0-1.349,1.735c-.9,2.8,2.869,4.993,5.113,6.288,4.676,2.7,9.959,2.871,15.388,2.83,5.093-.031,12.083,2.348,16.734.118a1.16,1.16,0,0,0,.686-.99,3.224,3.224,0,0,0,1-1.522,1.643,1.643,0,0,0-.1-1.091,9.9,9.9,0,0,1,1.119-.249c1.129-.2,2.354-.213,3.235-.923,6.274.706,13.108.279,17.756-2.839.945-.632.426-1.8-.348-2.307" transform="translate(-27.703 3.291)" fill="#c87b6b"/>
+              <g id="Grupo_1204079" data-name="Grupo 1204079" transform="translate(267.525 186.694)" opacity="0.4" style="mix-blend-mode: multiply;isolation: isolate">
+                <g id="Grupo_1204078" data-name="Grupo 1204078">
+                  <g id="Grupo_1204077" data-name="Grupo 1204077" clip-path="url(#clip-path-11)">
+                    <path id="Trazado_1074475" data-name="Trazado 1074475" d="M373.156,193.241c-4.087-3.169-10.406-2.115-15.416-1.522a19.564,19.564,0,0,1-7.161-2.363c-.166-.134-.317-.266-.493-.394a.7.7,0,0,0-.487-.14c-.336-.187-.671-.376-1-.579-.159-.1-.335.116-.206.234.24.2.485.407.736.614a.478.478,0,0,0,.074.643c.488.516.962,1.027,1.41,1.562a45.229,45.229,0,0,1-6.721-.207c-1.868-.131-3.805.173-5.668.223-3.472.076-6.645-2.255-9.282-4.434-.235-.667-.472-1.327-.659-1.964-.053-.164-.344-.093-.295.064a12.3,12.3,0,0,1,.321,1.364c-.409-.346-.811-.682-1.2-1.007-.137-.115-.354.064-.213.193.5.467,1,.969,1.5,1.5.155,1.16.216,2.353.342,3.523-4.41,2.5-11.1,3.636-16.148,3.456-1.238-.05-11.225-2.543-10.368-4.113a11.734,11.734,0,0,1,2.537-2.957c2.252-1.072,4.668-1.98,6.746-3.106.142-.079.014-.286-.14-.206a34.87,34.87,0,0,1-4.807,1.74,20.209,20.209,0,0,0,1.879-1.827c.1-.117-.128-.228-.229-.117a20.092,20.092,0,0,1-2.279,2.145c-3.624,1.132-7.311,2.476-8.559,5.564a.241.241,0,0,0-.1.247v.007a3.976,3.976,0,0,0,1.37,4.442c-.406.855-3.1,2.331-3.695,3a.574.574,0,0,0,.117.763c4.951,4.644,13.552,5.507,20.419,6.2a87.528,87.528,0,0,0,12.6.507c3.378-.137,7.717-.514,10.457-2.415a2.552,2.552,0,0,0,1.421-2.243c-.03-1.919,1.105-2.655,3.242-3.061,3.725-.687,7.636-.059,11.393-.382,5.712-.486,14.482.364,18.555-3.924a.669.669,0,0,0,0-1.028" transform="translate(-294.849 -183.37)" fill="#8b4a35"/>
+                  </g>
+                </g>
+              </g>
+              <g id="Grupo_1204082" data-name="Grupo 1204082" transform="translate(275.426 193.787)" opacity="0.4" style="mix-blend-mode: multiply;isolation: isolate">
+                <g id="Grupo_1204081" data-name="Grupo 1204081">
+                  <g id="Grupo_1204080" data-name="Grupo 1204080" clip-path="url(#clip-path-12)">
+                    <path id="Trazado_1074476" data-name="Trazado 1074476" d="M376.318,196.144c-1.863-1.509-5.332-1.718-7.7-2.026-2.871-.385-5.793-.543-8.649-1-.246-.612-1.378-.3-1.26.4.58,3.338-8.185,1.656-10.161,1.351-3.077-.488-6.232.14-9.3-.465-2.232-.437-3.978-1.858-5.964-2.8a10.28,10.28,0,0,0-1.105-1.17c-.345-.307-.871.158-.539.47a1.75,1.75,0,0,1,.177.174.33.33,0,0,0-.1.6c.421.273.852.565,1.3.861.821,1.38.774,2.792-1.131,3.981-2.277,1.419-5.36,1.961-8.069,2.45-3.672.671-7.446.861-11.158,1.293a19.818,19.818,0,0,1-8.593-2.519c-.338-.2-.671.228-.424.479a10.35,10.35,0,0,0,3.341,2.047c2.454,3.075,7.925,3.743,11.824,4.379,5.866.949,11.793,2.438,17.736,1.088a8.517,8.517,0,0,0,5.273-3.662c2.021-2.629,7.344-1.736,10.43-1.609,6.145.249,12.843.673,18.873-.826,3.23.025,8.846-.555,5.2-3.505" transform="translate(-303.557 -190.337)" fill="#8b4a35"/>
+                  </g>
+                </g>
+              </g>
+              <g id="Grupo_1204085" data-name="Grupo 1204085" transform="translate(315.652 135.334)" opacity="0.4" style="mix-blend-mode: multiply;isolation: isolate">
+                <g id="Grupo_1204084" data-name="Grupo 1204084">
+                  <g id="Grupo_1204083" data-name="Grupo 1204083" clip-path="url(#clip-path-13)">
+                    <path id="Trazado_1074477" data-name="Trazado 1074477" d="M408.341,185.688c-5.89-5.116-15.017-1.421-22.009-3.948a8.036,8.036,0,0,0,.145-2.6,4.073,4.073,0,0,1,1.157-2.973c2.874-.151,5.757-.19,8.64-.244,3.657-.071,7.262-.482,10.908-.635,3.142-.139,7.706.152,10.423-1.674v-2.3c-2.312-.391-4.609-.89-6.95-1.1-2.13-.2-4.547.021-6.643-.528a4.3,4.3,0,0,0,.27-.5c.071-.17-.2-.28-.336-.17-.212.17-.418.313-.627.461a7.761,7.761,0,0,1-.733-.305.36.36,0,1,0-.4.6c.125.073.247.141.375.2a17.629,17.629,0,0,1-6.506,2.07,49.049,49.049,0,0,1-3.71-15.3c-.051-.563-1.033-.58-1.041,0,0,1.257.036,2.535.12,3.822a17.062,17.062,0,0,1-2,4.176c-.316.149-.681.352-1.062.532a40.04,40.04,0,0,1-2.155-3.749,51.9,51.9,0,0,1-1.974-4.9c.01-.274.01-.553.01-.813.032-3.434-.909-6.856-.348-10.276.651-3.963,4.291-7.63,7.721-10.246-1.865.027-3.474,1.007-5.057,2.708a54.878,54.878,0,0,0-6.265,7.28.244.244,0,0,1-.458-.068c-.647-3.352-1.07-7.249-2.994-10.046-1.791-2.6-4.092-2.474-6.465-1.863,1.04.01,2.071.015,3.089.095.378.135.753.268,1.122.407.9.827,1.9,1.964,2.975,2.794a.522.522,0,0,1,.026.056c1.975,5.595,1.757,11.552,2.345,17.4a39.968,39.968,0,0,1-1.532,7.116,5.844,5.844,0,0,1-1.609,2.374,21.869,21.869,0,0,1-2.12.64,4.006,4.006,0,0,1-2.5-.284,2.813,2.813,0,0,0-2.9-1.247.3.3,0,0,0,0,.59,1.77,1.77,0,0,1,.4.116.522.522,0,0,0,.062.112c.081.086.17.157.251.241a.3.3,0,0,0-.077.306,52.193,52.193,0,0,1,1.95,11.122c.148,2.439.7,6.106-.329,8.743a16.764,16.764,0,0,1-3.334,1.333c-1.774.482-4.21.473-5.351-1.059-.035-.047-.063-.1-.1-.148.025-.174.049-.336.065-.512.025-.28-.276-.393-.529-.327-.25-.545-.458-1.108-.723-1.617a.29.29,0,0,0-.132-.118c-.017-.1-.017-.2-.031-.292-.059-.345-.648-.235-.674.077a10.64,10.64,0,0,1-.694,3.268,7.058,7.058,0,0,1-2.551,2.784,36.288,36.288,0,0,0-4.412-.448c-1.583-.252-3.169-.509-4.735-.831-.357-.079-.629.4-.264.535.753.275,1.522.509,2.291.72a.353.353,0,0,0,.147.127c5.436,2.236,11.37,4.567,17.546,4.16,3.458-.229,7.021-.589,10.451-1,.472-.056.964-.123,1.459-.191,6.034,0,11.991-.678,17.977-1.127,3.085-.227,8.7-.134,10.513-2.8a.532.532,0,0,0-.108-.718" transform="translate(-347.892 -132.925)" fill="#8b4a35"/>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+          <g id="Grupo_1205937" data-name="Grupo 1205937" transform="translate(24.137 6.242)">
+            <g id="Grupo_1205936" data-name="Grupo 1205936" clip-path="url(#clip-path-14)">
+              <g id="Grupo_1205935" data-name="Grupo 1205935">
+                <g id="Grupo_1205934" data-name="Grupo 1205934" clip-path="url(#clip-path-14)">
+                  <path id="Trazado_1087918" data-name="Trazado 1087918" d="M47.549,386.164c0,.784-10.644,1.42-23.775,1.42S0,386.948,0,386.164s10.644-1.42,23.774-1.42,23.775.636,23.775,1.42" transform="translate(0 -153.279)" fill="#232f33"/>
+                  <path id="Trazado_1087919" data-name="Trazado 1087919" d="M140.564,386.164c0,.784-10.644,1.42-23.775,1.42s-23.774-.636-23.774-1.42,10.644-1.42,23.774-1.42,23.775.636,23.775,1.42" transform="translate(-38.181 -153.279)" fill="#232f33"/>
+                  <path id="Trazado_1087920" data-name="Trazado 1087920" d="M102.386,165.79l10.871,119.419H99.8L85.915,210.465c-1.006-3.117-4.379-3.086-5.458,0L70.29,284.415l-12.942.265s-8.525-71.433,4.918-122.862Z" transform="translate(-22.446 -64.467)" fill="#36687a"/>
+                  <g id="Grupo_1205846" data-name="Grupo 1205846" transform="translate(32.944 182.31)" opacity="0.46" style="mix-blend-mode: multiply;isolation: isolate">
+                    <g id="Grupo_1205845" data-name="Grupo 1205845">
+                      <g id="Grupo_1205844" data-name="Grupo 1205844" clip-path="url(#clip-path-16)">
+                        <path id="Trazado_1087921" data-name="Trazado 1087921" d="M55.882,318.979c.789,14.947,1.958,24.747,1.958,24.747l12.942-.265,4.6-33.431c-6.537,2.9-13.128,5.7-19.5,8.948" transform="translate(-55.882 -305.824)" fill="#36687a"/>
+                        <path id="Trazado_1087922" data-name="Trazado 1087922" d="M122.6,314.134l5.077,27.336h13.46l-3.5-38.432q-7.472,5.613-15.038,11.1" transform="translate(-83.268 -303.038)" fill="#36687a"/>
+                      </g>
+                    </g>
+                  </g>
+                  <path id="Trazado_1087923" data-name="Trazado 1087923" d="M178.387,125.967c-.1.962-8.7.656-8.7.656s-12.064,1.055-19.821,1.233l-16.076,1.425C130.3,123.356,121,72.009,130.546,73.7c15.569,2.751,20.63,37.408,20.63,37.408l17.242,3.778,0,.128c.774-.1,8.112,1.058,8.417.967,0,0,14.72,5.937,15.994,8.688s-7.36-1.882-8.493-2.462-5.945,3.765-5.945,3.765" transform="translate(-51.87 -29.344)" fill="#f7908d"/>
+                  <path id="Trazado_1087924" data-name="Trazado 1087924" d="M141.481,108.756c-.1,14.137-6.494,30.275-4.476,33.7l11.576-.742c-3.469-5.291-4.645-10.1-7.1-32.962" transform="translate(-56.076 -43.328)" fill="#d46e6c"/>
+                  <path id="Trazado_1087925" data-name="Trazado 1087925" d="M152.975,109.095s-3.466-32.116-18.045-37.909c-9.03-3.587-7.071,43.19-3.585,49.115Z" transform="translate(-52.715 -28.282)" fill="#faf1e2"/>
+                  <g id="Grupo_1205849" data-name="Grupo 1205849" transform="translate(77.193 49.13)" style="mix-blend-mode: multiply;isolation: isolate">
+                    <g id="Grupo_1205848" data-name="Grupo 1205848">
+                      <g id="Grupo_1205847" data-name="Grupo 1205847" clip-path="url(#clip-path-17)">
+                        <path id="Trazado_1087926" data-name="Trazado 1087926" d="M149.015,116.013l-16.637,8.54c-3.485-5.925-.641-40.193,8.681-42.888Z" transform="translate(-130.942 -81.665)" fill="#f1ca79"/>
+                      </g>
+                    </g>
+                  </g>
+                  <line id="Línea_3608" data-name="Línea 3608" x1="22.728" y2="9.893" transform="translate(77.306 75.894)" fill="none" stroke="#fff" stroke-miterlimit="10" stroke-width="0.263"/>
+                  <path id="Trazado_1087927" data-name="Trazado 1087927" d="M75.663,77.059C79.668,64.083,92.955,63.1,92.955,63.1l6-1.718.074.113,7.014,8.168,3.234-1.476.15-1.6,2.52,1.47c1.125.377,5.118,6.146,5.946,9.388a41.723,41.723,0,0,1,1,12.267l-9.823,46.481L68.864,133.72s2.574-42.973,6.8-56.661" transform="translate(-28.267 -24.453)" fill="#faf1e2"/>
+                  <g id="Grupo_1205852" data-name="Grupo 1205852" transform="translate(40.596 39.964)" opacity="0.61" style="mix-blend-mode: multiply;isolation: isolate">
+                    <g id="Grupo_1205851" data-name="Grupo 1205851">
+                      <g id="Grupo_1205850" data-name="Grupo 1205850" clip-path="url(#clip-path-18)">
+                        <path id="Trazado_1087928" data-name="Trazado 1087928" d="M99.6,132.517a4.1,4.1,0,0,1-.119-1.376c1.624-22.083-.795-45.28-11.837-64.713A19.336,19.336,0,0,0,75.663,79.07c-4.225,13.688-6.8,56.661-6.8,56.661l30.176,1.855c.2-1.688.378-3.379.563-5.069" transform="translate(-68.864 -66.429)" fill="#f1ca79"/>
+                      </g>
+                    </g>
+                  </g>
+                  <path id="Trazado_1087929" data-name="Trazado 1087929" d="M89.114,115.383c-1.5,6.836-4.081,13.912-9.437,18.528a19.457,19.457,0,0,1-12.343,4.621c-1.374,13.45-4.325,26.94-4.325,26.94l44.693,4.413,6.989-48.2c-8.549-1.985-17.062-4.146-25.578-6.3" transform="translate(-25.864 -45.968)" fill="#36687a"/>
+                  <g id="Grupo_1205855" data-name="Grupo 1205855" transform="translate(38.732 78.723)" opacity="0.46" style="mix-blend-mode: multiply;isolation: isolate">
+                    <g id="Grupo_1205854" data-name="Grupo 1205854">
+                      <g id="Grupo_1205853" data-name="Grupo 1205853" clip-path="url(#clip-path-19)">
+                        <path id="Trazado_1087930" data-name="Trazado 1087930" d="M84.21,163.252c6.139-9.928,4.58-21.283,3.087-32.4a25.462,25.462,0,0,1-6.515,9.221,19.454,19.454,0,0,1-12.343,4.62c-.7,6.876-1.816,13.758-2.738,18.847,6.329,4.4,13.81,7.31,18.509-.29" transform="translate(-65.701 -130.854)" fill="#36687a"/>
+                      </g>
+                    </g>
+                  </g>
+                  <path id="Trazado_1087931" data-name="Trazado 1087931" d="M105.574,96.307S109.5,66.784,103.11,65.9l6.04-1.059s5,11.3,1.381,33.01Z" transform="translate(-42.324 -25.833)" fill="#36687a"/>
+                  <path id="Trazado_1087932" data-name="Trazado 1087932" d="M141.163,104.361c0,2.3,3.8-28.244,2.07-30.715,0,0,3.624,2.824,3.969,4.237,0,0-1.208,18.888-2.589,27.185Z" transform="translate(-57.944 -29.34)" fill="#36687a"/>
+                  <path id="Trazado_1087933" data-name="Trazado 1087933" d="M130.658,28.2l1.084-1.605s9.089,1.678,11.358.439,2.368-5.771,2.368-5.771,3,.06.928-1.406-.034-2.234-.034-2.234,1.56-1.407-1.519-4.121-16-.4-16-.4c-3.329.649-5.806,17.661-.173,17.285" transform="translate(-51.443 -4.853)" fill="#232f33"/>
+                  <path id="Trazado_1087934" data-name="Trazado 1087934" d="M141.659,26.725s-1.315,12.353-4.882,18.685a3.026,3.026,0,0,1-4.64.785,3.9,3.9,0,0,0-1.719-1.087,43.5,43.5,0,0,0,.176,7.174l-.009.038a4.308,4.308,0,0,1-7.949,1.234l-3.825-6.567,4.377-12.037s-.848.078-1.377-1.282a5.38,5.38,0,0,1,.479-4.172c.865-1.439,3.749-.747,4.03.748.089.476.5,1.038,1.169.484.572-.473,2.434-6.905,4.286-6.355a69.977,69.977,0,0,0,8.231,2.228,6.065,6.065,0,0,0,1.653.124" transform="translate(-48.769 -9.697)" fill="#ff9ea0"/>
+                  <path id="Trazado_1087935" data-name="Trazado 1087935" d="M127.4,35.12c.031.162-1.329-1.76-2.3.714" transform="translate(-51.354 -13.769)" fill="#d46e6c"/>
+                  <path id="Trazado_1087936" data-name="Trazado 1087936" d="M138.153,57.66l-3.3-3.234,2.2,10.505Z" transform="translate(-55.353 -21.683)" fill="#d46e6c"/>
+                  <path id="Trazado_1087937" data-name="Trazado 1087937" d="M152.434,44.908c-.077.437.028.823.234.861s.436-.286.513-.723-.028-.823-.234-.861-.436.286-.513.723" transform="translate(-62.561 -17.602)" fill="#0f1032"/>
+                  <path id="Trazado_1087938" data-name="Trazado 1087938" d="M147.032,43.464c-.077.437.028.823.234.861s.436-.286.513-.723-.028-.823-.234-.861-.436.286-.513.723" transform="translate(-60.343 -17.026)" fill="#0f1032"/>
+                  <path id="Trazado_1087939" data-name="Trazado 1087939" d="M150.517,41.532c-.112,1.26-.16,4.624-.16,4.624l-1.2-.293Z" transform="translate(-61.225 -16.546)" fill="#d46e6c"/>
+                  <path id="Trazado_1087940" data-name="Trazado 1087940" d="M144.475,49.392c.849.253,4.352,1.122,4.352,1.122s-1.239,1.81-2.3,1.412a3.812,3.812,0,0,1-2.052-2.534" transform="translate(-59.304 -19.677)" fill="#fff"/>
+                  <path id="Trazado_1087941" data-name="Trazado 1087941" d="M147.335,38.152c.3.071,1.268-.726.215-1.128a3.743,3.743,0,0,0-2.971.58c-.243.277,1.114.156,2.756.548" transform="translate(-59.335 -14.701)" fill="#0f1032"/>
+                  <path id="Trazado_1087942" data-name="Trazado 1087942" d="M154.522,39.725c.3.071,1.17-.875.116-1.277s-1.844.673-2.088.95.33-.064,1.972.327" transform="translate(-62.596 -15.281)" fill="#0f1032"/>
+                  <path id="Trazado_1087943" data-name="Trazado 1087943" d="M228.466,151.954s4.246.145,3.114-.869-9.767-2.751-9.767-2.751Z" transform="translate(-91.049 -59.095)" fill="#d46e6c"/>
+                  <path id="Trazado_1087944" data-name="Trazado 1087944" d="M194.916,142.07l.308.067,0,.128c.775-.1,8.112,1.058,8.417.967,0,0,14.72,5.937,15.994,8.688s-7.36-1.882-8.493-2.461-5.945,3.764-5.945,3.764c-.1.962-8.7.656-8.7.656s-1.975.172-4.823.388q1.827-6.031,3.246-12.2" transform="translate(-78.676 -56.6)" fill="#e35c3d"/>
+                  <path id="Trazado_1087945" data-name="Trazado 1087945" d="M48.577,354.378l-2.724-28.033c1.941-.4,21.225.265,21.225.265L64.23,364.474l-29.355-.005v-1.947Z" transform="translate(-14.315 -129.963)" fill="#edb224"/>
+                  <g id="Grupo_1205858" data-name="Grupo 1205858" transform="translate(20.559 223.495)" opacity="0.49" style="mix-blend-mode: multiply;isolation: isolate">
+                    <g id="Grupo_1205857" data-name="Grupo 1205857">
+                      <g id="Grupo_1205856" data-name="Grupo 1205856" clip-path="url(#clip-path-20)">
+                        <path id="Trazado_1087946" data-name="Trazado 1087946" d="M48.487,371.5l.09.92-13.7,8.144v1.947l29.355,0,.022-.292A164.677,164.677,0,0,0,48.487,371.5" transform="translate(-34.874 -371.496)" fill="#edb224"/>
+                      </g>
+                    </g>
+                  </g>
+                  <path id="Trazado_1087947" data-name="Trazado 1087947" d="M57.842,368.84l6,.526a3.247,3.247,0,0,0,.438-6.479l-6.828-.368" transform="translate(-23.581 -144.425)" fill="none" stroke="#fff" stroke-miterlimit="10" stroke-width="1.322"/>
+                  <path id="Trazado_1087948" data-name="Trazado 1087948" d="M141.452,354.027l-1.311-28.563c-1.941-.4-21.225.265-21.225.265l6.882,38.394,29.355-.005v-1.947Z" transform="translate(-48.812 -129.612)" fill="#edb224"/>
+                  <g id="Grupo_1205864" data-name="Grupo 1205864" transform="translate(70.104 196.11)" style="mix-blend-mode: multiply;isolation: isolate">
+                    <g id="Grupo_1205863" data-name="Grupo 1205863">
+                      <g id="Grupo_1205862" data-name="Grupo 1205862" clip-path="url(#clip-path-21)">
+                        <path id="Trazado_1087949" data-name="Trazado 1087949" d="M171.977,382.086v-.276L159.9,374.631a25.858,25.858,0,0,0,12.078,7.455" transform="translate(-135.739 -345.36)" fill="#edb224"/>
+                        <g id="Grupo_1205861" data-name="Grupo 1205861" opacity="0.49">
+                          <g id="Grupo_1205860" data-name="Grupo 1205860">
+                            <g id="Grupo_1205859" data-name="Grupo 1205859" clip-path="url(#clip-path-22)">
+                              <path id="Trazado_1087950" data-name="Trazado 1087950" d="M119.113,325.977l-.2.007,6.881,38.394,15.872,0c-10.964-8.908-18.213-24.816-22.557-38.4" transform="translate(-118.917 -325.977)" fill="#edb224"/>
+                            </g>
+                          </g>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                  <path id="Trazado_1087951" data-name="Trazado 1087951" d="M149.958,367.468l-7.238.145a3.675,3.675,0,0,1,.546-7.294h6.173" transform="translate(-57.336 -143.548)" fill="none" stroke="#fff" stroke-miterlimit="10" stroke-width="1.322"/>
+                  <path id="Trazado_1087952" data-name="Trazado 1087952" d="M123.718,17.385s-1.812-9.268.518-10.591S136.659-1.15,137.7.174,145.2,10.236,145.2,10.236Z" transform="translate(-50.508 0)" fill="#9d5131"/>
+                  <g id="Grupo_1205873" data-name="Grupo 1205873" transform="translate(72.825)" style="mix-blend-mode: multiply;isolation: isolate">
+                    <g id="Grupo_1205872" data-name="Grupo 1205872">
+                      <g id="Grupo_1205871" data-name="Grupo 1205871" clip-path="url(#clip-path-23)">
+                        <g id="Grupo_1205867" data-name="Grupo 1205867" transform="translate(5.093)" opacity="0.47">
+                          <g id="Grupo_1205866" data-name="Grupo 1205866">
+                            <g id="Grupo_1205865" data-name="Grupo 1205865" clip-path="url(#clip-path-24)">
+                              <path id="Trazado_1087953" data-name="Trazado 1087953" d="M141.706.52c-.109-.143-.2-.26-.266-.345-.7-.891-5.495,1.815-9.27,4.084q4.747-1.926,9.536-3.739" transform="translate(-132.171 0)" fill="#232f33"/>
+                            </g>
+                          </g>
+                        </g>
+                        <g id="Grupo_1205870" data-name="Grupo 1205870" transform="translate(0 7.093)" opacity="0.47">
+                          <g id="Grupo_1205869" data-name="Grupo 1205869">
+                            <g id="Grupo_1205868" data-name="Grupo 1205868" clip-path="url(#clip-path-25)">
+                              <path id="Trazado_1087954" data-name="Trazado 1087954" d="M123.532,19.613c.183,1.43.386,2.47.386,2.47L145.4,14.934s-1.029-1.39-2.331-3.143q-9.86,3.667-19.538,7.822" transform="translate(-123.532 -11.79)" fill="#232f33"/>
+                            </g>
+                          </g>
+                        </g>
+                      </g>
+                    </g>
+                  </g>
+                  <path id="Trazado_1087955" data-name="Trazado 1087955" d="M118.426,19.8s-12.165,4.766-11.389,6.09,40.9-12.445,41.155-14.034-9.318,1.324-9.318,1.324Z" transform="translate(-43.922 -4.536)" fill="#9d5131"/>
+                  <path id="Trazado_1087956" data-name="Trazado 1087956" d="M164.6,107.748a8.026,8.026,0,1,0-8.024,8.208,8.118,8.118,0,0,0,8.024-8.208" transform="translate(-60.978 -39.656)" fill="#e35c3d"/>
+                  <g id="Grupo_1205876" data-name="Grupo 1205876" transform="translate(87.575 62.482)" style="mix-blend-mode: multiply;isolation: isolate">
+                    <g id="Grupo_1205875" data-name="Grupo 1205875">
+                      <g id="Grupo_1205874" data-name="Grupo 1205874" clip-path="url(#clip-path-26)">
+                        <path id="Trazado_1087957" data-name="Trazado 1087957" d="M151.563,108.217a12.892,12.892,0,0,1-.831-4.359,8.273,8.273,0,0,0-2.178,5.611,8.118,8.118,0,0,0,8.024,8.208,8.015,8.015,0,0,0,7.316-4.85c-4.716,2.814-10.279.8-12.331-4.611" transform="translate(-148.553 -103.859)" fill="#e35c3d"/>
+                      </g>
+                    </g>
+                  </g>
+                  <path id="Trazado_1087958" data-name="Trazado 1087958" d="M160.448,98.937c-1.128-.541-2.395-1.258-2.619-2.512a4.309,4.309,0,0,1,3.242,2.124,5.554,5.554,0,0,1,.595-2.715c.078-.153.183-.317.348-.347.2-.036.376.145.471.329a3.049,3.049,0,0,1-.344,2.577,3.358,3.358,0,0,1,2.774-.072c.388.24.67.816.36,1.156a.952.952,0,0,1-.694.225,11.437,11.437,0,0,1-4.41-.721" transform="translate(-64.785 -38.039)" fill="#36687a"/>
+                  <path id="Trazado_1087959" data-name="Trazado 1087959" d="M214.874,110.168a8.026,8.026,0,1,0-8.024,8.208,8.118,8.118,0,0,0,8.024-8.208" transform="translate(-81.614 -40.62)" fill="#e35c3d"/>
+                  <g id="Grupo_1205879" data-name="Grupo 1205879" transform="translate(117.212 63.938)" style="mix-blend-mode: multiply;isolation: isolate">
+                    <g id="Grupo_1205878" data-name="Grupo 1205878">
+                      <g id="Grupo_1205877" data-name="Grupo 1205877" clip-path="url(#clip-path-26)">
+                        <path id="Trazado_1087960" data-name="Trazado 1087960" d="M201.836,110.638A12.892,12.892,0,0,1,201,106.28a8.271,8.271,0,0,0-2.178,5.61,8.118,8.118,0,0,0,8.024,8.208,8.015,8.015,0,0,0,7.316-4.85c-4.716,2.814-10.279.8-12.331-4.611" transform="translate(-198.826 -106.279)" fill="#e35c3d"/>
+                      </g>
+                    </g>
+                  </g>
+                  <path id="Trazado_1087961" data-name="Trazado 1087961" d="M210.72,101.358c-1.128-.541-2.395-1.258-2.619-2.512a4.311,4.311,0,0,1,3.242,2.125,5.554,5.554,0,0,1,.595-2.715c.078-.153.183-.317.348-.347.2-.036.376.144.471.329a3.049,3.049,0,0,1-.344,2.577,3.356,3.356,0,0,1,2.773-.072c.389.24.67.816.361,1.156a.949.949,0,0,1-.694.224,11.425,11.425,0,0,1-4.41-.72" transform="translate(-85.421 -39.004)" fill="#36687a"/>
+                  <path id="Trazado_1087962" data-name="Trazado 1087962" d="M139.578,110.153a8.189,8.189,0,0,0-6.615-9.432,8.047,8.047,0,0,0-9.22,6.767,8.189,8.189,0,0,0,6.615,9.432,8.047,8.047,0,0,0,9.22-6.767" transform="translate(-50.75 -40.083)" fill="#e35c3d"/>
+                  <g id="Grupo_1205882" data-name="Grupo 1205882" transform="translate(72.885 62.232)" style="mix-blend-mode: multiply;isolation: isolate">
+                    <g id="Grupo_1205881" data-name="Grupo 1205881">
+                      <g id="Grupo_1205880" data-name="Grupo 1205880" clip-path="url(#clip-path-28)">
+                        <path id="Trazado_1087963" data-name="Trazado 1087963" d="M126.91,107.881a12.941,12.941,0,0,1-.129-4.439,8.265,8.265,0,0,0,3.577,14.606,7.947,7.947,0,0,0,7.989-3.571c-5.1,1.994-10.271-.912-11.436-6.6" transform="translate(-123.635 -103.442)" fill="#e35c3d"/>
+                      </g>
+                    </g>
+                  </g>
+                  <path id="Trazado_1087964" data-name="Trazado 1087964" d="M137.769,100.392c-1.027-.721-2.163-1.639-2.186-2.914a4.354,4.354,0,0,1,2.862,2.634,5.525,5.525,0,0,1,1.018-2.58.563.563,0,0,1,.4-.285c.2,0,.348.2.412.4a3.033,3.033,0,0,1-.748,2.485,3.363,3.363,0,0,1,2.748.389c.345.3.531.917.172,1.2a.949.949,0,0,1-.72.106,11.489,11.489,0,0,1-4.237-1.443" transform="translate(-55.654 -38.743)" fill="#36687a"/>
+                  <path id="Trazado_1087965" data-name="Trazado 1087965" d="M190.912,101.116a7.968,7.968,0,0,0-10.385-4.679,8.268,8.268,0,0,0-4.574,10.623,7.969,7.969,0,0,0,10.385,4.68,8.269,8.269,0,0,0,4.574-10.624" transform="translate(-72.001 -38.197)" fill="#e64b40"/>
+                  <g id="Grupo_1205885" data-name="Grupo 1205885" transform="translate(103.41 62.827)" style="mix-blend-mode: multiply;isolation: isolate">
+                    <g id="Grupo_1205884" data-name="Grupo 1205884">
+                      <g id="Grupo_1205883" data-name="Grupo 1205883" clip-path="url(#clip-path-29)">
+                        <path id="Trazado_1087966" data-name="Trazado 1087966" d="M178.317,108.187A12.675,12.675,0,0,1,176,104.432a8.343,8.343,0,0,0-.044,6.036,7.968,7.968,0,0,0,10.384,4.679,8.192,8.192,0,0,0,5.1-7.23c-3.4,4.369-9.3,4.558-13.126.27" transform="translate(-175.413 -104.432)" fill="#e35c3d"/>
+                      </g>
+                    </g>
+                  </g>
+                  <path id="Trazado_1087967" data-name="Trazado 1087967" d="M182.483,95.795c-1.243-.087-2.678-.286-3.33-1.372a4.242,4.242,0,0,1,3.774.78,5.559,5.559,0,0,1-.407-2.751.58.58,0,0,1,.2-.452.491.491,0,0,1,.555.132,3.04,3.04,0,0,1,.591,2.529,3.392,3.392,0,0,1,2.56-1.095c.447.081.913.513.745.945a.972.972,0,0,1-.568.467,11.444,11.444,0,0,1-4.365.961" transform="translate(-73.538 -36.634)" fill="#36687a"/>
+                  <path id="Trazado_1087968" data-name="Trazado 1087968" d="M184.582,120.716a8.189,8.189,0,0,0-6.615-9.432,8.047,8.047,0,0,0-9.22,6.767,8.189,8.189,0,0,0,6.615,9.432,8.047,8.047,0,0,0,9.22-6.767" transform="translate(-69.223 -44.291)" fill="#e35c3d"/>
+                  <g id="Grupo_1205888" data-name="Grupo 1205888" transform="translate(99.416 68.586)" style="mix-blend-mode: multiply;isolation: isolate">
+                    <g id="Grupo_1205887" data-name="Grupo 1205887">
+                      <g id="Grupo_1205886" data-name="Grupo 1205886" clip-path="url(#clip-path-28)">
+                        <path id="Trazado_1087969" data-name="Trazado 1087969" d="M171.914,118.444a12.926,12.926,0,0,1-.129-4.439,8.264,8.264,0,0,0,3.577,14.606,7.947,7.947,0,0,0,7.989-3.571c-5.1,1.994-10.271-.912-11.436-6.6" transform="translate(-168.639 -114.005)" fill="#e35c3d"/>
+                      </g>
+                    </g>
+                  </g>
+                  <path id="Trazado_1087970" data-name="Trazado 1087970" d="M182.773,110.955c-1.027-.721-2.163-1.639-2.186-2.914a4.354,4.354,0,0,1,2.862,2.634,5.525,5.525,0,0,1,1.018-2.58.562.562,0,0,1,.4-.285c.2,0,.348.2.412.4a3.033,3.033,0,0,1-.748,2.485,3.363,3.363,0,0,1,2.748.389c.345.3.531.917.172,1.2a.949.949,0,0,1-.72.106,11.489,11.489,0,0,1-4.237-1.443" transform="translate(-74.127 -42.951)" fill="#36687a"/>
+                  <rect id="Rectángulo_470150" data-name="Rectángulo 470150" width="72.733" height="39.894" transform="translate(66.739 71.138)" fill="#9d5131"/>
+                  <g id="Grupo_1205891" data-name="Grupo 1205891" transform="translate(66.739 71.137)" opacity="0.47" style="mix-blend-mode: multiply;isolation: isolate">
+                    <g id="Grupo_1205890" data-name="Grupo 1205890">
+                      <g id="Grupo_1205889" data-name="Grupo 1205889" clip-path="url(#clip-path-31)">
+                        <rect id="Rectángulo_470151" data-name="Rectángulo 470151" width="21.103" height="39.894" transform="translate(0 0.001)" fill="#232f33"/>
+                      </g>
+                    </g>
+                  </g>
+                  <line id="Línea_3609" data-name="Línea 3609" x2="50.732" transform="translate(88.223 81.729)" fill="none" stroke="#bf6e52" stroke-miterlimit="10" stroke-width="1.322"/>
+                  <line id="Línea_3610" data-name="Línea 3610" x2="50.732" transform="translate(88.223 95.498)" fill="none" stroke="#bf6e52" stroke-miterlimit="10" stroke-width="1.322"/>
+                  <path id="Trazado_1087971" data-name="Trazado 1087971" d="M98.076,139.691c.314-.147,8.02.492,8.352-.3.5-1.2-8.108-1.751-8.252-1.767-2.189-.247,8.214.858,8.75.121s-4.174-1.576-4.341-1.609c0,0-4.075-.475-4.1-.786s9.39-.156,8.829-.96-6.557-1.836-8.075-1.9-3.146-.833-4.288-1c-1.573-.229,5.761-2.545,4.308-4.333,0,0-6.659,1.084-8.928,2.191-1.193.582-17.944-8.981-17.944-8.981-1.753-.99-1.78-1.4-.858-3.216L83.13,90.83s4.544-12.27-1.419-12.643c-8.886-.556-23.639,11.141-29.8,42.695-1.4,7.16,1.768,12.306,10.958,14.98l7.971,1.421-.068.178a192.805,192.805,0,0,0,28.7,3.719c1.111.079,4.477-.042,4.647-.478.387-1-6.357-.864-6.043-1.01" transform="translate(-21.179 -31.141)" fill="#ff9ea0"/>
+                  <path id="Trazado_1087972" data-name="Trazado 1087972" d="M107.962,160.182c2.211,1.077,3.9,1.782,4.253,1.611,2.268-1.107,8.928-2.191,8.928-2.191,1.454,1.788-5.881,4.1-4.308,4.333,1.142.166,2.77.94,4.288,1s7.513,1.091,8.075,1.9-7.163.9-7.134,1.212,2.411.534,2.411.534c.166.033,4.877.872,4.341,1.609s-10.94-.369-8.751-.121c.145.016,8.751.571,8.252,1.766-.332.8-8.038.158-8.352.3s6.431.015,6.044,1.01c-.169.436-3.536.557-4.647.478-1.4-.1-7.253-.3-16.441-1.613.972-3.954,1.968-7.9,3.041-11.827" transform="translate(-43.068 -63.584)" fill="#e35c3d"/>
+                  <path id="Trazado_1087973" data-name="Trazado 1087973" d="M83.7,65.794s8.714,11.562-6,39.858L53.715,99.71S69.394,61.508,83.7,65.794" transform="translate(-22.049 -26.078)" fill="#faf1e2"/>
+                  <line id="Línea_3611" data-name="Línea 3611" x1="24.513" y1="6.219" transform="translate(33.575 68.732)" fill="none" stroke="#fff" stroke-miterlimit="10" stroke-width="0.263"/>
+                  <path id="Trazado_1087974" data-name="Trazado 1087974" d="M183.709,377.127a7.464,7.464,0,0,1,10.034-4.171c7.6-6.9,16.139-13.332,26.1-15.349s21.612,1.5,26.546,10.588a8.01,8.01,0,0,1,10.107.084,13.617,13.617,0,0,0,2.788,2.352c2.633,1.246,5.47-.942,8.022-2.352,8.088-4.471,19.569-.108,22.843,8.679" transform="translate(-75.409 -142.248)" fill="#873e1f"/>
+                  <path id="Trazado_1087975" data-name="Trazado 1087975" d="M320.576,329.7c-7.76-13.474-7.7-28.892-8.127-43.993-.346-12.274-.773-24.6-.529-36.883.044-2.195-3.3-2.195-3.34,0-.185,9.321.1,18.669.307,27.987.215,9.737.187,19.6,1.135,29.3a62.825,62.825,0,0,0,7.67,25.308c1.088,1.89,3.976.177,2.884-1.721" transform="translate(-126.641 -98.473)" fill="#4e8976"/>
+                  <path id="Trazado_1087976" data-name="Trazado 1087976" d="M304.133,366.8a91.227,91.227,0,0,0,5.333-25.714,54.691,54.691,0,0,0-.083-7.189c-.087-1.085-1.759-1.095-1.67,0,.7,8.62-.783,17.409-3.063,25.689q-.941,3.419-2.128,6.761c-.367,1.032,1.246,1.478,1.611.453" transform="translate(-124.157 -132.696)" fill="#4e8976"/>
+                  <path id="Trazado_1087977" data-name="Trazado 1087977" d="M303.883,237.075c-1.8-2.538-5.338-3.257-8.3-2.476s-5.474,2.773-7.782,4.834l4.372.623a16.754,16.754,0,0,0-4.2,9.262,1.908,1.908,0,0,0,.132,1.19c.523.889,1.853.431,2.712-.121l7-4.506a1.967,1.967,0,0,0,1.169,2.735,2.92,2.92,0,0,0,2.993-1.138,7.189,7.189,0,0,0,1.252-3.18,23.7,23.7,0,0,0,.314-6.754" transform="translate(-118.134 -93.343)" fill="#4e8976"/>
+                  <path id="Trazado_1087978" data-name="Trazado 1087978" d="M314.672,252a61.176,61.176,0,0,1-.28-7.473,3.538,3.538,0,0,1,.809-2.619c1.149-1.031,2.928-.142,4.132.82a43.421,43.421,0,0,1,7.565,7.792,1.481,1.481,0,0,1,.417,1.346c-.265.671-1.239.562-1.861.217s-1.339-.821-1.974-.5l1.5,7.085c.194.919.283,2.106-.515,2.573a2.022,2.022,0,0,1-1.889-.22,13.6,13.6,0,0,1-6.555-7.6" transform="translate(-129.044 -96.191)" fill="#4e8976"/>
+                  <path id="Trazado_1087979" data-name="Trazado 1087979" d="M297.74,273.143a11.535,11.535,0,0,0-9.136,2.674,12.1,12.1,0,0,0-4.09,8.775l1.648-1.192c.613,1.186.212,2.62.024,3.948s.042,2.994,1.259,3.494c.981.4,2.064-.184,2.943-.785a21.851,21.851,0,0,0,6.56-6.468,11.533,11.533,0,0,0,1.509-8.986" transform="translate(-116.787 -108.77)" fill="#4e8976"/>
+                  <path id="Trazado_1087980" data-name="Trazado 1087980" d="M302.174,339.026a11.148,11.148,0,0,0-4.842-7.794,23.722,23.722,0,0,0-8.616-3.471,14.825,14.825,0,0,0,4.46,9.294,6.74,6.74,0,0,0,3.316,1.917,3.325,3.325,0,0,0,3.409-1.313" transform="translate(-118.512 -130.577)" fill="#4e8976"/>
+                  <path id="Trazado_1087981" data-name="Trazado 1087981" d="M311.088,305.168c2.316-6.364,9.122-9.541,15.283-12.068.751,1.517,1.524,3.165,1.256,4.843s-2.112,3.165-3.584,2.376c2.587.268,3.578,4.061,2.126,6.268s-4.255,3.006-6.847,3.214c-2.681.216-5.846-.3-7.142-2.713" transform="translate(-127.695 -116.769)" fill="#4e8976"/>
+                  <g id="Grupo_1205894" data-name="Grupo 1205894" transform="translate(169.601 141.012)" opacity="0.49" style="mix-blend-mode: multiply;isolation: isolate">
+                    <g id="Grupo_1205893" data-name="Grupo 1205893">
+                      <g id="Grupo_1205892" data-name="Grupo 1205892" clip-path="url(#clip-path-32)">
+                        <path id="Trazado_1087982" data-name="Trazado 1087982" d="M304.209,237.112a6.917,6.917,0,0,0-5.006-2.72,3.365,3.365,0,0,1,.422,3.795c-2.561,5.089-6.143,9.851-11.032,12.557.6.594,1.763.182,2.543-.32l7-4.506a1.967,1.967,0,0,0,1.169,2.735,2.92,2.92,0,0,0,2.993-1.138,7.189,7.189,0,0,0,1.252-3.179,23.709,23.709,0,0,0,.314-6.755Z" transform="translate(-288.062 -234.392)" fill="#4e8976"/>
+                        <path id="Trazado_1087983" data-name="Trazado 1087983" d="M318.636,244.723a3.522,3.522,0,0,1,.762-1.94c-.022-.017-.043-.037-.065-.055-1.2-.962-2.982-1.851-4.132-.82a3.535,3.535,0,0,0-.809,2.619,61.176,61.176,0,0,0,.279,7.473l1.351,1.414a13.6,13.6,0,0,0,6.555,7.6,2.021,2.021,0,0,0,1.888.22,1.345,1.345,0,0,0,.611-1.014c-3.868-4.348-6.959-9.709-6.441-15.5" transform="translate(-298.645 -237.203)" fill="#4e8976"/>
+                        <path id="Trazado_1087984" data-name="Trazado 1087984" d="M299.761,274.6l-.716-1.46a11.505,11.505,0,0,0-7.245,1.36,3.546,3.546,0,0,1,.346,1.21,3.649,3.649,0,0,1,.9,4.2c-1.483,3.429-2.986,6.922-5.35,9.763a1.958,1.958,0,0,0,1.056,1.17c.98.4,2.064-.184,2.943-.785a21.86,21.86,0,0,0,6.56-6.468,11.535,11.535,0,0,0,1.509-8.986" transform="translate(-287.693 -249.783)" fill="#4e8976"/>
+                        <path id="Trazado_1087985" data-name="Trazado 1087985" d="M289.407,327.927c-.23-.056-.46-.114-.69-.167a14.824,14.824,0,0,0,4.459,9.294,6.749,6.749,0,0,0,3.316,1.917,3.325,3.325,0,0,0,3.409-1.313l2.274,1.369a8.857,8.857,0,0,0-.235-1.363,142.5,142.5,0,0,1-12.533-9.736" transform="translate(-288.113 -271.589)" fill="#4e8976"/>
+                        <path id="Trazado_1087986" data-name="Trazado 1087986" d="M315.389,308.275a3.443,3.443,0,0,1-1.621-2.445,13.59,13.59,0,0,0-2.679,4.41l1.094,1.919c1.3,2.411,4.461,2.929,7.141,2.713,2.593-.209,5.4-1.008,6.847-3.214a4.71,4.71,0,0,0,.34-4.161c-3.409,1.914-7.025,2.866-11.121.778" transform="translate(-297.296 -262.852)" fill="#4e8976"/>
+                      </g>
+                    </g>
+                  </g>
+                  <path id="Trazado_1087987" data-name="Trazado 1087987" d="M320.193,315.971a6.789,6.789,0,0,0-9.475-2.251,7.131,7.131,0,0,0-2.2,9.693,6.788,6.788,0,0,0,9.475,2.251,7.131,7.131,0,0,0,2.2-9.693" transform="translate(-126.212 -124.559)" fill="#de8b27"/>
+                  <g id="Grupo_1205897" data-name="Grupo 1205897" transform="translate(181.27 193.763)" style="mix-blend-mode: multiply;isolation: isolate">
+                    <g id="Grupo_1205896" data-name="Grupo 1205896">
+                      <g id="Grupo_1205895" data-name="Grupo 1205895" clip-path="url(#clip-path-33)">
+                        <path id="Trazado_1087988" data-name="Trazado 1087988" d="M310.157,324.86a10.74,10.74,0,0,1-2.536-2.785,7.138,7.138,0,0,0,.9,5.091A6.789,6.789,0,0,0,318,329.417a7.093,7.093,0,0,0,3.173-6.922,7.092,7.092,0,0,1-11.015,2.365" transform="translate(-307.486 -322.075)" fill="#de8b27"/>
+                      </g>
+                    </g>
+                  </g>
+                  <path id="Trazado_1087989" data-name="Trazado 1087989" d="M311.713,313.413c-1.061.129-2.3.195-3.019-.613a3.629,3.629,0,0,1,3.3.042,4.741,4.741,0,0,1-.771-2.251.5.5,0,0,1,.1-.414.419.419,0,0,1,.488.021,2.584,2.584,0,0,1,.891,2.034,2.935,2.935,0,0,1,1.986-1.339c.389-.005.849.283.775.674a.842.842,0,0,1-.406.486,9.883,9.883,0,0,1-3.527,1.521" transform="translate(-126.712 -123.544)" fill="#36687a"/>
+                  <path id="Trazado_1087990" data-name="Trazado 1087990" d="M301.373,260.536a7.139,7.139,0,0,0-1.725-9.794,6.782,6.782,0,0,0-9.573,1.765A7.14,7.14,0,0,0,291.8,262.3a6.782,6.782,0,0,0,9.573-1.764" transform="translate(-118.565 -99.392)" fill="#e35c3d"/>
+                  <g id="Grupo_1205900" data-name="Grupo 1205900" transform="translate(170.28 150.254)" style="mix-blend-mode: multiply;isolation: isolate">
+                    <g id="Grupo_1205899" data-name="Grupo 1205899">
+                      <g id="Grupo_1205898" data-name="Grupo 1205898" clip-path="url(#clip-path-34)">
+                        <path id="Trazado_1087991" data-name="Trazado 1087991" d="M292.792,253.239a10.955,10.955,0,0,1,1.5-3.485,6.841,6.841,0,0,0-4.216,2.86,7.14,7.14,0,0,0,1.725,9.794,6.744,6.744,0,0,0,7.469.246c-4.665-.378-7.622-4.576-6.477-9.415" transform="translate(-288.845 -249.754)" fill="#e35c3d"/>
+                      </g>
+                    </g>
+                  </g>
+                  <path id="Trazado_1087992" data-name="Trazado 1087992" d="M305.864,250.775c-.535-.946-1.084-2.084-.643-3.079a3.832,3.832,0,0,1,1.267,3.118A4.608,4.608,0,0,1,308.2,249.2a.473.473,0,0,1,.411-.07.442.442,0,0,1,.174.467c-.094.766-.819,1.257-1.474,1.642a2.939,2.939,0,0,1,1.987,1.337c.159.364.081.91-.3,1a.817.817,0,0,1-.6-.19,10.12,10.12,0,0,1-2.76-2.713" transform="translate(-125.221 -98.68)" fill="#36687a"/>
+                  <path id="Trazado_1087993" data-name="Trazado 1087993" d="M304.4,288.27a7.148,7.148,0,0,0-.825-9.915,6.772,6.772,0,0,0-9.692.844,7.149,7.149,0,0,0,.825,9.916,6.772,6.772,0,0,0,9.692-.845" transform="translate(-119.966 -110.234)" fill="#de8b27"/>
+                  <g id="Grupo_1205903" data-name="Grupo 1205903" transform="translate(172.292 166.519)" style="mix-blend-mode: multiply;isolation: isolate">
+                    <g id="Grupo_1205902" data-name="Grupo 1205902">
+                      <g id="Grupo_1205901" data-name="Grupo 1205901" clip-path="url(#clip-path-35)">
+                        <path id="Trazado_1087994" data-name="Trazado 1087994" d="M296.526,280.116a10.908,10.908,0,0,1,1.809-3.326,6.8,6.8,0,0,0-4.457,2.446,7.149,7.149,0,0,0,.825,9.916,6.752,6.752,0,0,0,7.414.957c-4.611-.821-7.172-5.283-5.592-9.991" transform="translate(-292.258 -276.79)" fill="#e35c3d"/>
+                      </g>
+                    </g>
+                  </g>
+                  <path id="Trazado_1087995" data-name="Trazado 1087995" d="M310.17,278.545c-.447-.993-.891-2.178-.36-3.127a3.842,3.842,0,0,1,.977,3.225,4.582,4.582,0,0,1,1.856-1.443.472.472,0,0,1,.416-.031.444.444,0,0,1,.131.482c-.163.753-.931,1.173-1.617,1.494a2.953,2.953,0,0,1,1.856,1.52c.125.377,0,.914-.388.962a.817.817,0,0,1-.576-.245,10.178,10.178,0,0,1-2.5-2.965" transform="translate(-127.071 -109.724)" fill="#36687a"/>
+                  <path id="Trazado_1087996" data-name="Trazado 1087996" d="M283.614,382.827a2.286,2.286,0,0,1,1.216-2.758,4.075,4.075,0,0,1,3.181.046,2.413,2.413,0,0,0,1.18.257c.874-.135,1.2-1.215,1.458-2.078a9.244,9.244,0,0,1,17.222-1.441,8.3,8.3,0,0,1,9.242,6.018" transform="translate(-116.363 -148.044)" fill="#9d5131"/>
+                  <path id="Trazado_1087997" data-name="Trazado 1087997" d="M255.643,329.7c-7.76-13.474-7.7-28.892-8.127-43.993-.346-12.274-.773-24.6-.529-36.883.044-2.195-3.3-2.195-3.34,0-.185,9.321.1,18.669.307,27.987.215,9.737.187,19.6,1.135,29.3a62.825,62.825,0,0,0,7.67,25.308c1.088,1.89,3.976.177,2.884-1.721" transform="translate(-99.987 -98.473)" fill="#4e8976"/>
+                  <path id="Trazado_1087998" data-name="Trazado 1087998" d="M239.2,366.8a91.225,91.225,0,0,0,5.333-25.714,54.691,54.691,0,0,0-.083-7.189c-.088-1.085-1.759-1.095-1.67,0,.7,8.62-.783,17.409-3.063,25.689q-.941,3.419-2.128,6.761c-.367,1.033,1.246,1.478,1.611.453" transform="translate(-97.504 -132.696)" fill="#4e8976"/>
+                  <path id="Trazado_1087999" data-name="Trazado 1087999" d="M238.951,237.075c-1.8-2.538-5.338-3.257-8.3-2.476s-5.474,2.773-7.782,4.834l4.372.623a16.749,16.749,0,0,0-4.2,9.262,1.9,1.9,0,0,0,.131,1.19c.523.889,1.853.431,2.712-.121l7-4.506a1.967,1.967,0,0,0,1.169,2.735,2.92,2.92,0,0,0,2.993-1.138,7.189,7.189,0,0,0,1.252-3.18,23.7,23.7,0,0,0,.314-6.754" transform="translate(-91.481 -93.343)" fill="#4e8976"/>
+                  <path id="Trazado_1088000" data-name="Trazado 1088000" d="M249.739,252a61.055,61.055,0,0,1-.28-7.473,3.538,3.538,0,0,1,.809-2.619c1.149-1.031,2.928-.142,4.132.82a43.42,43.42,0,0,1,7.565,7.792,1.48,1.48,0,0,1,.417,1.346c-.265.671-1.239.562-1.861.217s-1.339-.821-1.974-.5l1.5,7.085c.195.919.282,2.106-.515,2.573a2.022,2.022,0,0,1-1.889-.22,13.6,13.6,0,0,1-6.555-7.6" transform="translate(-102.39 -96.191)" fill="#4e8976"/>
+                  <path id="Trazado_1088001" data-name="Trazado 1088001" d="M232.807,273.143a11.535,11.535,0,0,0-9.136,2.674,12.1,12.1,0,0,0-4.09,8.775l1.648-1.192c.613,1.186.212,2.62.024,3.948s.042,2.994,1.259,3.494c.981.4,2.064-.184,2.943-.785a21.851,21.851,0,0,0,6.56-6.468,11.533,11.533,0,0,0,1.509-8.986" transform="translate(-90.133 -108.77)" fill="#4e8976"/>
+                  <path id="Trazado_1088002" data-name="Trazado 1088002" d="M237.242,339.026a11.148,11.148,0,0,0-4.842-7.794,23.72,23.72,0,0,0-8.615-3.471,14.821,14.821,0,0,0,4.459,9.294,6.74,6.74,0,0,0,3.316,1.917,3.325,3.325,0,0,0,3.409-1.313" transform="translate(-91.859 -130.577)" fill="#4e8976"/>
+                  <path id="Trazado_1088003" data-name="Trazado 1088003" d="M246.156,305.168c2.316-6.364,9.122-9.541,15.283-12.068.75,1.517,1.523,3.165,1.256,4.843s-2.112,3.165-3.584,2.376c2.587.268,3.578,4.061,2.126,6.268s-4.255,3.006-6.847,3.214c-2.681.216-5.846-.3-7.141-2.713" transform="translate(-101.042 -116.769)" fill="#4e8976"/>
+                  <g id="Grupo_1205906" data-name="Grupo 1205906" transform="translate(131.322 141.012)" opacity="0.49" style="mix-blend-mode: multiply;isolation: isolate">
+                    <g id="Grupo_1205905" data-name="Grupo 1205905">
+                      <g id="Grupo_1205904" data-name="Grupo 1205904" clip-path="url(#clip-path-32)">
+                        <path id="Trazado_1088004" data-name="Trazado 1088004" d="M239.277,237.112a6.917,6.917,0,0,0-5.006-2.72,3.364,3.364,0,0,1,.422,3.795c-2.561,5.089-6.143,9.851-11.032,12.557.6.594,1.763.182,2.543-.32l7-4.506a1.967,1.967,0,0,0,1.169,2.735,2.92,2.92,0,0,0,2.993-1.138,7.19,7.19,0,0,0,1.252-3.179,23.688,23.688,0,0,0,.314-6.755Z" transform="translate(-223.13 -234.392)" fill="#4e8976"/>
+                        <path id="Trazado_1088005" data-name="Trazado 1088005" d="M253.7,244.723a3.526,3.526,0,0,1,.762-1.94c-.022-.017-.042-.037-.064-.055-1.2-.962-2.983-1.851-4.132-.82a3.538,3.538,0,0,0-.81,2.619,61.287,61.287,0,0,0,.28,7.473l1.351,1.414a13.6,13.6,0,0,0,6.555,7.6,2.021,2.021,0,0,0,1.888.22,1.342,1.342,0,0,0,.611-1.014c-3.868-4.348-6.958-9.709-6.441-15.5" transform="translate(-233.713 -237.203)" fill="#4e8976"/>
+                        <path id="Trazado_1088006" data-name="Trazado 1088006" d="M234.829,274.6l-.717-1.46a11.5,11.5,0,0,0-7.245,1.36,3.559,3.559,0,0,1,.347,1.21,3.649,3.649,0,0,1,.9,4.2c-1.483,3.429-2.986,6.922-5.35,9.763a1.959,1.959,0,0,0,1.056,1.17c.981.4,2.064-.184,2.943-.785a21.859,21.859,0,0,0,6.56-6.468,11.537,11.537,0,0,0,1.509-8.986" transform="translate(-222.761 -249.783)" fill="#4e8976"/>
+                        <path id="Trazado_1088007" data-name="Trazado 1088007" d="M224.474,327.927c-.23-.056-.46-.114-.69-.167a14.824,14.824,0,0,0,4.459,9.294,6.748,6.748,0,0,0,3.317,1.917,3.325,3.325,0,0,0,3.408-1.313l2.273,1.369a8.783,8.783,0,0,0-.234-1.363,142.491,142.491,0,0,1-12.533-9.736" transform="translate(-223.181 -271.589)" fill="#4e8976"/>
+                        <path id="Trazado_1088008" data-name="Trazado 1088008" d="M250.457,308.275a3.443,3.443,0,0,1-1.621-2.445,13.6,13.6,0,0,0-2.679,4.41l1.094,1.919c1.295,2.411,4.461,2.929,7.141,2.713,2.592-.209,5.395-1.008,6.847-3.214a4.71,4.71,0,0,0,.34-4.161c-3.409,1.914-7.025,2.866-11.121.778" transform="translate(-232.364 -262.852)" fill="#4e8976"/>
+                      </g>
+                    </g>
+                  </g>
+                  <path id="Trazado_1088009" data-name="Trazado 1088009" d="M255.261,315.971a6.789,6.789,0,0,0-9.475-2.251,7.131,7.131,0,0,0-2.2,9.693,6.788,6.788,0,0,0,9.475,2.251,7.131,7.131,0,0,0,2.2-9.693" transform="translate(-99.559 -124.559)" fill="#de8b27"/>
+                  <g id="Grupo_1205909" data-name="Grupo 1205909" transform="translate(142.991 193.763)" style="mix-blend-mode: multiply;isolation: isolate">
+                    <g id="Grupo_1205908" data-name="Grupo 1205908">
+                      <g id="Grupo_1205907" data-name="Grupo 1205907" clip-path="url(#clip-path-37)">
+                        <path id="Trazado_1088010" data-name="Trazado 1088010" d="M245.225,324.86a10.74,10.74,0,0,1-2.536-2.785,7.138,7.138,0,0,0,.9,5.091,6.789,6.789,0,0,0,9.476,2.251,7.093,7.093,0,0,0,3.173-6.922,7.092,7.092,0,0,1-11.015,2.365" transform="translate(-242.554 -322.075)" fill="#de8b27"/>
+                      </g>
+                    </g>
+                  </g>
+                  <path id="Trazado_1088011" data-name="Trazado 1088011" d="M246.781,313.413c-1.061.129-2.3.195-3.019-.613a3.629,3.629,0,0,1,3.3.042,4.741,4.741,0,0,1-.77-2.251.5.5,0,0,1,.1-.414.42.42,0,0,1,.488.021,2.586,2.586,0,0,1,.891,2.034,2.934,2.934,0,0,1,1.986-1.339c.389-.005.849.283.775.674a.842.842,0,0,1-.406.486,9.884,9.884,0,0,1-3.527,1.521" transform="translate(-100.059 -123.544)" fill="#36687a"/>
+                  <path id="Trazado_1088012" data-name="Trazado 1088012" d="M236.44,260.536a7.139,7.139,0,0,0-1.725-9.794,6.782,6.782,0,0,0-9.573,1.765,7.14,7.14,0,0,0,1.725,9.794,6.782,6.782,0,0,0,9.573-1.764" transform="translate(-91.911 -99.392)" fill="#de8b27"/>
+                  <g id="Grupo_1205912" data-name="Grupo 1205912" transform="translate(132.001 150.254)" style="mix-blend-mode: multiply;isolation: isolate">
+                    <g id="Grupo_1205911" data-name="Grupo 1205911">
+                      <g id="Grupo_1205910" data-name="Grupo 1205910" clip-path="url(#clip-path-34)">
+                        <path id="Trazado_1088013" data-name="Trazado 1088013" d="M227.859,253.239a10.955,10.955,0,0,1,1.5-3.485,6.841,6.841,0,0,0-4.216,2.86,7.14,7.14,0,0,0,1.725,9.794,6.744,6.744,0,0,0,7.469.246c-4.665-.378-7.622-4.576-6.477-9.415" transform="translate(-223.912 -249.754)" fill="#e35c3d"/>
+                      </g>
+                    </g>
+                  </g>
+                  <path id="Trazado_1088014" data-name="Trazado 1088014" d="M240.931,250.775c-.535-.946-1.084-2.084-.643-3.079a3.832,3.832,0,0,1,1.267,3.118,4.608,4.608,0,0,1,1.716-1.614.473.473,0,0,1,.411-.07.442.442,0,0,1,.174.467c-.094.766-.82,1.257-1.474,1.642a2.939,2.939,0,0,1,1.987,1.337c.158.364.081.91-.3,1a.817.817,0,0,1-.6-.19,10.121,10.121,0,0,1-2.76-2.713" transform="translate(-98.567 -98.68)" fill="#36687a"/>
+                  <path id="Trazado_1088015" data-name="Trazado 1088015" d="M239.463,288.27a7.148,7.148,0,0,0-.825-9.915,6.772,6.772,0,0,0-9.692.844,7.149,7.149,0,0,0,.825,9.916,6.772,6.772,0,0,0,9.692-.845" transform="translate(-93.312 -110.234)" fill="#e35c3d"/>
+                  <g id="Grupo_1205915" data-name="Grupo 1205915" transform="translate(134.014 166.519)" style="mix-blend-mode: multiply;isolation: isolate">
+                    <g id="Grupo_1205914" data-name="Grupo 1205914">
+                      <g id="Grupo_1205913" data-name="Grupo 1205913" clip-path="url(#clip-path-39)">
+                        <path id="Trazado_1088016" data-name="Trazado 1088016" d="M231.593,280.116a10.906,10.906,0,0,1,1.809-3.326,6.8,6.8,0,0,0-4.457,2.446,7.149,7.149,0,0,0,.825,9.916,6.752,6.752,0,0,0,7.414.957c-4.611-.821-7.172-5.283-5.592-9.991" transform="translate(-227.326 -276.79)" fill="#e35c3d"/>
+                      </g>
+                    </g>
+                  </g>
+                  <path id="Trazado_1088017" data-name="Trazado 1088017" d="M245.237,278.545c-.447-.993-.89-2.178-.36-3.127a3.844,3.844,0,0,1,.977,3.225,4.582,4.582,0,0,1,1.856-1.443.472.472,0,0,1,.416-.031.444.444,0,0,1,.131.482c-.163.753-.931,1.173-1.617,1.494a2.953,2.953,0,0,1,1.856,1.52c.125.377,0,.914-.389.962a.817.817,0,0,1-.576-.245,10.168,10.168,0,0,1-2.5-2.965" transform="translate(-100.418 -109.724)" fill="#36687a"/>
+                  <path id="Trazado_1088018" data-name="Trazado 1088018" d="M218.681,382.827a2.286,2.286,0,0,1,1.216-2.758,4.075,4.075,0,0,1,3.181.046,2.412,2.412,0,0,0,1.18.257c.873-.135,1.195-1.215,1.458-2.078a9.244,9.244,0,0,1,17.222-1.441,8.3,8.3,0,0,1,9.243,6.018" transform="translate(-89.709 -148.044)" fill="#9d5131"/>
+                  <path id="Trazado_1088019" data-name="Trazado 1088019" d="M169.256,382.949c-.94-5.952,4.734-11.571,10.626-11.667s11.236,4.213,13.916,9.582a6.2,6.2,0,0,1,6.595-3.584,6.327,6.327,0,0,1,4.971,5.7" transform="translate(-69.434 -147.915)" fill="#b8d6cc"/>
+                  <path id="Trazado_1088020" data-name="Trazado 1088020" d="M538.7,388.982c0,.784-10.644,1.42-23.775,1.42s-23.774-.636-23.774-1.42,10.644-1.42,23.774-1.42,23.775.636,23.775,1.42" transform="translate(-201.606 -154.402)" fill="#232f33"/>
+                  <path id="Trazado_1088021" data-name="Trazado 1088021" d="M521.785,385.811c0,.784-10.644,1.42-23.775,1.42s-23.774-.636-23.774-1.42,10.644-1.42,23.774-1.42,23.775.636,23.775,1.42" transform="translate(-194.664 -153.138)" fill="#232f33"/>
+                  <path id="Trazado_1088022" data-name="Trazado 1088022" d="M436.11,206.2c8.588,1.8,36.546.257,36.546.257s-3.684-28.95-22.271-43.511c-3.782-6.269-4.489-11.306-8.24-12.907a10.534,10.534,0,0,0-7.569-.283,18.5,18.5,0,0,0-8.7,5.953c-1.075,1.382-2.437,6.439-1.608,7.983Z" transform="translate(-174.05 -59.435)" fill="#232f33"/>
+                  <path id="Trazado_1088023" data-name="Trazado 1088023" d="M466.5,172.424a20.5,20.5,0,0,1,7.609,4.688A40.338,40.338,0,0,1,480.5,185a70.876,70.876,0,0,1,5.082,9.651,94.474,94.474,0,0,1,3.727,10.06,85.065,85.065,0,0,1,2.279,9q.1.5.185,1c.061.349.582.2.521-.146a81.105,81.105,0,0,0-2.145-8.946,96.648,96.648,0,0,0-3.61-10.1,74.172,74.172,0,0,0-5.007-9.888,43.667,43.667,0,0,0-6.311-8.211,22.576,22.576,0,0,0-7.541-5.161q-.508-.2-1.027-.365c-.332-.107-.475.425-.144.531" transform="translate(-191.413 -68.475)"/>
+                  <path id="Trazado_1088024" data-name="Trazado 1088024" d="M441.963,165.823a.4.4,0,0,0,.526.242c.883-.364,2.849-1.387,4.057.863,1.222,2.274-.484,4.527-1.8,5.147-.378.179-1.415.6-1.389,1.022.81,13.6,5.773,13.222,5.773,13.222s1.688,13.511-12.733,12.251c-2-.175-.17-3.782-.436-4.465,0,0-4.109-15.946-4.2-15.986-1.508-.665-5.883.566-6.8-9.646-.85-9.46,5.457-11.326,7.109-11.675,1.394-.294,6.029-1.843,9.89,9.025" transform="translate(-174.407 -62.37)" fill="#ff9ea0"/>
+                  <path id="Trazado_1088025" data-name="Trazado 1088025" d="M429.283,157.01s4.453,5.47,14.793,8.375c0,0,.341-16.358-14.793-8.375" transform="translate(-176.211 -61.677)" fill="#232f33"/>
+                  <path id="Trazado_1088026" data-name="Trazado 1088026" d="M458.455,175.2s-2.556-2.434-2.757,2.3" transform="translate(-187.054 -69.55)" fill="#d46e6c"/>
+                  <path id="Trazado_1088027" data-name="Trazado 1088027" d="M439.811,177.079a2.3,2.3,0,0,0-1.316,2.94,2.221,2.221,0,0,0,2.874,1.347,2.3,2.3,0,0,0,1.316-2.941,2.221,2.221,0,0,0-2.874-1.346" transform="translate(-179.935 -70.489)" fill="#ff8587"/>
+                  <path id="Trazado_1088028" data-name="Trazado 1088028" d="M426.092,181.563a2.314,2.314,0,0,0,.91-2.736,2.247,2.247,0,0,0-1.736-1.461,11.365,11.365,0,0,0,.827,4.2" transform="translate(-174.563 -70.661)" fill="#ff8587"/>
+                  <path id="Trazado_1088029" data-name="Trazado 1088029" d="M428.656,181.6l3.775-.5s-.709,1.98-1.826,1.93-1.95-1.429-1.95-1.429" transform="translate(-175.954 -72.15)" fill="#fff"/>
+                  <path id="Trazado_1088030" data-name="Trazado 1088030" d="M430.091,175.792l.4,2.516-1.293-.05a.322.322,0,0,1-.258-.486Z" transform="translate(-176.051 -70.034)" fill="#d46e6c"/>
+                  <path id="Trazado_1088031" data-name="Trazado 1088031" d="M436.61,170.385c.427.281-.264-1.025-.838-1.156a1,1,0,0,0-1.24.68,3.066,3.066,0,0,1,2.078.476" transform="translate(-178.366 -67.407)"/>
+                  <path id="Trazado_1088032" data-name="Trazado 1088032" d="M425.8,171.586c-.4.315.183-1.043.744-1.222a.994.994,0,0,1,1.29.576,3.073,3.073,0,0,0-2.034.646" transform="translate(-174.727 -67.849)"/>
+                  <path id="Trazado_1088033" data-name="Trazado 1088033" d="M434.524,175c0,.449-.177.813-.39.812s-.384-.366-.381-.816.177-.813.39-.812.384.366.381.816" transform="translate(-178.046 -69.393)"/>
+                  <path id="Trazado_1088034" data-name="Trazado 1088034" d="M428.943,175.276c0,.429-.169.776-.372.775s-.367-.35-.364-.778.169-.776.372-.775.367.35.364.779" transform="translate(-175.77 -69.518)"/>
+                  <path id="Trazado_1088035" data-name="Trazado 1088035" d="M436.555,191.222s2.032.495,6.188-1.776c-3.193,9.053-4.621,6.869-4.621,6.869s-.76-2.508-1.567-5.093" transform="translate(-179.196 -75.474)" fill="#d46e6c"/>
+                  <path id="Trazado_1088036" data-name="Trazado 1088036" d="M466.369,162.29A21,21,0,0,1,472,149.973a.392.392,0,0,1,.279-.16.385.385,0,0,1,.245.167,7.3,7.3,0,0,1,1.53,5.467,9.44,9.44,0,0,1-2.442,5.184,4.831,4.831,0,0,1-1.605,1.248,6.091,6.091,0,0,1-3.067.2" transform="translate(-191.434 -59.684)" fill="#e35c3d"/>
+                  <path id="Trazado_1088037" data-name="Trazado 1088037" d="M469.081,169.42c2.593-1.127,5.563-.311,8.239.588a3.335,3.335,0,0,1,1.165.574,1.2,1.2,0,0,1,.426,1.182,1.489,1.489,0,0,1-.689.779,6.117,6.117,0,0,1-5.366.363,12.587,12.587,0,0,1-4.529-3.231" transform="translate(-192.238 -67.277)" fill="#e35c3d"/>
+                  <g id="Grupo_1205918" data-name="Grupo 1205918" transform="translate(276.089 101.595)" style="mix-blend-mode: multiply;isolation: isolate">
+                    <g id="Grupo_1205917" data-name="Grupo 1205917">
+                      <g id="Grupo_1205916" data-name="Grupo 1205916" clip-path="url(#clip-path-40)">
+                        <path id="Trazado_1088038" data-name="Trazado 1088038" d="M472.928,169.667a28.011,28.011,0,0,1,3.571.075c-2.452-.776-5.087-1.333-7.417-.321l-.754.255a18.262,18.262,0,0,0,1.694,1.562,3.583,3.583,0,0,1,2.906-1.571" transform="translate(-468.327 -168.872)" fill="#e35c3d"/>
+                      </g>
+                    </g>
+                  </g>
+                  <path id="Trazado_1088039" data-name="Trazado 1088039" d="M424.166,159.1c10.185,1.156,16.766,2.707,26.951,3.863-1.005-4.625-2.488-9.2-6.2-11.991a11.537,11.537,0,0,0-12-1.615c-3.944,1.616-7.928,2.814-8.6,9.324" transform="translate(-174.111 -59.105)" fill="#e35c3d"/>
+                  <path id="Trazado_1088040" data-name="Trazado 1088040" d="M461.377,159.239a16.6,16.6,0,0,1-5.4,6.957c2.546.387,5.216.76,8.2,1.1" transform="translate(-187.168 -63.44)" fill="#e35c3d"/>
+                  <g id="Grupo_1205921" data-name="Grupo 1205921" transform="translate(264.267 92.159)" opacity="0.55" style="mix-blend-mode: multiply;isolation: isolate">
+                    <g id="Grupo_1205920" data-name="Grupo 1205920">
+                      <g id="Grupo_1205919" data-name="Grupo 1205919" clip-path="url(#clip-path-41)">
+                        <path id="Trazado_1088041" data-name="Trazado 1088041" d="M448.273,163.071c3.949.637,7.944,1.269,12.739,1.813-.971-4.468-2.394-8.885-5.832-11.7a10.37,10.37,0,0,1-6.907,9.883" transform="translate(-448.273 -153.187)" fill="#e35c3d"/>
+                      </g>
+                    </g>
+                  </g>
+                  <path id="Trazado_1088042" data-name="Trazado 1088042" d="M373.708,234.6s-17.829,13.223-22.7,13.554-25.053-2.2-27.519-4.419c-1.318-1.185-5.173-3.983-5.878-3.451-.782.592,1.318,3.483,2.011,4.273s-7.978-2.031-8.42-1.245c-.569,1.013,3.435,2.522,5.317,3.395s-5.778-1.719-6.5-.244c-.256.52,6.074,3.014,5.991,3.157-.162.276-6.374-1.78-6.612-.685-.216.991,5.07,2.956,5.8,3.364s-2.98-.772-3.3-.082c-.351.766,16.912,5.609,23.127,7.609s14.993,3.225,19.88,2.157c7.064-1.544,26.238-12.379,26.238-12.379Z" transform="translate(-126.997 -93.464)" fill="#f58284"/>
+                  <path id="Trazado_1088043" data-name="Trazado 1088043" d="M336.727,248.564c-5.388-.842-12.108-.093-13.238-1.108-1.317-1.185-5.173-3.983-5.877-3.451-.783.591,1.318,3.482,2.011,4.273s-7.978-2.03-8.42-1.245c-.569,1.013,3.436,2.522,5.317,3.4s-5.779-1.719-6.5-.244c-.256.52,6.075,3.013,5.991,3.157-.162.275-6.373-1.78-6.612-.685-.216.991,5.07,2.955,5.8,3.364s-2.979-.772-3.3-.083c-.324.708,14.381,4.9,21.523,7.106.564-4.206,2.929-10.251,3.3-14.478" transform="translate(-126.997 -97.183)" fill="#edb224"/>
+                  <path id="Trazado_1088044" data-name="Trazado 1088044" d="M419.239,207.366s-6.693,5.544-27.858,24.823l8.768,16.974,15.405-11.648Z" transform="translate(-160.654 -82.613)" fill="#faf1e2"/>
+                  <path id="Trazado_1088045" data-name="Trazado 1088045" d="M458.255,209.443s-7.887-4.323-10-4.482c0,0-3.095,12.442-11.417,8.938-1.065-.449-.277.8-.257-.382.051-3.11-2.01-7.58-2.01-7.58-2.879,1.112-2.746,2.063-3.354,3.529a1.828,1.828,0,0,0-.224-.091c.243.6-3.666,15.254-4.506,21.113-.878,6.116,4.461,19.413,4.461,19.413.2.3,19.962,3.324,33.425,5.224,2.089-6.886-3.545-38.3-6.119-45.682" transform="translate(-175.025 -81.655)" fill="#faf1e2"/>
+                  <path id="Trazado_1088046" data-name="Trazado 1088046" d="M428.091,234.145c-.7,3.07-1.321,6.011-1.6,7.97-.878,6.116,4.461,19.413,4.461,19.413.2.3,11.636,2.229,25.1,4.128-.5-5.139.148-17.42-1.674-28.265-11.362-2.485-14.758-1.727-26.283-3.247" transform="translate(-175.025 -93.281)" fill="#36687a"/>
+                  <path id="Trazado_1088047" data-name="Trazado 1088047" d="M429.274,223.006s3.212-14.825,5.286-16.239l1.214-.583s-4.351,15.593-4.6,19.062Z" transform="translate(-176.208 -82.142)" fill="#36687a"/>
+                  <path id="Trazado_1088048" data-name="Trazado 1088048" d="M448.152,223.924s6.9-17.947,9.036-18.963c0,0,3.02.655,3.585,1.169,0,0-9.607,16.7-9.482,18.179Z" transform="translate(-183.957 -81.655)" fill="#36687a"/>
+                  <path id="Trazado_1088049" data-name="Trazado 1088049" d="M439.3,205.459l-.141.61-.914.409a2.976,2.976,0,0,0,1.055-1.019" transform="translate(-179.889 -81.853)"/>
+                  <path id="Trazado_1088050" data-name="Trazado 1088050" d="M407.04,280.845c-22.283,23.983-33.106,30.81-40.156,41.079-4.524,6.589-3.528,22.32,4.235,22.194l67.924-1.175-2.333-8.148s-36.016-9-42.763-8.568c0,0,44.288-8.2,44.39-37.765l-1.02-4.1Z" transform="translate(-149.489 -111.886)" fill="#36687a"/>
+                  <path id="Trazado_1088051" data-name="Trazado 1088051" d="M476.1,364.095l4.364-4.573a.975.975,0,0,1,1.467-.294c3.139,2.524,13.722,10.894,17.147,13.6a.508.508,0,0,1-.284.907c-4.174.155-13.712.3-13.712.3l-29.264.334,6.97-12.269s13,2.548,13.313,1.991" transform="translate(-187.105 -143.027)" fill="#edb224"/>
+                  <g id="Grupo_1205924" data-name="Grupo 1205924" transform="translate(268.716 215.984)" opacity="0.49" style="mix-blend-mode: multiply;isolation: isolate">
+                    <g id="Grupo_1205923" data-name="Grupo 1205923">
+                      <g id="Grupo_1205922" data-name="Grupo 1205922" clip-path="url(#clip-path-42)">
+                        <path id="Trazado_1088052" data-name="Trazado 1088052" d="M476.1,364.095l4.364-4.573a.975.975,0,0,1,1.467-.294c3.139,2.524,13.722,10.894,17.147,13.6a.508.508,0,0,1-.284.907c-4.174.155-13.712.3-13.712.3l-29.264.334,6.97-12.269s13,2.548,13.313,1.991" transform="translate(-455.821 -359.011)" fill="#edb224"/>
+                      </g>
+                    </g>
+                  </g>
+                  <path id="Trazado_1088053" data-name="Trazado 1088053" d="M415.154,286.07c-.928,3.087-3.256,8.009-5.8,10.211-9.007,7.787-21.964,15.613-29.014,25.882-4.523,6.589-3.242,25.3,4.52,25.179l67.924-1.176-3.143-7.665s-35.206-9.484-41.954-9.051c0,0,34.525-8.594,34.627-38.156l.929-7.124-28.55-3.324Z" transform="translate(-155.051 -111.887)" fill="#36687a"/>
+                  <path id="Trazado_1088054" data-name="Trazado 1088054" d="M486.329,369.79l4.363-4.573a.976.976,0,0,1,1.468-.294c3.139,2.524,13.722,10.893,17.147,13.6a.508.508,0,0,1-.284.907c-4.174.155-13.712.3-13.712.3l-29.264.334,6.97-12.269s13,2.548,13.313,1.991" transform="translate(-191.302 -145.296)" fill="#edb224"/>
+                  <g id="Grupo_1205927" data-name="Grupo 1205927" transform="translate(252.635 171.571)" opacity="0.46" style="mix-blend-mode: multiply;isolation: isolate">
+                    <g id="Grupo_1205926" data-name="Grupo 1205926">
+                      <g id="Grupo_1205925" data-name="Grupo 1205925" clip-path="url(#clip-path-43)">
+                        <path id="Trazado_1088055" data-name="Trazado 1088055" d="M456.67,285.187l7.478.751c3.2,34.867-35.6,45.346-35.6,45.346Z" transform="translate(-428.543 -285.187)" fill="#36687a"/>
+                      </g>
+                    </g>
+                  </g>
+                  <g id="Grupo_1205930" data-name="Grupo 1205930" transform="translate(221.148 213.599)" opacity="0.46" style="mix-blend-mode: multiply;isolation: isolate">
+                    <g id="Grupo_1205929" data-name="Grupo 1205929">
+                      <g id="Grupo_1205928" data-name="Grupo 1205928" clip-path="url(#clip-path-44)">
+                        <path id="Trazado_1088056" data-name="Trazado 1088056" d="M451.714,375.727,383.79,376.9c-7.762.126-11.657-16.35-5.912-21.854-3.218,10.631,31.916,19.748,73.836,20.679" transform="translate(-375.132 -355.048)" fill="#36687a"/>
+                      </g>
+                    </g>
+                  </g>
+                  <path id="Trazado_1088057" data-name="Trazado 1088057" d="M331.158,243.2a7.92,7.92,0,0,0-11.054-2.625,8.319,8.319,0,0,0-2.566,11.308,7.92,7.92,0,0,0,11.054,2.625,8.32,8.32,0,0,0,2.566-11.308" transform="translate(-129.844 -95.347)" fill="#e35c3d"/>
+                  <g id="Grupo_1205933" data-name="Grupo 1205933" transform="translate(186.486 150.594)" style="mix-blend-mode: multiply;isolation: isolate">
+                    <g id="Grupo_1205932" data-name="Grupo 1205932">
+                      <g id="Grupo_1205931" data-name="Grupo 1205931" clip-path="url(#clip-path-45)">
+                        <path id="Trazado_1088058" data-name="Trazado 1088058" d="M319.449,253.568a12.536,12.536,0,0,1-2.959-3.249,8.328,8.328,0,0,0,1.052,5.94,7.92,7.92,0,0,0,11.054,2.625,8.274,8.274,0,0,0,3.7-8.074c-2.548,4.939-8.308,6.245-12.849,2.758" transform="translate(-316.334 -250.319)" fill="#e35c3d"/>
+                      </g>
+                    </g>
+                  </g>
+                  <path id="Trazado_1088059" data-name="Trazado 1088059" d="M321.265,240.215c-1.237.151-2.683.228-3.521-.715a4.23,4.23,0,0,1,3.85.049,5.533,5.533,0,0,1-.9-2.626.585.585,0,0,1,.116-.483.489.489,0,0,1,.569.025,3.015,3.015,0,0,1,1.04,2.373,3.424,3.424,0,0,1,2.317-1.562c.454-.006.991.331.9.786a.983.983,0,0,1-.473.567,11.538,11.538,0,0,1-4.115,1.774" transform="translate(-130.427 -94.163)" fill="#36687a"/>
+                  <path id="Trazado_1088060" data-name="Trazado 1088060" d="M462.755,260.387s-1.415-1.7-.922-1.872,1.351,1.3,1.351,1.3Z" transform="translate(-189.53 -102.985)"/>
+                  <path id="Trazado_1088061" data-name="Trazado 1088061" d="M410.485,243.646s-8.9,20.381-13.049,23.013-25.826,15.034-29.021,14.261c-1.707-.413-6.4-1.031-6.773-.223-.42.9,2.762,2.441,3.737,2.806s-7.976,2.04-8.005,2.947c-.038,1.168,4.191.576,6.253.443s-5.891,1.258-5.855,2.91c.012.582,6.746-.258,6.738-.091-.017.321-6.444,1.491-6.152,2.572.265.979,5.833.173,6.665.183s-2.985.75-2.947,1.51c.041.845,17.506-3.172,23.911-4.393s14.717-4.356,18.542-7.647c5.528-4.757,17.481-23.536,17.481-23.536Z" transform="translate(-146.694 -97.067)" fill="#ff9ea0"/>
+                  <path id="Trazado_1088062" data-name="Trazado 1088062" d="M361.7,315.711h0a4.168,4.168,0,0,1-5.664,2.647l-13.656-6.045,1.51-4.9,14.583,2.794a4.3,4.3,0,0,1,3.226,5.5" transform="translate(-140.539 -122.47)" fill="#9d5131"/>
+                  <path id="Trazado_1088063" data-name="Trazado 1088063" d="M335.276,307.814h0a6.314,6.314,0,0,1-9.566,3.482l-12.99-8.741a2.457,2.457,0,0,1-.96-2.758,2.375,2.375,0,0,1,2.452-1.69l15.5,1.262a6.5,6.5,0,0,1,5.564,8.445" transform="translate(-127.926 -118.76)" fill="#faf1e2"/>
+                  <path id="Trazado_1088064" data-name="Trazado 1088064" d="M380.831,295.635c-4.736,2.347-11.17,6.3-12.416,6-1.707-.413-6.4-1.031-6.773-.223-.42.9,2.762,2.441,3.737,2.806s-7.976,2.04-8.005,2.947c-.038,1.168,4.191.576,6.253.443s-5.891,1.258-5.855,2.909c.013.583,6.747-.257,6.739-.091-.017.32-6.444,1.491-6.152,2.572.264.978,5.833.173,6.665.183s-2.985.75-2.948,1.51c.039.79,16.892-.128,24.115-1.58-1.624-4.425-2.829-13.476-5.359-17.473" transform="translate(-146.694 -117.779)" fill="#edb224"/>
+                  <path id="Trazado_1088065" data-name="Trazado 1088065" d="M440.52,265.186s34.129-42.4,17.731-54.894c-10.887-8.3-30.033,41.122-30.033,41.122Z" transform="translate(-175.774 -83.405)" fill="#faf1e2"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

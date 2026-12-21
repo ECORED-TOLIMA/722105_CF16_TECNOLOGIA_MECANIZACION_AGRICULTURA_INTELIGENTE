@@ -22,408 +22,684 @@ export default {
       tema: 'Microcontroladores y sensores',
       titulo: 'Cuestionario',
       introduccion:
-        '<b> Objetivo:</b> Evaluar la comprensión y el uso adecuado de las herramientas básicas en la ventana <em>Board</em> del <em>software</em> EAGLE.',
+        '<b> Objetivo:</b> evaluar la comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha agrícola, considerando el uso de maquinaria, herramientas de agricultura de precisión, medidas de seguridad y prácticas de manejo ambiental.',
       barajarPreguntas: true,
       titulo_aprobado: '¡BUEN TRABAJO!',
       titulo_reprobado: 'VUELVA A INTENTARLO.',
       preguntas: [
         {
           id: 1,
-          texto:
-            '¿Cuál es la función principal de la herramienta <em>Layer</em> en la ventana <em>Board</em>?',
+          texto: '¿Qué estudia la fenología de los cultivos?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto:
-                'Seleccionar y editar capas que identifican márgenes, pistas y componentes.',
+              texto: 'Los cambios y etapas del desarrollo de las plantas.',
               esCorrecta: true,
             },
             {
+              id: 'b',
+              texto: 'La composición química de los fertilizantes.',
+              esCorrecta: false,
+            },
+            {
               id: 'c',
-              texto: 'Ajustar automáticamente las pistas de cada componente.',
+              texto: 'El funcionamiento de los sistemas de riego.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Modificar el tamaño de los componentes.',
+              texto: 'La clasificación de la maquinaria agrícola.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
           mensaje_incorrecto:
-            'Lo sentimos, su respuesta no es la correcta. <em>Board</em> del <em>software</em> EAGLE.',
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 2,
           texto:
-            '¿Qué herramienta permite agregar texto en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen1.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: '<em>Layer</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: '<em>Auto</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: '<em>Text</em>',
-              esCorrecta: true,
-            },
-            {
-              id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 3,
-          texto: '¿Para qué sirve la herramienta <em>Show</em> en EAGLE?',
-          imagen: '@/assets/actividad/imagen1.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Para borrar conexiones.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto:
-                'Para cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'Para agregar nuevas capas.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Para resaltar conexiones de pines.',
-              esCorrecta: true,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 4,
-          texto:
-            '¿Qué botón se utiliza para cambiar entre las ventanas <em>Schematic</em> y <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen1.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: '<em>Text</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: '<em>Layer</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: '<em>Board</em>',
-              esCorrecta: true,
-            },
-            {
-              id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 5,
-          texto: '¿Qué permite hacer la herramienta <em>Route</em>?',
+            '¿Cuál de las siguientes características permite determinar el grado de madurez de algunos frutos mediante la concentración de sólidos solubles?',
           imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto:
-                'Enrutar manualmente las pistas que no se ajustaron automáticamente.',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Resaltar las conexiones de los pines.',
+              texto: 'La firmeza.',
               esCorrecta: false,
             },
             {
+              id: 'b',
+              texto: 'Los grados Brix.',
+              esCorrecta: true,
+            },
+            {
               id: 'c',
-              texto: 'Crear una nueva capa en el diseño.',
+              texto: 'La uniformidad del cultivo.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto:
-                'Cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+              texto: 'La humedad del suelo.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 3,
+          texto:
+            '¿Cuál es la finalidad principal del diagnóstico del cultivo y del área de cosecha?',
+          imagen: '@/assets/actividad/imagen3.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Determinar únicamente el precio de venta.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Establecer la variedad de fertilizante que se utilizará.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Identificar las condiciones del cultivo, el terreno y los recursos disponibles.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Definir el destino comercial sin evaluar el producto.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 4,
+          texto: '¿Qué caracteriza principalmente a la cosecha semimecanizada?',
+          imagen: '@/assets/actividad/imagen4.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Utiliza exclusivamente maquinaria especializada.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Se realiza únicamente con herramientas manuales.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'No requiere intervención de trabajadores.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Combina labores manuales con equipos de apoyo.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 5,
+          texto:
+            '¿Cuál es un ejemplo de método de cosecha utilizado para separar los granos de las espigas o vainas?',
+          imagen: '@/assets/actividad/imagen5.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Trilla.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'Acopio.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Georreferenciación.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Clasificación.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 6,
           texto:
-            '¿Qué función tiene la herramienta <em>Auto</em> en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
+            '¿Qué aspecto debe considerarse al seleccionar el tipo y sistema de cosecha?',
+          imagen: '@/assets/actividad/imagen6.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Borrar componentes.',
+              texto: 'El color de la maquinaria.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Ajustar automáticamente las pistas en cada componente.',
+              texto: 'Las características del cultivo y del producto.',
               esCorrecta: true,
             },
             {
               id: 'c',
-              texto: 'Crear nuevas conexiones de pines.',
+              texto: 'La ubicación de las oficinas administrativas.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Seleccionar y editar capas.',
+              texto: 'La marca de los recipientes de almacenamiento.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 7,
           texto:
-            '¿Cuál es una recomendación al ubicar los componentes en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
+            '¿Qué tipo de muestreo selecciona unidades de manera que todas tengan una oportunidad de ser elegidas sin seguir un patrón fijo?',
+          imagen: '@/assets/actividad/imagen7.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Colocar los componentes en un solo bloque.',
+              texto: 'Muestreo sistemático.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Agrupar los componentes en bloques funcionales.',
-              esCorrecta: true,
+              texto: 'Muestreo estratificado.',
+              esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Alinear todos los terminales a la derecha.',
-              esCorrecta: false,
+              texto: 'Muestreo aleatorio.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'Colocar los terminales lo más alejados posible.',
+              texto: 'Muestreo dirigido exclusivamente a las mejores plantas.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 8,
-          texto:
-            '¿Cuál de las siguientes capas se utiliza para añadir texto en el diseño?',
-          imagen: '@/assets/actividad/imagen2.png',
+          texto: '¿Cuál es la función principal de una cosechadora combinada?',
+          imagen: '@/assets/actividad/imagen8.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
+              texto: 'Realizar únicamente el transporte del producto.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'bNames',
+              texto: 'Aplicar fertilizantes durante el desarrollo del cultivo.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'tStop',
+              texto: 'Realizar exclusivamente el corte de las plantas.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
-              esCorrecta: false,
+              texto:
+                'Integrar corte, alimentación, trilla, separación y limpieza.',
+              esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 9,
           texto:
-            'La herramienta <em>Text</em> en la ventana <em>Board</em> solo permite cambiar el color de las capas.',
-          imagen: '@/assets/actividad/imagen3.png',
+            '¿Qué diferencia existe entre calibrar y ajustar una máquina de cosecha?',
+          imagen: '@/assets/actividad/imagen9.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
+              texto:
+                'La calibración verifica parámetros y el ajuste modifica su configuración.',
+              esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
+              texto:
+                'La calibración limpia el equipo y el ajuste lo transporta.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Ambos procedimientos consisten únicamente en cambiar piezas.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'El ajuste se realiza solamente al finalizar la cosecha.',
+              esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 10,
           texto:
-            'La herramienta <em>Layer</em> permite seleccionar y editar capas para definir márgenes, pistas y componentes.',
-          imagen: '@/assets/actividad/imagen3.png',
+            '¿Cuál es la utilidad principal de los manuales técnicos de la maquinaria agrícola?',
+          imagen: '@/assets/actividad/imagen10.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
+              texto: 'Establecer los precios de comercialización del cultivo.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Registrar exclusivamente la producción del lote.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Consultar instrucciones de operación, calibración, mantenimiento y seguridad.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Reemplazar la capacitación del operador.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 11,
           texto:
-            'El botón "<em>BOARD</em>" en EAGLE solo sirve para borrar componentes en el diseño.',
-          imagen: '@/assets/actividad/imagen3.png',
+            '¿Qué función cumple un sistema GNSS durante la cosecha de precisión?',
+          imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Medir directamente la humedad del grano.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Registrar la ubicación geográfica de la maquinaria.',
               esCorrecta: true,
             },
+            {
+              id: 'c',
+              texto: 'Separar los granos de los residuos vegetales.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Controlar la temperatura del producto almacenado.',
+              esCorrecta: false,
+            },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 12,
           texto:
-            'La herramienta <em>Show</em> permite resaltar conexiones para facilitar la identificación de redes.',
+            '¿Qué información permite obtener un monitor de rendimiento durante la cosecha?',
+          imagen: '@/assets/actividad/imagen2.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'La composición genética de las plantas.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'La cantidad de fertilizante absorbido por cada planta.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'La edad exacta de cada planta.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'La cantidad de producto recolectado y su ubicación en el lote.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 13,
+          texto: '¿Qué representan los mapas de rendimiento?',
           imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto:
+                'La distribución de la producción en diferentes zonas del lote.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto:
+                'La distribución de las oficinas dentro de la unidad productiva.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'La clasificación de los trabajadores por experiencia.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'La cantidad de maquinaria disponible en la región.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 13,
-          texto:
-            'La función <em>Auto</em> se utiliza para enrutado automático en la ventana <em>Board</em>.',
-          imagen: '@/assets/actividad/imagen4.png',
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 14,
           texto:
-            'La herramienta <em>Route</em> en la ventana <em>Board</em> ajusta automáticamente todas las pistas del diseño.',
+            '¿Qué debe hacerse antes de intervenir una obstrucción en los mecanismos de una cosechadora?',
           imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Aumentar la velocidad del motor.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto:
+                'Retirar el material mientras los mecanismos siguen en movimiento.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Detener la maquinaria y seguir el procedimiento de seguridad del fabricante.',
               esCorrecta: true,
             },
+            {
+              id: 'd',
+              texto: 'Continuar la cosecha hasta terminar el lote.',
+              esCorrecta: false,
+            },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
         {
           id: 15,
           texto:
-            'Es recomendable organizar los componentes en bloques funcionales como transformación y filtrado en la ventana <em>Board</em>.',
-          imagen: '@/assets/actividad/imagen4.png',
+            '¿Cuál es una práctica adecuada para el acopio y manejo del producto cosechado?',
+          imagen: '@/assets/actividad/imagen5.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto:
+                'Mezclar productos de diferentes condiciones sin clasificarlos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Manipular cuidadosamente el producto y utilizar recipientes adecuados.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto:
+                'Almacenar todos los productos bajo las mismas condiciones.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Dejar el producto expuesto a la humedad y a la contaminación.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 16,
+          texto:
+            '¿Qué práctica contribuye al manejo ambiental de los residuos orgánicos de cosecha?',
+          imagen: '@/assets/actividad/imagen6.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Arrojarlos a fuentes de agua cercanas.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Quemarlos sin considerar las condiciones ambientales.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Mezclarlos con residuos peligrosos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Aprovecharlos como cobertura del suelo o para elaborar compost.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 17,
+          texto:
+            '¿Cuál de los siguientes elementos de protección personal ayuda a disminuir la exposición al ruido de la maquinaria?',
+          imagen: '@/assets/actividad/imagen7.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Protectores auditivos.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Guantes de protección.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Botas de seguridad.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Gafas de seguridad.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 18,
+          texto:
+            '¿Cuál es un parámetro utilizado para evaluar el rendimiento agrícola de un cultivo?',
+          imagen: '@/assets/actividad/imagen8.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'El número de trabajadores administrativos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'El color de la maquinaria utilizada.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'La cantidad de producto recolectado por unidad de superficie.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'La distancia entre las oficinas y el cultivo.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 19,
+          texto:
+            '¿Cuál es el propósito de cuantificar las pérdidas durante la cosecha?',
+          imagen: '@/assets/actividad/imagen9.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Determinar únicamente el costo de la maquinaria.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Identificar la cantidad de producto perdido y reconocer sus posibles causas.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Establecer el nombre comercial del cultivo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Reemplazar la evaluación de calidad del producto.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
+        },
+        {
+          id: 20,
+          texto:
+            'En el ciclo PHVA, ¿qué etapa consiste en comparar los resultados obtenidos con los objetivos establecidos?',
+          imagen: '@/assets/actividad/imagen10.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Planear.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Hacer.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Actuar.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Verificar.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+          mensaje_incorrecto:
+            'Revise nuevamente el contenido del componente formativo.',
         },
       ],
       mensaje_final_aprobado: '¡Excelente! Ha superado la actividad.',
