@@ -339,14 +339,14 @@ export default {
         'parámetro o conjunto de características físicas, químicas y fisiológicas que permiten determinar el grado de desarrollo de un producto agrícola y establecer el momento adecuado para su cosecha.',
     },
     {
-      termino: 'Muestreo',
-      significado:
-        'procedimiento de selección y evaluación de una parte representativa del cultivo para obtener información sobre su estado, madurez, características y rendimiento.',
-    },
-    {
       termino: 'Monitor de rendimiento',
       significado:
         'dispositivo instalado en determinadas máquinas cosechadoras que registra información sobre la cantidad de producto recolectado y, mediante su integración con sistemas de posicionamiento, su ubicación en el lote.',
+    },
+    {
+      termino: 'Muestreo',
+      significado:
+        'procedimiento de selección y evaluación de una parte representativa del cultivo para obtener información sobre su estado, madurez, características y rendimiento.',
     },
     {
       termino: 'PHVA',
@@ -408,8 +408,8 @@ export default {
       link: 'https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=53565',
     },
     {
-      referencia:
-        'https://www.mintrabajo.gov.co/documents/20147/59995826/Resolucion+0312-2019-+Estandares+minimos+del+Sistema+de+la+Seguridad+y+Salud.pdf',
+      referencia: 'Ministerio del Trabajo. (2019). Resolución 0312 de 2019.',
+      link: 'https://www.mintrabajo.gov.co/documents/20147/59995826/Resolucion+0312-2019-+Estandares+minimos+del+Sistema+de+la+Seguridad+y+Salud.pdf',
     },
     {
       referencia:

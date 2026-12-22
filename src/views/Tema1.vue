@@ -54,7 +54,7 @@
               .col-lg-6.col-sm-4.col-6
                 img(src='@/assets/curso/temas/t1/img-05.svg' alt='')
             h4.text-center Floración
-            p.text-center Aparecen las flores y se desarrollan los procesos reproductivos de la planta
+            p.text-center Aparecen las flores y se desarrollan los procesos reproductivos de la planta.
 
           .tarjeta.tarjeta--C02.p-4
             .row.justify-content-center.mb-3
@@ -456,7 +456,7 @@
                 .col
                   p.mb-0
                     b Especie y variedad
-              p.mt-3.mb-0 Cada cultivo presenta características particulares de desarrollo y maduración
+              p.mt-3.mb-0 Cada cultivo presenta características particulares de desarrollo y maduración.
 
         .col-xl-4.col-lg-7.col-md-9.col-11.mb-4.mb-xl-0
           .crd_hover_txt

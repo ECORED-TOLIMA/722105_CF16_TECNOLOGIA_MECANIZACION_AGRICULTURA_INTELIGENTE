@@ -1084,6 +1084,8 @@
       
       SlyderB.tema2-slyder.mb-4(:datos="datosSlyder4")
 
+      p.mb-4 Las unidades de muestreo corresponden a los elementos del cultivo que se seleccionan para realizar la evaluación. Según la especie y el propósito del diagnóstico, pueden ser plantas completas, frutos, espigas, mazorcas, vainas, raíces, tubérculos o parcelas pequeñas. Para seleccionar las unidades se deben considerar aspectos como:
+      
       .row.justify-content-center.g-0.mb-4.recurso-manual-equipo
         .col-xl-4.d-none.d-xl-flex.recurso-manual-equipo__col-imagen
           figure.recurso-manual-equipo__imagen.mb-0
