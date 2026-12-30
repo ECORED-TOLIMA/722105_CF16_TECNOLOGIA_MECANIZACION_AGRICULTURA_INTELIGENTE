@@ -164,27 +164,34 @@
               figure
                 img(src='@/assets/curso/temas/t6/figura-1-1.png', alt='')
             .tarjeta.color-acento-contenido.p-3(x="9.3%" y="15.1%" numero="+")
+              h4 Gafas de seguridad
               p.mb-0 Protegen los ojos contra partículas, polvo y salpicaduras.
 
             .tarjeta.color-acento-contenido.p-3(x="9.3%" y="38.8%" numero="+")
+              h4 Mascarilla o respirador
               p.mb-0 Protege las vías respiratorias frente a polvo y partículas, según el riesgo identificado.
 
             .tarjeta.color-acento-contenido.p-3(x="9.3%" y="60.2%" numero="+")
+              h4 Ropa de trabajo
               p.mb-0 Protege el cuerpo y facilita la realización segura de las actividades.
 
             .tarjeta.color-acento-contenido.p-3(x="87.7%" y="15.1%" numero="+")
+              h4 Casco de seguridad
               p.mb-0 Protege la cabeza frente a golpes y caída de objetos.
 
             .tarjeta.color-acento-contenido.p-3(x="87.7%" y="32.2%" numero="+")
+              h4 Protección auditiva
               p.mb-0 Reduce la exposición al ruido generado por la maquinaria.
 
             .tarjeta.color-acento-contenido.p-3(x="87.7%" y="60.2%" numero="+")
+              h4 Guantes de protección
               p.mb-0 Protegen las manos frente a cortes, abrasiones y contacto con determinadas sustancias.
 
             .tarjeta.color-acento-contenido.p-3(x="87.7%" y="80.9%" numero="+")
+              h4 Calzado de seguridad
               p.mb-0 Protege los pies frente a golpes, perforaciones y resbalones.
       
-      .row.justify-content-center.col-10.mb-4
+      .row.justify-content-center.align-items-center.col-10.mb-4
         figure.movil
           img(src='@/assets/curso/temas/t6/figura-1-2.png', alt='')
 
