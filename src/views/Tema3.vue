@@ -194,7 +194,7 @@
               p.mb-0 Recibe y conduce el material cortado hacia los mecanismos internos de la máquina.
 
             .tarjeta.color-acento-contenido.p-3(x="17.8%" y="20%" numero="+")
-              p.mb-0 Separan los granos de las espigas mediante mecanismos de impacto y fricción.
+              p.mb-0 Separa los granos de las espigas mediante mecanismos de impacto y fricción.
 
             .tarjeta.color-acento-contenido.p-3(x="39%" y="12%" numero="+")
               p.mb-0 Separa los granos de los residuos vegetales (paja y tamo).

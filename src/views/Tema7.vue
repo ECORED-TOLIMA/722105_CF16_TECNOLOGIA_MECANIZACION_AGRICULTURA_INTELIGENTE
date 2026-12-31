@@ -189,7 +189,7 @@
 
         .col-lg-7.col-12
           .cajon.C02.color-primario.px-4.py-3.mb-3
-            p.mb-0(data-aos="fade-down") Las pérdidas de cosecha corresponden a la cantidad de producto agrícola que no se recolecta o que se pierde durante las operaciones de corte, alimentación, trilla, separación, limpieza y almacenamiento en la maquinaria. Estas pérdidas pueden afectar el rendimiento, reducir el aprovechamiento de la producción y generar disminuciones económicas.
+            p.mb-0(data-aos="fade-down") Las pérdidas de cosecha corresponden a la cantidad de producto agrícola que no se recolecta o que se pierde durante las operaciones de corte, alimentación, trilla, separación, limpieza y almacenamiento en la maquinaria. Estas pérdidas pueden afectar el rendimiento, reducir el aprovechamiento de la producción y generar pérdidas económicas.
 
           p.mb-4 Su identificación y cuantificación permiten reconocer las causas, evaluar el desempeño de los equipos y establecer ajustes para mejorar la eficiencia de la cosecha mecanizada.
 

@@ -321,7 +321,7 @@
                   .col-5
                     img(src="@/assets/curso/temas/t1/img-27.svg", alt="")
                 h4.text-center Integridad física
-                p.text-center Condición del producto en cuanto a golpes, cortes, fisuras, deformaciones o daños ocasionados por plagas y enfermedades
+                p.text-center Condición del producto en cuanto a golpes, cortes, fisuras, deformaciones o daños ocasionados por plagas y enfermedades.
               .tarjeta.bgslyder2.p-4
                 .row.justify-content-center.mb-3
                   .col-5

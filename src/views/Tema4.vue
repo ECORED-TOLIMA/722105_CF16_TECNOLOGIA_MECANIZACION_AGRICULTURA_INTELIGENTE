@@ -59,7 +59,7 @@
                   td Sensor de posición o altura
                   td Permite identificar la ubicación o controlar la posición de determinados componentes del equipo.
 
-      p.mb-4 El GNSS (Global Navigation Satellite System) es un sistema global de navegación por satélite que permite determinar la ubicación geográfica de un equipo o dispositivo mediante señales satelitales. Entre los sistemas que forman parte de esta tecnología se encuentran GPS, Galileo, GLONASS y BeiDou.
+      p.mb-4 El GNSS (#[em global navigation satellite system]) es un sistema global de navegación por satélite que permite determinar la ubicación geográfica de un equipo o dispositivo mediante señales satelitales. Entre los sistemas que forman parte de esta tecnología se encuentran GPS, Galileo, GLONASS y BeiDou.
 
       .recurso-suelos-arenosos2.mb-4(data-aos="flip-up")
         .row.g-3.align-items-stretch

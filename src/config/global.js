@@ -417,7 +417,7 @@ export default {
     },
     {
       referencia:
-        'Presidencia de la Republica de Colombia. (2015). Decreto 1072 de 2015.',
+        'Presidencia de la República de Colombia. (2015). Decreto 1072 de 2015.',
       link: 'https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=72173',
     },
   ],

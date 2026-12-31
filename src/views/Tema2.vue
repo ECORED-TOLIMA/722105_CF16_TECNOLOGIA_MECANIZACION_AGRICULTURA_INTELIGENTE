@@ -396,7 +396,7 @@
                 .tarjeta-slide__img(:style="{'background-image': `url(${require_src('@/assets/curso/temas/t2/img-27.png')})`}")
                 .tarjeta-slide__contenido.p-auto.p-xl-5
                   h4 Consumo fresco
-                  p.mb-0 Requiere productos con buena apariencia, integridad física y características de madurez adecuadas para su comercialización
+                  p.mb-0 Requiere productos con buena apariencia, integridad física y características de madurez adecuadas para su comercialización.
 
           .col-6.col-md-3.mb-4.mb-xl-0
             .tarjeta.tarjeta-slide.arriba.tarjeta.c01(@mouseover="indicadorTarjetaSlide = false")
@@ -481,7 +481,7 @@
       .row.justify-content-center.mb-4
         .col.col-lg-12.col-12
           .cajon.cajon.C01.color-secundario.px-4.py-3
-            p.mb-0(data-aos="fade-down") Cuando existe una maduración homogénea, es posible organizar la recolección de manera más simultánea. Por el contrario, si se presentan diferencias importantes entre plantas o sectores del terreno, se requiere ajustar la programación para recolectar el producto en el momento adecuado y evitar pérdidas por maduración insuficiente o excesiva.
+            p.mb-0(data-aos="fade-down") Cuando existe una maduración homogénea, es posible organizar la recolección de manera simultánea. Por el contrario, si se presentan diferencias importantes entre plantas o sectores del terreno, se requiere ajustar la programación para recolectar el producto en el momento adecuado y evitar pérdidas por maduración insuficiente o excesiva.
 
       p.mb-4 La selección de maquinaria debe responder a las características del cultivo, las condiciones del terreno y el volumen de producción esperado. Para ello, se deben considerar los siguientes aspectos:
 

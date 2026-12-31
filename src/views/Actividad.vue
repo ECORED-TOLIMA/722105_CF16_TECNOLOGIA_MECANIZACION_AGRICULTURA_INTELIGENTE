@@ -55,7 +55,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+            '¡Excelente trabajo! Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -88,7 +88,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+            '¡Excelente trabajo! Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -122,7 +122,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+            '¡Excelente trabajo! Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -154,7 +154,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+            '¡Excelente trabajo! Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -187,7 +187,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+            '¡Excelente trabajo! Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -200,7 +200,8 @@ export default {
           opciones: [
             {
               id: 'a',
-              texto: 'El color de la maquinaria.',
+              texto:
+                'La disponibilidad de personal para las labores de recolección.',
               esCorrecta: false,
             },
             {
@@ -210,17 +211,19 @@ export default {
             },
             {
               id: 'c',
-              texto: 'La ubicación de las oficinas administrativas.',
+              texto:
+                'Las condiciones de almacenamiento y comercialización del producto.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'La marca de los recipientes de almacenamiento.',
+              texto:
+                'La disponibilidad de maquinaria y equipos en la unidad productiva.',
               esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+            '¡Excelente trabajo! Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -253,7 +256,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+            '¡Excelente trabajo! Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -286,7 +289,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+            '¡Excelente trabajo! Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -322,7 +325,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+            '¡Excelente trabajo! Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -356,7 +359,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+            '¡Excelente trabajo! Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -389,7 +392,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+            '¡Excelente trabajo! Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -423,7 +426,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+            '¡Excelente trabajo! Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -442,22 +445,24 @@ export default {
             {
               id: 'b',
               texto:
-                'La distribución de las oficinas dentro de la unidad productiva.',
+                'La variación de las características físicas del suelo en diferentes zonas del lote.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'La clasificación de los trabajadores por experiencia.',
+              texto:
+                'La distribución espacial de los niveles de humedad del suelo durante el desarrollo del cultivo.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'La cantidad de maquinaria disponible en la región.',
+              texto:
+                'La ubicación de los equipos y las rutas de desplazamiento de la maquinaria agrícola.',
               esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+            '¡Excelente trabajo! Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -492,7 +497,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+            '¡Excelente trabajo! Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -529,7 +534,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+            '¡Excelente trabajo! Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -542,28 +547,31 @@ export default {
           opciones: [
             {
               id: 'a',
-              texto: 'Arrojarlos a fuentes de agua cercanas.',
+              texto:
+                'Incorporarlos al suelo sin evaluar su estado fitosanitario ni las condiciones del terreno.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Quemarlos sin considerar las condiciones ambientales.',
+              texto:
+                'Almacenarlos en montones a cielo abierto durante periodos prolongados.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Mezclarlos con residuos peligrosos.',
+              texto:
+                'Distribuirlos sobre el terreno sin considerar las necesidades del cultivo ni su descomposición.',
               esCorrecta: false,
             },
             {
               id: 'd',
               texto:
-                'Aprovecharlos como cobertura del suelo o para elaborar compost.',
+                'Aprovecharlos como cobertura del suelo o para elaborar <em>compost.</em>',
               esCorrecta: true,
             },
           ],
           mensaje_correcto:
-            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+            '¡Excelente trabajo! Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -596,7 +604,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+            '¡Excelente trabajo! Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -609,12 +617,14 @@ export default {
           opciones: [
             {
               id: 'a',
-              texto: 'El número de trabajadores administrativos.',
+              texto:
+                'El porcentaje de producto que cumple con los estándares de calidad comercial.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'El color de la maquinaria utilizada.',
+              texto:
+                'El tiempo empleado en realizar las labores de recolección.',
               esCorrecta: false,
             },
             {
@@ -625,12 +635,13 @@ export default {
             },
             {
               id: 'd',
-              texto: 'La distancia entre las oficinas y el cultivo.',
+              texto:
+                'La cantidad de insumos utilizados durante el ciclo del cultivo.',
               esCorrecta: false,
             },
           ],
           mensaje_correcto:
-            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+            '¡Excelente trabajo! Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -664,7 +675,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+            '¡Excelente trabajo! Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -697,7 +708,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
+            '¡Excelente trabajo! Se evidencia una adecuada comprensión de los conceptos, criterios técnicos y procedimientos relacionados con la planeación, ejecución, supervisión y mejora de la cosecha mecanizada y de precisión.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
